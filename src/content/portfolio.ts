@@ -348,7 +348,7 @@ export const projects = [
   {
     name: "Final Year Project",
     summary:
-      "Job Data Analysis: 15,000+ scraped job listings parsed into salary and demand benchmarks, presented in a live web app.",
+      "Job Data Analysis: 785,000+ public job postings analyzed with SQL in PostgreSQL, turned into salary and skill-demand benchmarks in a live web app.",
     href: "https://job-data-analysis.vercel.app/",
     tags: ["Data Analysis", "Dashboard", "Vercel"],
   },

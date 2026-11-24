@@ -198,12 +198,14 @@ const gridCastData = [
 ];
 
 // Project 1: Job Data Analysis (Final Year Project) -> Job Market Openings BarChart
+// From the live app's /api/all: postings per title (thousands) and average
+// salary ($k) over the postings that list one.
 const jobMarketData = [
-  { role: 'Data Analyst', postings: 4200, salary: 85 },
-  { role: 'Data Scientist', postings: 3100, salary: 110 },
-  { role: 'Data Engineer', postings: 3600, salary: 105 },
-  { role: 'ML Engineer', postings: 2200, salary: 120 },
-  { role: 'BI Analyst', postings: 1900, salary: 78 },
+  { role: 'Data Analyst', postings: 196, salary: 94 },
+  { role: 'Data Engineer', postings: 186, salary: 130 },
+  { role: 'Data Scientist', postings: 172, salary: 136 },
+  { role: 'Business Analyst', postings: 49, salary: 91 },
+  { role: 'ML Engineer', postings: 14, salary: 127 },
 ];
 
 // Project 2: Core Tracker (Side Project) -> Weekly Focus Hours & Productivity AreaChart
@@ -521,16 +523,16 @@ const projectVisuals: Record<string, ProjectVisual> = {
       <BarChart data={jobMarketData}>
         <CartesianGrid strokeDasharray="3 3" stroke="#374151" />
         <XAxis dataKey="role" stroke="#9ca3af" fontSize={12} />
-        <YAxis yAxisId="left" stroke="#9ca3af" label={{ value: 'Job Openings', angle: -90, position: 'insideLeft', fill: '#9ca3af' }} />
+        <YAxis yAxisId="left" stroke="#9ca3af" label={{ value: 'Postings (k)', angle: -90, position: 'insideLeft', fill: '#9ca3af' }} />
         <YAxis yAxisId="right" orientation="right" stroke="#9ca3af" label={{ value: 'Avg Salary ($k)', angle: 90, position: 'insideRight', fill: '#9ca3af' }} />
         <Tooltip contentStyle={tooltipStyle} labelStyle={tooltipLabelStyle} />
         <Legend wrapperStyle={{ color: '#fff' }} />
-        <Bar yAxisId="left" dataKey="postings" fill="#eab308" name="Openings Tracked" isAnimationActive={false} />
+        <Bar yAxisId="left" dataKey="postings" fill="#eab308" name="Postings (k)" isAnimationActive={false} />
         <Bar yAxisId="right" dataKey="salary" fill="#6b7280" name="Avg Salary ($k)" isAnimationActive={false} />
       </BarChart>
     ),
     insight:
-      "Scraped and parsed 15,000+ job listings. ML engineers lead salary benchmarks ($120k avg) while Data Analysts remain highly demanded with 4,200 tracked listings.",
+      "785,741 public job postings from 2023 (the lukebarousse/data_jobs dataset), loaded into PostgreSQL and queried with SQL. Data Analyst is the most-posted role at 196k postings but among the lower-paid at $94k average, while Data Scientists average $136k on postings that list a salary.",
   },
   "Side Project": {
     icon: TrendingUp,
