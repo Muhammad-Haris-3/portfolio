@@ -402,6 +402,7 @@ export const navigation = [
   { label: "Skills", href: "#skills" },
   { label: "Certificates", href: "#certificates" },
   { label: "Projects", href: "#projects" },
+  { label: "Dashboards", href: "#dashboards" },
   { label: "Contact", href: "#contact" },
 ];
 

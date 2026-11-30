@@ -5,6 +5,7 @@ import { Education } from './components/Education';
 import { Skills } from './components/Skills';
 import { Certificates } from './components/Certificates';
 import { Projects } from './components/Projects';
+import { Dashboards } from './components/Dashboards';
 import { Contact } from './components/Contact';
 
 export default function Home() {
@@ -21,6 +22,7 @@ export default function Home() {
       <Skills />
       <Certificates />
       <Projects />
+      <Dashboards />
       <Contact />
 
       <footer className="py-12 bg-black text-center border-t border-yellow-500/10">
