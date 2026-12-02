@@ -42,6 +42,70 @@ export const dashboards: Dashboard[] = [
     explore: "tally",
   },
   {
+    name: "Triage",
+    title: "Does a readmission model beat counting past admissions?",
+    insight:
+      "With room to call 200 discharged patients, a model catches 94.0 who return within 30 days and sorting by prior admissions catches 88.9: a lift of 1.06x whose 95% range (0.92 to 1.23) includes no gain. Adding diagnosis raised AUC and reached ten fewer patients.",
+    tags: ["Power BI", "Python", "19,765 discharges"],
+    images: [{ src: "/dashboards/triage-dashboard.webp", alt: "Triage model versus rule dashboard" }],
+    pbix: pbix("Triage", "Triage Dashboard.pbix"),
+    code: repo("Triage"),
+    project: "https://triage-brown.vercel.app",
+  },
+  {
+    name: "Groundtruth",
+    title: "Can data alone find what the experiment found?",
+    insight:
+      "Wikipedia's trial of a newcomer feature found +17%. Estimated from rollout dates alone, the careful analysis gives +7% and cannot rule out zero, while the obvious one gives +19%, the closest match, for the wrong reasons.",
+    tags: ["Power BI", "Causal inference", "31 wikis"],
+    images: [{ src: "/dashboards/groundtruth-dashboard.webp", alt: "Groundtruth estimate versus experiment dashboard" }],
+    pbix: pbix("Groundtruth", "GroundTruth Dashboard.pbix"),
+    code: repo("Groundtruth"),
+    project: "https://groundtruth-jet.vercel.app",
+  },
+  {
+    name: "Actuary",
+    title: "Does FEMA's risk index predict disaster losses?",
+    insight:
+      "Checked against 2020-26 losses, no hazard clears the 0.5 bar set in advance (the best, tornado, scores 0.36), 29% of the $76.7B index cannot be tested at all, and it sizes losses better (8 of 11 hazards) than it locates them (4 of 11).",
+    tags: ["Power BI", "Python", "1.4M loss records"],
+    images: [{ src: "/dashboards/actuary-dashboard.webp", alt: "Actuary risk index check dashboard" }],
+    pbix: pbix("Actuary", "Actuary Dashboard.pbix"),
+    code: repo("Actuary"),
+    project: "https://actuary-ochre.vercel.app/",
+  },
+  {
+    name: "Longtail",
+    title: "How much does a Steam game's first week tell you?",
+    insight:
+      "The median game sells 2.7 times its first week over its first year, but only 58.6% of 3,889 games launched in 2025 land in the 2-5x band, and a model that reads week one cuts the typical error from 59.1% to 46.2%.",
+    tags: ["Power BI", "Python", "3,889 games"],
+    images: [{ src: "/dashboards/longtail-dashboard.webp", alt: "Longtail Steam launch forecast dashboard" }],
+    pbix: pbix("Longtail", "Longtail Dashboard.pbix"),
+    code: repo("Longtail"),
+  },
+  {
+    name: "Endpoint",
+    title: "How many finished clinical trials ever post results?",
+    insight:
+      "Of 126,760 completed interventional trials on ClinicalTrials.gov, 72.2% never posted results, and only 4,524 (3.6%) posted them within a year.",
+    tags: ["Power BI", "Python", "126,760 trials"],
+    images: [{ src: "/dashboards/endpoint-dashboard.webp", alt: "Endpoint clinical trial results dashboard" }],
+    pbix: pbix("Endpoint", "Endpoint Dashboard.pbix"),
+    code: repo("Endpoint"),
+    project: "https://muhammad-haris-3.github.io/Endpoint/",
+  },
+  {
+    name: "Reach",
+    title: "Which New York defibrillators can you reach at night?",
+    insight:
+      "On a provisional availability model, only 18% of 11,982 registered defibrillators are reachable on nights and weekends, and six ZIP codes hold half of the 1,737 cardiac arrests that happened when nothing in their ZIP was reachable.",
+    tags: ["Power BI", "Geospatial", "11,982 AEDs"],
+    images: [{ src: "/dashboards/reach-dashboard.webp", alt: "Reach defibrillator access dashboard" }],
+    pbix: pbix("Reach", "Reach Dashboard.pbix"),
+    code: repo("Reach"),
+  },
+  {
     name: "Downfall",
     title: "When New York's bike stations run dry",
     insight:
