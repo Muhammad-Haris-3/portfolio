@@ -168,43 +168,46 @@
 
   <h2>Summary</h2>
   <p>
-    Computer Science graduate (2026) in applied analytics. I build studies and services that commit to
-    a decision rule <em>before</em> the data arrives — pre-registered thresholds, held-out outcomes,
-    and null results published rather than rewritten. Twelve run live, each taking a question from raw
-    source data through Python, SQL and dbt to a deployed service that grades its own forecasts in
-    public. Seeking a first full-time data analyst role.
+    Data analyst and Computer Science graduate (2026). I write the analysis down before the data
+    arrives, with the decision rule and the checks that could fail it, then grade the result against
+    what actually happened and publish it either way. Built from raw public data through SQL, Python
+    and dbt to live sites and <strong>13 Power BI dashboards</strong>. Holds three Google professional
+    certificates: Data Analytics, Advanced Data Analytics and Project Management. Seeking a first
+    full-time data analyst role.
   </p>
 
   <h2>Skills</h2>
   <dl class="skills">
-    <dt>Languages</dt><dd>Python, SQL, R, TypeScript</dd>
-    <dt>Analysis</dt><dd>pandas, scikit-learn, statistics, regression, causal inference (difference-in-differences), survival analysis, experiment design, forecast evaluation</dd>
-    <dt>Data &amp; delivery</dt><dd>dbt, PostgreSQL, DuckDB, FastAPI, GitHub Actions, Tableau, Next.js / React, Vercel</dd>
+    <dt>Languages</dt><dd>SQL, Python, R, DAX</dd>
+    <dt>Analysis</dt><dd>Statistics, causal inference (difference-in-differences), survival analysis, forecast and model evaluation, experiment design, pre-registration</dd>
+    <dt>BI &amp; reporting</dt><dd>Power BI, Tableau, data storytelling, live findings sites (Next.js, Vercel)</dd>
+    <dt>Data tools</dt><dd>PostgreSQL, DuckDB, dbt, pandas, scikit-learn, FastAPI, GitHub Actions</dd>
+    <dt>Delivery</dt><dd>Project planning and execution, Agile (Google Project Management)</dd>
   </dl>
 
-  <h2>Projects</h2>
+  <h2>Selected projects</h2>
 
   <p class="portfolio-note">
-    Everything I build lives on my portfolio — full write-ups of these and every other project, plus
-    more about me, at <a href="https://muhammad-haris-khokhar-portfolio.vercel.app/"><strong>muhammad-haris-khokhar-portfolio.vercel.app</strong></a>
+    Full case studies, every other project and all 13 dashboards are on my portfolio:
+    <a href="https://muhammad-haris-khokhar-portfolio.vercel.app/"><strong>muhammad-haris-khokhar-portfolio.vercel.app</strong></a>
   </p>
 
   <div class="item">
     <div class="item-head">
-      <div class="item-title">Bellwether <span class="dash">— self-retraining risk model</span></div>
-      <div class="item-meta"><a href="https://bellwether-phi.vercel.app">bellwether-phi.vercel.app</a></div>
+      <div class="item-title">Groundtruth <span class="dash">— observational estimate graded against a real trial</span></div>
+      <div class="item-meta"><a href="https://groundtruth-jet.vercel.app">groundtruth-jet.vercel.app</a></div>
     </div>
-    <p>Scores live Wikipedia edits for revert risk and commits <strong>52,000+ forecasts</strong> to an append-only register before outcomes are known, then retrains and replaces itself when its own accuracy decays.</p>
-    <div class="stack">PostgreSQL · scikit-learn · MLOps</div>
+    <p>Estimated a Wikipedia feature's effect from rollout dates across <strong>31 wikis</strong>, then marked it against Wikimedia's randomised trial (+17%). The careful estimate gave +7% and could not rule out zero; the obvious one gave +19%, matching for the wrong reasons. 2 of 7 pre-registered checks failed and are published as failures.</p>
+    <div class="stack">Difference-in-differences · DuckDB · Python · Power BI</div>
   </div>
 
   <div class="item">
     <div class="item-head">
-      <div class="item-title">Sawtooth <span class="dash">— pre-registered staffing study</span></div>
-      <div class="item-meta"><a href="https://sawtooth-henna.vercel.app">sawtooth-henna.vercel.app</a></div>
+      <div class="item-title">Endpoint <span class="dash">— clinical-trial results reporting</span></div>
+      <div class="item-meta"><a href="https://muhammad-haris-3.github.io/Endpoint/">muhammad-haris-3.github.io/Endpoint</a></div>
     </div>
-    <p>Tested daily nurse-staffing floors against Medicare's quarterly average over <strong>49.2M timecards</strong> and <strong>20,543 held-out inspections</strong>. Decision rule committed to git before the model ran; result was null (ΔAUC +0.0054 against a pre-registered 0.03) and published as such, with the mechanism that explains it.</p>
-    <div class="stack">DuckDB · Python · Next.js</div>
+    <p>Crawled the full version history of all <strong>126,760 completed trials</strong> on ClinicalTrials.gov with zero failures. <strong>72.2%</strong> never posted results and only 3.6% posted within a year; showed the headline outcome-change rate tracks reporting itself rather than switching.</p>
+    <div class="stack">Python · data collection at scale · Power BI</div>
   </div>
 
   <div class="item">
@@ -212,35 +215,34 @@
       <div class="item-title">GridCast <span class="dash">— live carbon-intensity forecasting</span></div>
       <div class="item-meta"><a href="https://grid-cast-sigma.vercel.app">grid-cast-sigma.vercel.app</a></div>
     </div>
-    <p>Publishes every 48-hour forecast before the outcome exists, then scores four competing models in public against National Grid's own published forecast.</p>
-    <div class="stack">dbt · scikit-learn · Next.js</div>
+    <p>Issues 48-hour forecasts from four models before the outcome exists and grades them in public: <strong>757,967 forecasts scored</strong>. National Grid's own forecast wins the first 3 hours; my gradient-boosting challenger wins from 3 to 48 hours.</p>
+    <div class="stack">dbt · PostgreSQL · scikit-learn · Next.js</div>
   </div>
 
   <div class="item">
     <div class="item-head">
-      <div class="item-title">Downfall <span class="dash">— censored demand at bike-share docks</span></div>
-      <div class="item-meta"><a href="https://downfall-sigma.vercel.app">downfall-sigma.vercel.app</a></div>
+      <div class="item-title">Triage <span class="dash">— readmission targeting, model vs a one-line rule</span></div>
+      <div class="item-meta"><a href="https://triage-brown.vercel.app">triage-brown.vercel.app</a></div>
     </div>
-    <p>A station with no bikes records no demand, so the docks that fail most look like the docks nobody wants. Watches all <strong>2,508 New York stations</strong>, logs every stockout to an append-only register, and publishes no demand estimate until it is marked against stations whose true demand was never hidden.</p>
-    <div class="stack">Survival analysis · GitHub Actions · PostgreSQL</div>
+    <p>On <strong>19,765 held-out discharges</strong>, a model caught 94.0 returning patients in the top 200 against 88.9 for sorting by prior admissions: lift 1.06x, 95% CI 0.92–1.23, so no proven gain. Adding diagnosis raised AUC yet reached 10 fewer patients.</p>
+    <div class="stack">scikit-learn · bootstrap · Next.js · FastAPI</div>
   </div>
 
   <div class="item">
     <div class="item-head">
-      <div class="item-title">InsightForge <span class="dash">— no-code analytics platform</span></div>
-      <div class="item-meta"><a href="https://insight-forge-beta.vercel.app">insight-forge-beta.vercel.app</a></div>
+      <div class="item-title">Blackstart <span class="dash">— power-restoration equity after storms</span></div>
+      <div class="item-meta"><a href="https://github.com/Muhammad-Haris-3/Blackstart">github.com/Muhammad-Haris-3/Blackstart</a></div>
     </div>
-    <p>CSV upload to finished analysis: quality checks, statistical tests, a predictive model and a downloadable PDF report, covered by <strong>153 automated tests</strong> across both layers.</p>
-    <div class="stack">Next.js · FastAPI · scikit-learn</div>
+    <p>From <strong>249.3M outage readings</strong> and 1.24M events, found the poorest US counties are not restored measurably slower after the same storm (hazard ratio 0.96, 0.88–1.04), and that gaps in the national archive follow utility ownership, not income.</p>
+    <div class="stack">Survival analysis · Python · Power BI</div>
   </div>
 
   <div class="item">
     <div class="item-head">
-      <div class="item-title">Job Data Analysis <span class="dash">— final year project</span></div>
-      <div class="item-meta"><a href="https://job-data-analysis.vercel.app/">job-data-analysis.vercel.app</a></div>
+      <div class="item-title">Power BI dashboards <span class="dash">— 13 one-page reports</span></div>
+      <div class="item-meta"><a href="https://muhammad-haris-khokhar-portfolio.vercel.app/dashboards">portfolio/dashboards</a></div>
     </div>
-    <p>Analyzed <strong>785,000+ public job postings</strong> with SQL in PostgreSQL, turned into salary and skill-demand benchmarks in a live web app.</p>
-    <div class="stack">SQL · PostgreSQL · Next.js</div>
+    <p>One dashboard per project, each built from the project's own data with a reproducible prepare script: KPI cards, DAX measures, custom themes. Downloadable .pbix files for every one.</p>
   </div>
 
   <h2>Education</h2>
@@ -255,9 +257,11 @@
 
   <h2>Certifications</h2>
   <p class="certs">
-    <b>Google Advanced Data Analytics</b> and <b>Google Data Analytics</b> Professional Certificates (Coursera) ·
-    <b>Oracle Cloud Infrastructure AI Foundations</b> (Oracle) · <b>AI &amp; Machine Learning</b> (Government of
-    Punjab, eHunar) · <b>Data Fundamentals</b> (IBM SkillsBuild) · <b>Data Analytics Job Simulation</b> (Forage)
+    <b>Professional certificates (Google, Coursera):</b> Data Analytics · Advanced Data Analytics · Project Management
+  </p>
+  <p class="certs" style="margin-top:2px">
+    <b>Other:</b> Oracle Cloud Infrastructure AI Foundations (Oracle) · AI &amp; Machine Learning (Government of Punjab, eHunar) ·
+    Data Fundamentals (IBM SkillsBuild) · Data Analytics Job Simulation (Forage)
   </p>
 
 </main>
