@@ -53,16 +53,6 @@ export const dashboards: Dashboard[] = [
     project: "https://grid-cast-sigma.vercel.app",
   },
   {
-    name: "Blackstart",
-    title: "Do poor counties wait longer for power?",
-    insight:
-      "From 249.3M outage readings, after the same storm the poorest counties are not restored measurably slower than the richest (hazard ratio 0.96, range 0.88 to 1.04), while the counties missing from the archive follow who owns the wires, not income.",
-    tags: ["Power BI", "Survival analysis", "249.3M readings"],
-    images: [{ src: "/dashboards/blackstart-dashboard.webp", alt: "Blackstart power restoration dashboard" }],
-    pbix: `${repo("Blackstart")}/raw/master/powerbi/${encodeURIComponent("Blackstart Dashboard.pbix")}`,
-    code: repo("Blackstart"),
-  },
-  {
     name: "Verdict",
     title: "What does peeking at an A/B test cost?",
     insight:
