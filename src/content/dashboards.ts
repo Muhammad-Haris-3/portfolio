@@ -42,6 +42,38 @@ export const dashboards: Dashboard[] = [
     explore: "tally",
   },
   {
+    name: "GridCast",
+    title: "Who forecasts Britain's grid carbon best?",
+    insight:
+      "Across 757,967 live forecasts scored after the fact, National Grid ESO's own forecast is best for the next 3 hours (average miss 15.4 gCO₂/kWh), the challenger model is best from 3 to 48 hours, and the 80% bands catch only 72-78% of outcomes.",
+    tags: ["Power BI", "Live data", "757,967 scored"],
+    images: [{ src: "/dashboards/gridcast-dashboard.webp", alt: "GridCast live forecast scoreboard dashboard" }],
+    pbix: pbix("GridCast", "Gridcast Dashboard.pbix"),
+    code: repo("GridCast"),
+    project: "https://grid-cast-sigma.vercel.app",
+  },
+  {
+    name: "Blackstart",
+    title: "Do poor counties wait longer for power?",
+    insight:
+      "From 249.3M outage readings, after the same storm the poorest counties are not restored measurably slower than the richest (hazard ratio 0.96, range 0.88 to 1.04), while the counties missing from the archive follow who owns the wires, not income.",
+    tags: ["Power BI", "Survival analysis", "249.3M readings"],
+    images: [{ src: "/dashboards/blackstart-dashboard.webp", alt: "Blackstart power restoration dashboard" }],
+    pbix: `${repo("Blackstart")}/raw/master/powerbi/${encodeURIComponent("Blackstart Dashboard.pbix")}`,
+    code: repo("Blackstart"),
+  },
+  {
+    name: "Verdict",
+    title: "What does peeking at an A/B test cost?",
+    insight:
+      "In simulated tests where nothing differs, looking once at the end gives 4.9% false winners; checking every day for four weeks gives 28.6%, nearly six times the 5% you were promised.",
+    tags: ["Power BI", "Simulation", "A/B testing"],
+    images: [{ src: "/dashboards/verdict-dashboard.webp", alt: "Verdict cost of peeking dashboard" }],
+    pbix: pbix("Verdict", "Verdict Dashboard.pbix"),
+    code: repo("Verdict"),
+    project: "https://verdict-lime.vercel.app",
+  },
+  {
     name: "Triage",
     title: "Does a readmission model beat counting past admissions?",
     insight:
