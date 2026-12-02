@@ -98,7 +98,8 @@ export const specializationCertificates = [
   },
   {
     name: "Google Data Analytics Professional Certificate",
-    issuer: "Coursera",
+    issuer: "Google · Coursera",
+    group: "professional",
     status: "Completed",
     href: "https://coursera.org/share/a522ab96113cdb824d259861eba7f9f0",
     summary:
@@ -143,8 +144,9 @@ export const specializationCertificates = [
     ],
   },
   {
-    name: "Advanced Data Analytics Specialization",
-    issuer: "Coursera",
+    name: "Google Advanced Data Analytics Professional Certificate",
+    issuer: "Google · Coursera",
+    group: "professional",
     status: "Completed",
     href: "https://www.coursera.org/account/accomplishments/professional-cert/LHOHL4QWZZ3B",
     summary:
@@ -178,6 +180,23 @@ export const specializationCertificates = [
         name: "Accelerate Your Job Search with AI",
         href: "https://www.coursera.org/account/accomplishments/verify/5FG2759QZGZF",
       },
+    ],
+  },
+  {
+    name: "Google Project Management Professional Certificate",
+    issuer: "Google · Coursera",
+    group: "professional",
+    status: "Completed",
+    href: "https://www.coursera.org/account/accomplishments/specialization/G5KS2HZYGKMD",
+    summary:
+      "Google's project management track: initiating, planning and running projects, Agile delivery, and a real-world capstone.",
+    courses: [
+      { name: "Project Initiation: Starting a Successful Project", href: "https://www.coursera.org/account/accomplishments/verify/PZL47MMYU0FS" },
+      { name: "Project Planning: Putting It All Together", href: "https://www.coursera.org/account/accomplishments/verify/L04CP9HN3CZV" },
+      { name: "Project Execution: Running the Project", href: "https://www.coursera.org/account/accomplishments/verify/6WKAH3E5TW9S" },
+      { name: "Agile Project Management", href: "https://www.coursera.org/account/accomplishments/verify/V3SD8FBIH29A" },
+      { name: "Capstone: Applying Project Management in the Real World", href: "https://www.coursera.org/account/accomplishments/verify/PQF4UYIEXUKY" },
+      { name: "Accelerate Your Job Search with AI", href: "https://www.coursera.org/account/accomplishments/verify/5FG2759QZGZF" },
     ],
   },
   {

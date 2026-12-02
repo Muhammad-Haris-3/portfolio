@@ -44,25 +44,37 @@ export default function AboutPage() {
         </div>
       </Block>
 
-      <Block title="Certifications">
-        <div className="border-t border-line">
-          {specializationCertificates.map((c) => (
-            <details key={c.name} className="group border-b border-line py-5">
-              <summary className="flex cursor-pointer list-none flex-wrap items-baseline justify-between gap-3">
-                <span className="font-semibold">{c.name}</span>
-                <span className="text-[15px] text-muted">{c.issuer} <span className="inline-block transition-transform group-open:rotate-90">›</span></span>
-              </summary>
-              <div className="mt-3 flex flex-col gap-2 text-[15px] text-muted">
-                <p>{c.summary}</p>
-                {c.courses.length > 1 && (
-                  <ul className="flex flex-col gap-1">{c.courses.map((k) => <li key={k.name}><a href={k.href} target="_blank" rel="noreferrer" className="hover:text-accent">{k.name} ↗</a></li>)}</ul>
-                )}
-                <a href={c.href} target="_blank" rel="noreferrer" className="font-semibold text-ink hover:text-accent">View credential ↗</a>
-              </div>
-            </details>
-          ))}
-        </div>
+      <Block title="Professional certificates">
+        <CertList items={specializationCertificates.filter((c) => c.group === "professional")} />
       </Block>
+
+      <Block title="Other certifications">
+        <CertList items={specializationCertificates.filter((c) => c.group !== "professional")} />
+      </Block>
+    </div>
+  );
+}
+
+type Cert = (typeof specializationCertificates)[number];
+
+function CertList({ items }: { items: Cert[] }) {
+  return (
+    <div className="border-t border-line">
+      {items.map((c) => (
+        <details key={c.name} className="group border-b border-line py-5">
+          <summary className="flex cursor-pointer list-none flex-wrap items-baseline justify-between gap-3">
+            <span className="font-semibold">{c.name}</span>
+            <span className="text-[15px] text-muted">{c.issuer} <span className="inline-block transition-transform group-open:rotate-90">›</span></span>
+          </summary>
+          <div className="mt-3 flex flex-col gap-2 text-[15px] text-muted">
+            <p>{c.summary}</p>
+            {c.courses.length > 1 && (
+              <ul className="flex flex-col gap-1">{c.courses.map((k) => <li key={k.name}><a href={k.href} target="_blank" rel="noreferrer" className="hover:text-accent">{k.name} ↗</a></li>)}</ul>
+            )}
+            <a href={c.href} target="_blank" rel="noreferrer" className="font-semibold text-ink hover:text-accent">View credential ↗</a>
+          </div>
+        </details>
+      ))}
     </div>
   );
 }

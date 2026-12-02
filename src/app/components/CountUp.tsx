@@ -21,7 +21,7 @@ export function CountUp({ value }: { value: string }) {
     let raf = 0;
     const io = new IntersectionObserver(([e]) => {
       if (!e.isIntersecting) return;
-      io.disconnect();
+      cancelAnimationFrame(raf);
       const start = performance.now();
       const tick = (t: number) => {
         const p = Math.min(1, (t - start) / 1100);

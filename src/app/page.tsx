@@ -25,7 +25,7 @@ export default function Home() {
             I write the analysis down before the data arrives, then grade it against what actually happened. Five case studies and {dashboards.length} Power BI dashboards below.
           </p>
           <div className="rise flex flex-wrap gap-3" style={{ animationDelay: "300ms" }}>
-            <Link href="#work" className="lift rounded-full bg-accent px-6 py-3.5 font-semibold text-on-accent">See selected work</Link>
+            <a href="#work" className="lift rounded-full bg-accent px-6 py-3.5 font-semibold text-on-accent">See selected work</a>
             <a href="/cv.pdf" target="_blank" rel="noreferrer" className="rounded-full border border-line px-6 py-3.5 font-semibold transition-colors hover:border-ink">Download CV</a>
           </div>
         </div>
@@ -90,7 +90,7 @@ export default function Home() {
           <h2 className="flex-[1_1_220px] font-display text-4xl font-bold tracking-tight">About</h2>
           <div className="flex flex-[2_1_460px] flex-col gap-4">
             <p className="text-lg">
-              BS Computer Science from Bahauddin Zakariya University (2026), Google Data Analytics and Advanced Data Analytics certified. I work in SQL, Python, Power BI and dbt.
+              BS Computer Science from Bahauddin Zakariya University (2026), with three Google professional certificates: Data Analytics, Advanced Data Analytics and Project Management. I work in SQL, Python, Power BI and dbt.
             </p>
             <Link href="/about" className="font-semibold transition-colors hover:text-accent">Education, certifications and skills →</Link>
           </div>
