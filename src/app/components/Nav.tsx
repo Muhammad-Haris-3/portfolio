@@ -21,16 +21,15 @@ export function Nav() {
           Muhammad Haris
         </Link>
         <div className="flex items-center gap-5 text-[15px] text-muted sm:gap-7">
-          {nav.map((n) => (
+          {nav.filter((n) => n.href !== "/contact").map((n) => (
             <Link key={n.href} href={n.href} onClick={toTop(n.href)} aria-current={path === n.href ? "page" : undefined}
               className={`transition-colors hover:text-ink ${path.startsWith(n.href) ? "text-ink" : ""}`}>
               {n.label}
             </Link>
           ))}
-          {/* The contact block is the footer of every page, so a plain anchor works on every click. */}
-          <a href="#contact" className="rounded-full border border-ink/70 px-4 py-2 font-semibold text-ink transition-colors hover:bg-ink hover:text-bg">
+          <Link href="/contact" onClick={toTop("/contact")} className="rounded-full border border-ink/70 px-4 py-2 font-semibold text-ink transition-colors hover:bg-ink hover:text-bg">
             Contact
-          </a>
+          </Link>
         </div>
       </nav>
     </header>

@@ -1,91 +1,138 @@
+import Link from "next/link";
 import Image from "next/image";
 import { education, specializationCertificates } from "@/content/portfolio";
-import { skills } from "@/content/site";
+import { dashboards } from "@/content/dashboards";
+import { cases, principles, skills } from "@/content/site";
 import { Reveal } from "../components/Reveal";
+import { CountUp } from "../components/CountUp";
 
 export const metadata = { title: "About · Muhammad Haris" };
 
 export default function AboutPage() {
+  const pro = specializationCertificates.filter((c) => c.group === "professional");
+  const other = specializationCertificates.filter((c) => c.group !== "professional");
+  const facts = [
+    { value: String(cases.length), label: "In-depth case studies" },
+    { value: String(dashboards.length), label: "Power BI dashboards" },
+    { value: String(pro.length), label: "Google professional certificates" },
+    { value: "2026", label: "BS Computer Science" },
+  ];
+
   return (
-    <div className="mx-auto max-w-6xl px-5 pb-16 sm:px-8">
-      <header className="rise flex flex-col-reverse gap-8 py-14 md:flex-row md:items-center">
-        <div className="flex max-w-2xl flex-1 flex-col gap-4">
-          <h1 className="font-display text-[clamp(40px,6vw,64px)] font-bold leading-[1.02] tracking-[-0.03em]">About</h1>
-          <p className="text-lg">
-            I am a data analyst from Multan with a BS in Computer Science. I like questions where the obvious answer might be wrong, so I write my rules down before I look at the data and publish the result either way.
-          </p>
-          <p className="text-muted">Looking for my first full-time data role. Happy to talk about any project on this site.</p>
-        </div>
-        <Image src="/Profile_Picture.png" alt="Muhammad Haris" width={220} height={260} className="h-[220px] w-[190px] rounded-2xl object-cover ring-1 ring-line" />
-      </header>
-
-      <Block title="Skills">
-        <div className="grid gap-5 sm:grid-cols-3">
-          {skills.map((s) => (
-            <div key={s.group} className="rounded-2xl bg-card p-5">
-              <h3 className="mb-3 font-semibold">{s.group}</h3>
-              <ul className="flex flex-col gap-1.5 text-[15px] text-muted">{s.items.map((i) => <li key={i}>{i}</li>)}</ul>
+    <div className="pb-8">
+      <section className="relative overflow-hidden border-b border-line">
+        <div aria-hidden className="glow pointer-events-none absolute -top-24 right-0 -z-10 h-[460px] w-[min(560px,100%)] rounded-full bg-[radial-gradient(circle,rgba(255,122,89,0.2)_0%,transparent_70%)]" />
+        <div className="mx-auto grid max-w-6xl items-center gap-10 px-5 py-16 sm:px-8 md:grid-cols-[minmax(0,1fr)_320px] md:py-24">
+          <div className="rise flex flex-col gap-6">
+            <p className="text-[15px] text-muted">About</p>
+            <h1 className="font-display text-[clamp(38px,5.5vw,62px)] font-bold leading-[1.04] tracking-[-0.03em]">
+              A data analyst who checks the answer before trusting it.
+            </h1>
+            <p className="max-w-2xl text-lg text-muted">
+              I am Muhammad Haris, a Computer Science graduate from Multan. I like questions where the obvious answer might be wrong, so I fix my rules before I look at the data and publish the result whichever way it falls. I am looking for my first full-time data analyst role.
+            </p>
+            <div className="flex flex-wrap gap-3">
+              <Link href="/contact" className="lift rounded-full bg-accent px-6 py-3.5 font-semibold text-on-accent">Get in touch</Link>
+              <a href="/cv.pdf" target="_blank" rel="noreferrer" className="rounded-full border border-line px-6 py-3.5 font-semibold transition-colors hover:border-ink">Download CV</a>
             </div>
-          ))}
-        </div>
-      </Block>
-
-      <Block title="Education">
-        <div className="border-t border-line">
-          {education.map((e) => (
-            <div key={e.school} className="grid gap-1 border-b border-line py-5 md:grid-cols-[minmax(0,1fr)_140px] md:gap-6">
-              <div>
-                <div className="font-semibold">{e.degree}</div>
-                <div className="text-[15px] text-muted">{e.school}</div>
-              </div>
-              <div className="text-[15px] text-muted md:text-right">{e.period}</div>
-            </div>
-          ))}
-        </div>
-      </Block>
-
-      <Block title="Professional certificates">
-        <CertList items={specializationCertificates.filter((c) => c.group === "professional")} />
-      </Block>
-
-      <Block title="Other certifications">
-        <CertList items={specializationCertificates.filter((c) => c.group !== "professional")} />
-      </Block>
-    </div>
-  );
-}
-
-type Cert = (typeof specializationCertificates)[number];
-
-function CertList({ items }: { items: Cert[] }) {
-  return (
-    <div className="border-t border-line">
-      {items.map((c) => (
-        <details key={c.name} className="group border-b border-line py-5">
-          <summary className="flex cursor-pointer list-none flex-wrap items-baseline justify-between gap-3">
-            <span className="font-semibold">{c.name}</span>
-            <span className="text-[15px] text-muted">{c.issuer} <span className="inline-block transition-transform group-open:rotate-90">›</span></span>
-          </summary>
-          <div className="mt-3 flex flex-col gap-2 text-[15px] text-muted">
-            <p>{c.summary}</p>
-            {c.courses.length > 1 && (
-              <ul className="flex flex-col gap-1">{c.courses.map((k) => <li key={k.name}><a href={k.href} target="_blank" rel="noreferrer" className="hover:text-accent">{k.name} ↗</a></li>)}</ul>
-            )}
-            <a href={c.href} target="_blank" rel="noreferrer" className="font-semibold text-ink hover:text-accent">View credential ↗</a>
           </div>
-        </details>
-      ))}
+          <Image src="/Profile_Picture.png" alt="Muhammad Haris" width={320} height={380} priority className="rise h-[300px] w-full max-w-[320px] rounded-3xl object-cover ring-1 ring-line md:h-[380px]" style={{ animationDelay: "150ms" }} />
+        </div>
+      </section>
+
+      <div className="mx-auto max-w-6xl px-5 sm:px-8">
+        <Reveal>
+          <div className="my-14 grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-line bg-line md:grid-cols-4">
+            {facts.map((f) => (
+              <div key={f.label} className="bg-bg p-6">
+                <div className="font-display text-[clamp(30px,4vw,44px)] font-bold text-accent"><CountUp value={f.value} /></div>
+                <div className="text-[15px] text-muted">{f.label}</div>
+              </div>
+            ))}
+          </div>
+        </Reveal>
+
+        <Block title="How I work">
+          <div className="grid gap-5 md:grid-cols-3">
+            {principles.map((p, i) => (
+              <Reveal key={p.title} delay={i * 80}>
+                <div className="h-full rounded-2xl bg-card p-7">
+                  <h3 className="mb-3 font-display text-xl font-semibold">{p.title}</h3>
+                  <p className="text-muted">{p.body}</p>
+                </div>
+              </Reveal>
+            ))}
+          </div>
+        </Block>
+
+        <Block title="Skills">
+          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            {skills.map((s, i) => (
+              <Reveal key={s.group} delay={i * 60}>
+                <div className="h-full rounded-2xl border border-line p-6">
+                  <h3 className="mb-4 font-semibold">{s.group}</h3>
+                  <ul className="flex flex-col gap-2.5 text-[15px] text-muted">{s.items.map((it) => <li key={it}>{it}</li>)}</ul>
+                </div>
+              </Reveal>
+            ))}
+          </div>
+        </Block>
+
+        <Block title="Education">
+          <div className="grid gap-5 md:grid-cols-2">
+            {education.slice(0, 2).map((e) => (
+              <div key={e.school} className="rounded-2xl bg-card p-7">
+                <div className="mb-1 text-[15px] text-muted">{e.period}</div>
+                <div className="font-display text-2xl font-semibold">{e.degree}</div>
+                <div className="mt-1 text-muted">{e.school}</div>
+              </div>
+            ))}
+          </div>
+        </Block>
+
+        <Block title="Professional certificates">
+          <div className="grid gap-5 md:grid-cols-3">
+            {pro.map((c) => (
+              <div key={c.name} className="flex flex-col gap-4 rounded-2xl border border-line p-7">
+                <div className="text-sm font-semibold text-accent">{c.issuer}</div>
+                <div className="font-display text-xl font-semibold leading-snug">{c.name}</div>
+                <p className="text-[15px] text-muted">{c.summary}</p>
+                <details className="group mt-auto">
+                  <summary className="cursor-pointer list-none text-[15px] font-semibold">
+                    {c.courses.length} courses <span className="inline-block transition-transform group-open:rotate-90">›</span>
+                  </summary>
+                  <ul className="mt-3 flex flex-col gap-1.5 text-[14px] text-muted">
+                    {c.courses.map((k) => <li key={k.name}><a href={k.href} target="_blank" rel="noreferrer" className="hover:text-accent">{k.name} ↗</a></li>)}
+                  </ul>
+                </details>
+                <a href={c.href} target="_blank" rel="noreferrer" className="text-[15px] font-semibold hover:text-accent">View credential ↗</a>
+              </div>
+            ))}
+          </div>
+        </Block>
+
+        <Block title="Other certifications">
+          <div className="border-t border-line">
+            {other.map((c) => (
+              <a key={c.name} href={c.href} target="_blank" rel="noreferrer" className="flex flex-wrap items-baseline justify-between gap-3 border-b border-line px-2 py-5 transition-all hover:bg-card hover:pl-5">
+                <span className="font-semibold">{c.name}</span>
+                <span className="text-[15px] text-muted">{c.issuer} ↗</span>
+              </a>
+            ))}
+          </div>
+        </Block>
+      </div>
     </div>
   );
 }
 
 function Block({ title, children }: { title: string; children: React.ReactNode }) {
   return (
-    <Reveal>
-      <section className="py-10">
-        <h2 className="mb-5 font-display text-3xl font-bold tracking-tight">{title}</h2>
-        {children}
-      </section>
-    </Reveal>
+    <section className="py-12">
+      <Reveal>
+        <h2 className="mb-7 font-display text-[clamp(28px,3.5vw,40px)] font-bold tracking-tight">{title}</h2>
+      </Reveal>
+      {children}
+    </section>
   );
 }

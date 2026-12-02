@@ -7,6 +7,7 @@ export const nav = [
   { label: "Work", href: "/work" },
   { label: "Dashboards", href: "/dashboards" },
   { label: "About", href: "/about" },
+  { label: "Contact", href: "/contact" },
   ...(showOffTheClock ? [{ label: "Off the clock", href: "/off-the-clock" }] : []),
 ];
 
@@ -207,7 +208,22 @@ export const apps = [
 export const appNames = ["Cadence", "InsightForge", "Side Project", "Portfolio Project"];
 
 export const skills = [
-  { group: "Query and model", items: ["SQL (PostgreSQL, DuckDB)", "dbt", "Python (pandas, scikit-learn)", "R"] },
-  { group: "Report", items: ["Power BI (DAX)", "Tableau", "Next.js sites for live findings"] },
-  { group: "Method", items: ["Pre-registration", "Causal inference", "Survival analysis", "Forecast evaluation"] },
+  { group: "Query and analyse", items: ["SQL (PostgreSQL, DuckDB)", "Python (pandas, scikit-learn)", "Statistics and A/B testing", "Causal inference, survival analysis"] },
+  { group: "Visualise and report", items: ["Power BI and DAX", "Tableau", "KPI design", "Decision memos for non-technical readers"] },
+  { group: "Data pipeline", items: ["dbt models and tests", "Data cleaning and validation", "Scheduled collection with GitHub Actions"] },
+  { group: "Ways of working", items: ["Pre-registered decision rules", "Forecast and model evaluation", "Project planning and Agile"] },
 ];
+
+export const principles = [
+  { title: "Write the rule first", body: "The outcome, the method and the bar for success are fixed before I look at the data, so the answer cannot bend the question." },
+  { title: "Grade against reality", body: "Forecasts are sealed before the outcome exists; estimates are marked against a known answer wherever one exists." },
+  { title: "Publish either way", body: "Null results and failed checks are reported as findings, with the reason, not rewritten into a win." },
+];
+
+export const contact = {
+  email: "hariskhokhar975@gmail.com",
+  phone: "+92 312 7202135",
+  location: "Multan, Pakistan",
+  linkedin: "https://www.linkedin.com/in/muhammad-haris-khokhar/",
+  github: "https://github.com/Muhammad-Haris-3",
+};
