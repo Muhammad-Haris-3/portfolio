@@ -1,43 +1,110 @@
-import { Navigation } from './components/Navigation';
-import { Hero } from './components/Hero';
-import { About } from './components/About';
-import { Education } from './components/Education';
-import { Skills } from './components/Skills';
-import { Certificates } from './components/Certificates';
-import { Projects } from './components/Projects';
-import { Dashboards } from './components/Dashboards';
-import { Contact } from './components/Contact';
+import Link from "next/link";
+import Image from "next/image";
+import { cases, showOffTheClock, apps, appNames } from "@/content/site";
+import { dashboards } from "@/content/dashboards";
+import { projects } from "@/content/portfolio";
+import { Reveal } from "./components/Reveal";
+
+const slug = (s: string) => s.toLowerCase();
 
 export default function Home() {
+  const dataProjects = projects.filter((p) => !appNames.includes(p.name)).length;
   return (
-    <main className="min-h-screen bg-black text-white overflow-x-hidden selection:bg-yellow-500/25 selection:text-white">
-      {/* Decorative top grid overlay */}
-      <div className="pointer-events-none fixed inset-0 -z-20 bg-[radial-gradient(circle_at_top_left,rgba(234,179,8,0.06),transparent_35%),radial-gradient(circle_at_top_right,rgba(234,179,8,0.04),transparent_30%),linear-gradient(180deg,#000000_0%,#090909_50%,#000000_100%)]" />
-      <div className="pointer-events-none fixed inset-0 -z-10 bg-[linear-gradient(rgba(234,179,8,0.015)_1px,transparent_1px),linear-gradient(90deg,rgba(234,179,8,0.015)_1px,transparent_1px)] bg-size-[60px_60px] opacity-20 mask-[linear-gradient(to_bottom,black,transparent_95%)]" />
-
-      <Navigation />
-      <Hero />
-      <About />
-      <Education />
-      <Skills />
-      <Certificates />
-      <Projects />
-      <Dashboards />
-      <Contact />
-
-      <footer className="py-12 bg-black text-center border-t border-yellow-500/10">
-        <div className="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6">
-          <div className="text-left">
-            <h3 className="text-xl font-bold tracking-tight text-white uppercase">Muhammad Haris</h3>
-            <p className="text-xs text-gray-500 mt-1 uppercase tracking-widest">Data Analyst Portfolio © 2026</p>
-          </div>
-          <div className="flex gap-1">
-            <span className="w-2 h-2 bg-yellow-500 rounded-full animate-pulse"></span>
-            <span className="w-2 h-2 bg-yellow-500 rounded-full animate-pulse" style={{ animationDelay: '0.2s' }}></span>
-            <span className="w-2 h-2 bg-yellow-500 rounded-full animate-pulse" style={{ animationDelay: '0.4s' }}></span>
+    <div className="mx-auto max-w-6xl px-5 sm:px-8">
+      <section className="relative flex flex-col-reverse items-start gap-10 py-16 sm:py-24 md:flex-row md:items-center md:gap-14">
+        <div aria-hidden className="glow pointer-events-none absolute -top-16 left-0 -z-10 h-[420px] w-[min(520px,100%)] md:left-[30%] rounded-full bg-[radial-gradient(circle,rgba(255,122,89,0.24)_0%,transparent_70%)]" />
+        <div className="flex flex-1 flex-col gap-6">
+          <p className="rise flex items-center gap-2.5 text-[15px] text-muted">
+            <span className="breathe h-2 w-2 rounded-full bg-accent" />
+            Data analyst · Multan, Pakistan · Open to full-time roles
+          </p>
+          <h1 className="rise font-display text-[clamp(40px,6vw,68px)] font-bold leading-[1.02] tracking-[-0.03em]" style={{ animationDelay: "100ms" }}>
+            I test the claim before I chart it.
+          </h1>
+          <p className="rise max-w-xl text-lg text-muted" style={{ animationDelay: "200ms" }}>
+            I write the analysis down before the data arrives, then grade it against what actually happened. Five case studies and {dashboards.length} Power BI dashboards below.
+          </p>
+          <div className="rise flex flex-wrap gap-3" style={{ animationDelay: "300ms" }}>
+            <Link href="#work" className="lift rounded-full bg-accent px-6 py-3.5 font-semibold text-on-accent">See selected work</Link>
+            <a href="/cv.pdf" target="_blank" rel="noreferrer" className="rounded-full border border-line px-6 py-3.5 font-semibold transition-colors hover:border-ink">Download CV</a>
           </div>
         </div>
-      </footer>
-    </main>
+        <Image src="/Profile_Picture.png" alt="Muhammad Haris" width={260} height={300} priority className="rise h-[220px] w-[190px] flex-none rounded-2xl object-cover ring-1 ring-line sm:h-[300px] sm:w-[260px]" style={{ animationDelay: "250ms" }} />
+      </section>
+
+      <section id="work" className="py-12">
+        <Head title="Selected work" link={{ href: "/work", label: `All ${dataProjects} projects` }} />
+        <div className="border-t border-line">
+          {cases.map((c, i) => (
+            <Reveal key={c.slug} delay={i * 70}>
+              <Link href={`/work/${c.slug}`} className="group grid gap-2 border-b border-line px-2 py-7 transition-all hover:bg-card hover:pl-5 md:grid-cols-[200px_minmax(0,1fr)_210px] md:items-baseline md:gap-6">
+                <span className="font-display text-2xl font-semibold">{c.name}</span>
+                <span className="text-[17px]">{c.finding}</span>
+                <span className="text-sm text-muted md:text-right">
+                  {c.tags} <span className="inline-block transition-transform group-hover:translate-x-1">→</span>
+                </span>
+              </Link>
+            </Reveal>
+          ))}
+        </div>
+      </section>
+
+      <section className="py-12">
+        <Head title="Power BI dashboards" link={{ href: "/dashboards", label: `All ${dashboards.length} dashboards` }} />
+        <div className="grid grid-cols-2 gap-4 md:grid-cols-4">
+          {dashboards.slice(0, 8).map((d, i) => (
+            <Reveal key={d.name} delay={(i % 4) * 60}>
+              <Link href={`/dashboards/${slug(d.name)}`} className="group lift flex flex-col gap-2.5">
+                <span className="overflow-hidden rounded-xl border border-line">
+                  <Image src={d.images[0].src} alt={d.images[0].alt} width={600} height={337} className="aspect-video w-full object-cover transition-transform duration-500 group-hover:scale-105" />
+                </span>
+                <span className="text-[15px] font-semibold">{d.name}</span>
+              </Link>
+            </Reveal>
+          ))}
+        </div>
+      </section>
+
+      {showOffTheClock && (
+        <section className="py-12">
+          <Head title="Off the clock" link={{ href: "/off-the-clock", label: "More about me" }} />
+          <div className="grid grid-cols-2 gap-4 md:grid-cols-4">
+            {[
+              { label: "Typing", big: "107 wpm", small: "98% accuracy, best 60-second test" },
+              { label: "Routine", big: "Every session logged", small: "Plan, start, end, plan vs actual" },
+              { label: "Ideas", big: "Philosophy and research", small: "Questions I keep thinking about" },
+              { label: "Apps I build", big: apps[0].name, small: apps[0].what },
+            ].map((o) => (
+              <Link key={o.label} href="/off-the-clock" className="lift flex flex-col gap-2 rounded-2xl bg-card p-5">
+                <span className="text-sm font-semibold text-accent">{o.label}</span>
+                <span className="font-display text-2xl font-semibold leading-tight">{o.big}</span>
+                <span className="text-sm text-muted">{o.small}</span>
+              </Link>
+            ))}
+          </div>
+        </section>
+      )}
+
+      <Reveal>
+        <section className="my-12 flex flex-wrap gap-10 border-t border-line py-12">
+          <h2 className="flex-[1_1_220px] font-display text-4xl font-bold tracking-tight">About</h2>
+          <div className="flex flex-[2_1_460px] flex-col gap-4">
+            <p className="text-lg">
+              BS Computer Science from Bahauddin Zakariya University (2026), Google Data Analytics and Advanced Data Analytics certified. I work in SQL, Python, Power BI and dbt.
+            </p>
+            <Link href="/about" className="font-semibold transition-colors hover:text-accent">Education, certifications and skills →</Link>
+          </div>
+        </section>
+      </Reveal>
+    </div>
+  );
+}
+
+function Head({ title, link }: { title: string; link: { href: string; label: string } }) {
+  return (
+    <div className="mb-6 flex flex-wrap items-baseline justify-between gap-4">
+      <h2 className="font-display text-4xl font-bold tracking-tight">{title}</h2>
+      <Link href={link.href} className="text-[15px] text-muted transition-colors hover:text-accent">{link.label} →</Link>
+    </div>
   );
 }
