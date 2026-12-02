@@ -16,7 +16,7 @@ export function Nav() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-bg/85 backdrop-blur">
-      <nav className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-6 gap-y-2 px-5 py-4 sm:px-8">
+      <nav className="wrap flex flex-wrap items-center justify-between gap-x-6 gap-y-2 py-4">
         <Link href="/" onClick={toTop("/")} className="font-display text-lg font-bold">
           Muhammad Haris
         </Link>

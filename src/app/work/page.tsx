@@ -10,7 +10,7 @@ export default function WorkPage() {
   const rest = projects.filter((p) => !caseNames.has(p.name) && !appNames.includes(p.name));
 
   return (
-    <div className="mx-auto max-w-6xl px-5 pb-16 sm:px-8">
+    <div className="wrap pb-16">
       <header className="rise flex max-w-3xl flex-col gap-4 py-14">
         <h1 className="font-display text-[clamp(40px,6vw,64px)] font-bold leading-[1.02] tracking-[-0.03em]">Work</h1>
         <p className="text-lg text-muted">Five case studies first, then everything else. Most projects fix their rules before the data arrives, and several publish a null result.</p>

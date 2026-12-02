@@ -20,28 +20,33 @@ export default async function DashboardPage({ params }: { params: Promise<{ slug
   if (!d) notFound();
 
   return (
-    <article className="mx-auto max-w-6xl px-5 pb-16 sm:px-8">
-      <Link href="/dashboards" className="mt-8 inline-block text-[15px] text-muted transition-colors hover:text-ink">← All dashboards</Link>
-      <header className="rise flex max-w-3xl flex-col gap-4 pb-8 pt-10">
-        <p className="text-[15px] text-muted">{d.tags.join(" · ")}</p>
-        <h1 className="font-display text-[clamp(34px,5vw,56px)] font-bold leading-[1.05] tracking-[-0.03em]">{d.title}</h1>
-        <p className="text-lg">{d.insight}</p>
-        <div className="flex flex-wrap gap-3 pt-2">
-          <a href={d.pbix} className="lift rounded-full bg-accent px-5 py-3 font-semibold text-on-accent">Download .pbix</a>
-          <a href={d.code} target="_blank" rel="noreferrer" className="rounded-full border border-line px-5 py-3 font-semibold transition-colors hover:border-ink">Code</a>
-          {d.project && (
-            <a href={d.project} target="_blank" rel="noreferrer" className="rounded-full border border-line px-5 py-3 font-semibold transition-colors hover:border-ink">Project</a>
-          )}
-        </div>
-      </header>
-
-      <div className="flex flex-col gap-6">
-        {d.images.map((img) => (
-          <a key={img.src} href={img.src} target="_blank" rel="noreferrer" title="Open full size">
-            <Image src={img.src} alt={img.alt} width={1800} height={1012} className="w-full rounded-2xl border border-line" priority />
+    <article className="wrap pb-16">
+      <section className="screen py-8">
+        <Link href="/dashboards" className="mb-6 inline-block self-start text-[15px] text-muted transition-colors hover:text-ink">← All dashboards</Link>
+        <div className="grid items-center gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] lg:gap-12">
+          <header className="rise flex flex-col gap-4">
+            <p className="text-[15px] text-muted">{d.tags.join(" · ")}</p>
+            <h1 className="font-display text-[clamp(30px,min(3.4vw,7svh),56px)] font-bold leading-[1.05] tracking-[-0.03em]">{d.title}</h1>
+            <p className="text-lg text-muted">{d.insight}</p>
+            <div className="flex flex-wrap gap-3 pt-2">
+              <a href={d.pbix} className="lift rounded-full bg-accent px-5 py-3 font-semibold text-on-accent">Download .pbix</a>
+              <a href={d.code} target="_blank" rel="noreferrer" className="rounded-full border border-line px-5 py-3 font-semibold transition-colors hover:border-ink">Code</a>
+              {d.project && (
+                <a href={d.project} target="_blank" rel="noreferrer" className="rounded-full border border-line px-5 py-3 font-semibold transition-colors hover:border-ink">Project</a>
+              )}
+            </div>
+          </header>
+          <a href={d.images[0].src} target="_blank" rel="noreferrer" title="Open full size" className="rise" style={{ animationDelay: "150ms" }}>
+            <Image src={d.images[0].src} alt={d.images[0].alt} width={1800} height={1012} priority className="max-h-[calc(100svh-var(--nav-h)-120px)] w-full rounded-2xl border border-line object-contain" />
           </a>
-        ))}
-      </div>
+        </div>
+      </section>
+
+      {d.images.slice(1).map((img) => (
+        <a key={img.src} href={img.src} target="_blank" rel="noreferrer" title="Open full size" className="mb-8 block">
+          <Image src={img.src} alt={img.alt} width={1800} height={1012} className="w-full rounded-2xl border border-line" />
+        </a>
+      ))}
 
       {d.explore && (
         <section className="mt-12 rounded-2xl border border-line bg-card p-5 sm:p-7">

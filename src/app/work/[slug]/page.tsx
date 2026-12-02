@@ -24,17 +24,18 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
   const next = cases[(i + 1) % cases.length];
 
   return (
-    <article className="mx-auto max-w-6xl px-5 sm:px-8">
-      <Link href="/work" className="mt-8 inline-block text-[15px] text-muted transition-colors hover:text-ink">← All work</Link>
+    <article className="wrap">
+      <section className="screen py-8">
+      <Link href="/work" className="inline-block self-start text-[15px] text-muted transition-colors hover:text-ink">← All work</Link>
 
-      <header className="rise flex max-w-3xl flex-col gap-5 pb-10 pt-10">
+      <header className="rise flex max-w-4xl flex-col gap-5 py-8">
         <p className="text-[15px] text-muted">{c.kicker}</p>
-        <h1 className="font-display text-[clamp(40px,6vw,64px)] font-bold leading-[1.02] tracking-[-0.03em]">{c.name}</h1>
-        <p className="text-xl">{c.intro}</p>
+        <h1 className="display font-display font-bold">{c.name}</h1>
+        <p className="max-w-3xl text-xl">{c.intro}</p>
         <div className="flex flex-wrap gap-3 pt-2">
           {c.links.map((l, k) => (
             <a key={l.href} href={l.href} target="_blank" rel="noreferrer"
-              className={k === 0 ? "lift rounded-full bg-accent px-5 py-3 font-semibold text-on-accent" : "rounded-full border border-line px-5 py-3 font-semibold transition-colors hover:border-ink"}>
+              className={k === 0 ? "lift rounded-full bg-accent py-3 font-semibold text-on-accent" : "rounded-full border border-line py-3 font-semibold transition-colors hover:border-ink"}>
               {l.label}
             </a>
           ))}
@@ -49,6 +50,8 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
           </div>
         ))}
       </div>
+
+      </section>
 
       {c.image && (
         <Reveal>

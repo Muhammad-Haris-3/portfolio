@@ -10,29 +10,32 @@ const slug = (s: string) => s.toLowerCase();
 export default function Home() {
   const dataProjects = projects.filter((p) => !appNames.includes(p.name)).length;
   return (
-    <div className="mx-auto max-w-6xl px-5 sm:px-8">
-      <section className="relative flex flex-col-reverse items-start gap-10 py-16 sm:py-24 md:flex-row md:items-center md:gap-14">
-        <div aria-hidden className="glow pointer-events-none absolute -top-16 left-0 -z-10 h-[420px] w-[min(520px,100%)] md:left-[30%] rounded-full bg-[radial-gradient(circle,rgba(255,122,89,0.24)_0%,transparent_70%)]" />
-        <div className="flex flex-1 flex-col gap-6">
-          <p className="rise flex items-center gap-2.5 text-[15px] text-muted">
-            <span className="breathe h-2 w-2 rounded-full bg-accent" />
-            Data analyst · Multan, Pakistan · Open to full-time roles
-          </p>
-          <h1 className="rise font-display text-[clamp(40px,6vw,68px)] font-bold leading-[1.02] tracking-[-0.03em]" style={{ animationDelay: "100ms" }}>
-            I test the claim before I chart it.
-          </h1>
-          <p className="rise max-w-xl text-lg text-muted" style={{ animationDelay: "200ms" }}>
-            I write the analysis down before the data arrives, then grade it against what actually happened. Five case studies and {dashboards.length} Power BI dashboards below.
-          </p>
-          <div className="rise flex flex-wrap gap-3" style={{ animationDelay: "300ms" }}>
-            <a href="#work" className="lift rounded-full bg-accent px-6 py-3.5 font-semibold text-on-accent">See selected work</a>
-            <a href="/cv.pdf" target="_blank" rel="noreferrer" className="rounded-full border border-line px-6 py-3.5 font-semibold transition-colors hover:border-ink">Download CV</a>
+    <div className="wrap">
+      <section className="screen relative py-8">
+        <div aria-hidden className="glow pointer-events-none absolute -top-16 left-0 -z-10 h-[420px] w-[min(620px,100%)] rounded-full bg-[radial-gradient(circle,rgba(255,122,89,0.24)_0%,transparent_70%)] md:left-[25%]" />
+        <div className="grid items-center gap-8 md:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)] md:gap-14">
+          <div className="order-2 flex flex-col gap-5 md:order-1">
+            <p className="rise flex items-center gap-2.5 text-[15px] text-muted">
+              <span className="breathe h-2 w-2 rounded-full bg-accent" />
+              Data analyst · Multan, Pakistan · Open to full-time roles
+            </p>
+            <h1 className="rise display font-display font-bold" style={{ animationDelay: "100ms" }}>
+              I test the claim before I chart it.
+            </h1>
+            <p className="rise max-w-2xl text-lg text-muted" style={{ animationDelay: "200ms" }}>
+              I write the analysis down before the data arrives, then grade it against what actually happened. Five case studies and {dashboards.length} Power BI dashboards below.
+            </p>
+            <div className="rise flex flex-wrap gap-3 pt-1" style={{ animationDelay: "300ms" }}>
+              <a href="#work" className="lift rounded-full bg-accent px-6 py-3.5 font-semibold text-on-accent">See selected work</a>
+              <a href="/cv.pdf" target="_blank" rel="noreferrer" className="rounded-full border border-line px-6 py-3.5 font-semibold transition-colors hover:border-ink">Download CV</a>
+            </div>
           </div>
+          <Image src="/Profile_Picture.png" alt="Muhammad Haris" width={640} height={760} priority
+            className="rise order-1 h-[min(300px,40svh)] w-full rounded-3xl object-cover object-top ring-1 ring-line md:order-2 md:h-[min(640px,calc(100svh-var(--nav-h)-64px))]" style={{ animationDelay: "250ms" }} />
         </div>
-        <Image src="/Profile_Picture.png" alt="Muhammad Haris" width={260} height={300} priority className="rise h-[220px] w-[190px] flex-none rounded-2xl object-cover ring-1 ring-line sm:h-[300px] sm:w-[260px]" style={{ animationDelay: "250ms" }} />
       </section>
 
-      <section id="work" className="py-12">
+      <section id="work" className="py-14">
         <Head title="Selected work" link={{ href: "/work", label: `All ${dataProjects} projects` }} />
         <div className="border-t border-line">
           {cases.map((c, i) => (

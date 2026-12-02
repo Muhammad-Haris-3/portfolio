@@ -11,13 +11,13 @@ export function Footer() {
   return (
     <footer className="border-t border-line">
       {!onContact && (
-        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-6 px-5 pb-10 pt-12 sm:px-8">
+        <div className="wrap flex flex-wrap items-center justify-between gap-6 pb-10 pt-12">
           <h2 className="font-display text-[clamp(28px,4vw,44px)] font-bold leading-[1.05] tracking-tight">Hiring a data analyst?</h2>
           <Link href="/contact" className="lift rounded-full bg-accent px-6 py-3 font-semibold text-on-accent">Get in touch</Link>
         </div>
       )}
       <div className={onContact ? "" : "border-t border-line"}>
-        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-5 py-6 text-[15px] sm:px-8">
+        <div className="wrap flex flex-wrap items-center justify-between gap-4 py-6 text-[15px]">
           <p className="text-muted">Muhammad Haris · {contact.location} · 2026</p>
           <div className="flex gap-6 font-semibold">
             <a href={contact.linkedin} target="_blank" rel="noreferrer" className="transition-colors hover:text-accent">LinkedIn</a>
