@@ -19,19 +19,19 @@ export default function ContactPage() {
     <div>
       <section className="relative overflow-hidden border-b border-line">
         <div aria-hidden className="glow pointer-events-none absolute -top-24 left-0 -z-10 h-[460px] w-[min(560px,100%)] rounded-full bg-[radial-gradient(circle,rgba(255,122,89,0.22)_0%,transparent_70%)] md:left-[25%]" />
-        <div className="mx-auto max-w-6xl px-5 py-20 sm:px-8 md:py-28">
-          <div className="rise flex max-w-3xl flex-col gap-6">
+        <div className="mx-auto max-w-6xl px-5 py-12 sm:px-8 md:py-14">
+          <div className="rise flex max-w-3xl flex-col gap-5">
             <p className="flex items-center gap-2.5 text-[15px] text-muted">
               <span className="breathe h-2 w-2 rounded-full bg-accent" />
               Open to full-time data analyst roles
             </p>
-            <h1 className="font-display text-[clamp(40px,6vw,68px)] font-bold leading-[1.02] tracking-[-0.03em]">Let&apos;s talk about your data.</h1>
+            <h1 className="font-display text-[clamp(38px,5vw,60px)] font-bold leading-[1.02] tracking-[-0.03em]">Let&apos;s talk about your data.</h1>
             <p className="max-w-2xl text-lg text-muted">
               Hiring, a project question, or a dataset you want a second look at: email is the quickest way to reach me. A line about the role or the problem helps me reply with something useful.
             </p>
           </div>
 
-          <div className="rise mt-12 flex flex-col gap-6 rounded-3xl border border-line bg-card p-7 sm:p-10 md:flex-row md:items-center md:justify-between" style={{ animationDelay: "150ms" }}>
+          <div className="rise mt-10 flex flex-col gap-6 rounded-3xl border border-line bg-card p-7 sm:p-9 md:flex-row md:items-center md:justify-between" style={{ animationDelay: "150ms" }}>
             <div className="min-w-0">
               <div className="mb-2 text-[15px] text-muted">Email</div>
               <div className="break-words font-display text-[clamp(17px,4.6vw,40px)] font-semibold">{contact.email}</div>
@@ -44,7 +44,7 @@ export default function ContactPage() {
         </div>
       </section>
 
-      <div className="mx-auto max-w-6xl px-5 py-14 sm:px-8">
+      <div className="mx-auto max-w-6xl px-5 py-12 sm:px-8">
         <div className="grid gap-5 sm:grid-cols-2">
           {channels.map((c, i) => (
             <Reveal key={c.label} delay={i * 70}>
