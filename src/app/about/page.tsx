@@ -22,7 +22,7 @@ export default function AboutPage() {
     <div className="pb-8">
       <section className="relative overflow-hidden border-b border-line">
         <div aria-hidden className="glow pointer-events-none absolute -top-24 right-0 -z-10 h-[460px] w-[min(560px,100%)] rounded-full bg-[radial-gradient(circle,rgba(255,122,89,0.2)_0%,transparent_70%)]" />
-        <div className="wrap screen py-8"><div className="grid items-center gap-8 md:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)] md:gap-14">
+        <div className="wrap screen py-8"><div className="grid grid-cols-[minmax(0,1fr)] items-center gap-8 md:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)] md:gap-14">
           <div className="rise order-2 flex flex-col gap-5 md:order-1">
             <p className="text-[15px] text-muted">About</p>
             <h1 className="display font-display font-bold">
@@ -36,7 +36,7 @@ export default function AboutPage() {
               <a href="/cv.pdf" target="_blank" rel="noreferrer" className="rounded-full border border-line px-6 py-3.5 font-semibold transition-colors hover:border-ink">Download CV</a>
             </div>
           </div>
-          <Image src="/Profile_Picture.png" alt="Muhammad Haris" width={640} height={760} priority className="rise order-1 h-[min(300px,40svh)] w-full rounded-3xl object-cover object-top ring-1 ring-line md:order-2 md:h-[min(640px,calc(100svh-var(--nav-h)-64px))]" style={{ animationDelay: "150ms" }} />
+          <Image src="/Profile_Picture.png" alt="Muhammad Haris" width={480} height={480} priority className="rise order-1 mx-auto aspect-square w-[min(160px,40vw)] rounded-full object-cover object-top ring-2 ring-accent/60 md:order-2 md:w-[min(340px,calc(100svh-var(--nav-h)-120px))]" style={{ animationDelay: "150ms" }} />
         </div></div>
       </section>
 

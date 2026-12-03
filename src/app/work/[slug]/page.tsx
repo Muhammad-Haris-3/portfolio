@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { notFound } from "next/navigation";
-import { cases } from "@/content/site";
+import { allWork as cases } from "@/content/site";
 import { CountUp } from "../../components/CountUp";
 import { Reveal } from "../../components/Reveal";
 import { Details } from "../../components/Details";
@@ -35,13 +35,14 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
         <div className="flex flex-wrap gap-3 pt-2">
           {c.links.map((l, k) => (
             <a key={l.href} href={l.href} target="_blank" rel="noreferrer"
-              className={k === 0 ? "lift rounded-full bg-accent py-3 font-semibold text-on-accent" : "rounded-full border border-line py-3 font-semibold transition-colors hover:border-ink"}>
+              className={k === 0 ? "lift rounded-full bg-accent px-5 py-3 font-semibold text-on-accent" : "rounded-full border border-line px-5 py-3 font-semibold transition-colors hover:border-ink"}>
               {l.label}
             </a>
           ))}
         </div>
       </header>
 
+      {c.facts && (
       <div className="grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-line bg-line md:grid-cols-4">
         {c.facts.map((f) => (
           <div key={f.label} className="bg-bg p-5">
@@ -50,6 +51,7 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
           </div>
         ))}
       </div>
+      )}
 
       </section>
 

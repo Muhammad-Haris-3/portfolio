@@ -246,7 +246,7 @@ export const specializationCertificates = [
     status: "Completed",
     href: "https://skills.yourlearning.ibm.com/certificate/share/9118dfc092ewogICJsZWFybmVyQ05VTSIgOiAiODgzMTMyN1JFRyIsCiAgIm9iamVjdElkIiA6ICJQTEFOLUJDMEZBRUU4RTQzOSIsCiAgIm9iamVjdFR5cGUiIDogIkFDVElWSVRZIgp97c8625d902-10",
     summary:
-      "IBM SkillsBuild credential covering data fundamentals — how data is collected, structured, and turned into analysis.",
+      "IBM SkillsBuild credential covering data fundamentals, how data is collected, structured, and turned into analysis.",
     courses: [],
   },
 ];
@@ -255,42 +255,42 @@ export const projects = [
   {
     name: "Sawtooth",
     summary:
-      "Medicare grades every nursing home on a quarterly average of nurse staffing, and an average is a lossy summary — so a home could post a respectable number while running skeleton crews every Sunday. Sawtooth tested that against 49.2 million daily timecards and 20,543 held-out inspections, with the decision rule committed to git the day before the model ran. It came back null: ΔAUC +0.0054 against a pre-registered 0.03, interval across zero. The reason is the finding — a facility's 10th-percentile staffing day correlates 0.955 with its quarterly mean, so the floor and the level are the same number and there was never anything for the daily data to add. A significant agency-staffing signal turned up while examining the wreckage; it is published as a hypothesis for someone else to pre-register rather than rewritten into the win.",
+      "Medicare grades every nursing home on a quarterly average of nurse staffing, and an average is a lossy summary, so a home could post a respectable number while running skeleton crews every Sunday. Sawtooth tested that against 49.2 million daily timecards and 20,543 held-out inspections, with the decision rule committed to git the day before the model ran. It came back null: ΔAUC +0.0054 against a pre-registered 0.03, interval across zero. The reason is the finding, a facility's 10th-percentile staffing day correlates 0.955 with its quarterly mean, so the floor and the level are the same number and there was never anything for the daily data to add. A significant agency-staffing signal turned up while examining the wreckage; it is published as a hypothesis for someone else to pre-register rather than rewritten into the win.",
     href: "https://sawtooth-henna.vercel.app",
     tags: ["Pre-registered", "Null Result", "DuckDB", "Live"],
   },
   {
     name: "Embargo",
     summary:
-      "A finished trial's results are not published when the sponsor submits them — they enter a quality-control review, and until it ends the registry shows nothing at all, so a result sitting in the queue is indistinguishable from one that was never reported. Embargo measures the wait nobody had put together (median 81 days; 13.6% exceed a year, across 26,984 of them) and estimates how many results are unreadable right now. Its estimator failed the check fixed in advance, missing by up to 90% against a 10% tolerance — so the site publishes no queue figure at all, and names the check that stopped it.",
+      "A finished trial's results are not published when the sponsor submits them, they enter a quality-control review, and until it ends the registry shows nothing at all, so a result sitting in the queue is indistinguishable from one that was never reported. Embargo measures the wait nobody had put together (median 81 days; 13.6% exceed a year, across 26,984 of them) and estimates how many results are unreadable right now. Its estimator failed the check fixed in advance, missing by up to 90% against a 10% tolerance, so the site publishes no queue figure at all, and names the check that stopped it.",
     href: "https://embargo-silk.vercel.app",
     tags: ["Right-Truncated Data", "Pre-registered", "PostgreSQL", "Live"],
   },
   {
     name: "Halflife",
     summary:
-      "npm keeps the per-version download split for seven days and then deletes it, so whether a security advisory actually moves anyone off the versions it names cannot be answered with data that exists today — only by someone who started keeping the record first. Halflife polls 39,998 packages weekly into a public git history. The control arm it was pitched with turned out not to exist: advised versions run eight to twelve years old against controls aged in weeks, and comparing them would have returned a large clean result that was pure artefact.",
+      "npm keeps the per-version download split for seven days and then deletes it, so whether a security advisory actually moves anyone off the versions it names cannot be answered with data that exists today, only by someone who started keeping the record first. Halflife polls 39,998 packages weekly into a public git history. The control arm it was pitched with turned out not to exist: advised versions run eight to twelve years old against controls aged in weeks, and comparing them would have returned a large clean result that was pure artefact.",
     href: "https://github.com/Muhammad-Haris-3/Halflife",
     tags: ["Event Study", "Pre-registered", "GitHub Actions", "Collecting"],
   },
   {
     name: "Endpoint",
     summary:
-      "Every clinical trial declares what it will measure before enrolling anyone, and ClinicalTrials.gov keeps every dated edit to that promise — but nobody had checked the whole registry for edits made after the data was in. Endpoint crawled the full version history of all 126,760 completed interventional trials. 72.2% never posted results. 19.9% changed their promised outcome after they could see the answer, and the project's main finding is why that number cannot be read as switching: trials that posted results are flagged 12 times as often as trials that posted nothing, so the sponsors who report best look like the worst offenders. It is the reporting rate, measured twice.",
+      "Every clinical trial declares what it will measure before enrolling anyone, and ClinicalTrials.gov keeps every dated edit to that promise, but nobody had checked the whole registry for edits made after the data was in. Endpoint crawled the full version history of all 126,760 completed interventional trials. 72.2% never posted results. 19.9% changed their promised outcome after they could see the answer, and the project's main finding is why that number cannot be read as switching: trials that posted results are flagged 12 times as often as trials that posted nothing, so the sponsors who report best look like the worst offenders. It is the reporting rate, measured twice.",
     href: "https://muhammad-haris-3.github.io/Endpoint/",
     tags: ["Research Integrity", "Pre-registered", "ClinicalTrials.gov", "Live"],
   },
   {
     name: "Downwind",
     summary:
-      "Punjab triggers school closures and smog emergencies on one air quality number per district, and for 26 of its 35 covered districts that number comes from a single instrument. Where it can be checked, the assumption does not hold well: on the first day of observation Lahore's ten stations disagreed by 78 AQI points — three health categories at once. Downwind records what the network says, and what it fails to say, continuously on GitHub Actions, and publishes nothing until 60 days and 150,000 station-hours fixed in advance are met.",
+      "Punjab triggers school closures and smog emergencies on one air quality number per district, and for 26 of its 35 covered districts that number comes from a single instrument. Where it can be checked, the assumption does not hold well: on the first day of observation Lahore's ten stations disagreed by 78 AQI points, three health categories at once. Downwind records what the network says, and what it fails to say, continuously on GitHub Actions, and publishes nothing until 60 days and 150,000 station-hours fixed in advance are met.",
     href: "https://github.com/Muhammad-Haris-3/Downwind",
     tags: ["Air Quality", "Pre-registered", "GitHub Actions", "Collecting"],
   },
   {
     name: "Actuary",
     summary:
-      "FEMA scores every US county for expected annual loss — $76.7bn nationally — and the figure directs grant money, while FEMA's own documentation says it is not meant to predict. This scores it against losses that arrived after the data that built it. Nearly a third of the index cannot be checked by anyone, and the obvious way to check the rest turns out to be measuring bureaucratic persistence.",
+      "FEMA scores every US county for expected annual loss, $76.7bn nationally, and the figure directs grant money, while FEMA's own documentation says it is not meant to predict. This scores it against losses that arrived after the data that built it. Nearly a third of the index cannot be checked by anyone, and the obvious way to check the rest turns out to be measuring bureaucratic persistence.",
     href: "https://actuary-ochre.vercel.app/",
     tags: ["Model Validation", "Out-of-Sample", "FEMA · NOAA · NFIP", "Live"],
   },
@@ -304,42 +304,42 @@ export const projects = [
   {
     name: "Longtail",
     summary:
-      "Every Steam launch is sized with a rule of thumb — year one is two to five times week one — and nobody publishes how wrong it is. Longtail forecasts a game's first-year demand from its first seven days and, on 3,889 games released in 2025, cut the typical error from 59% (the industry rule) and 55% (the best simple formula) to 46%, clearing a pre-registered bar. Since October 2026 every week's launches are forecast before their outcomes exist and graded at day 30, 90 and 365.",
+      "Every Steam launch is sized with a rule of thumb, year one is two to five times week one, and nobody publishes how wrong it is. Longtail forecasts a game's first-year demand from its first seven days and, on 3,889 games released in 2025, cut the typical error from 59% (the industry rule) and 55% (the best simple formula) to 46%, clearing a pre-registered bar. Since October 2026 every week's launches are forecast before their outcomes exist and graded at day 30, 90 and 365.",
     href: "https://github.com/Muhammad-Haris-3/Longtail",
     tags: ["Forecasting", "Gradient Boosting", "Pre-registered", "Live"],
   },
   {
     name: "Cadence",
     summary:
-      "A private, local time tracker for Windows: a Python sampler records which window is in front and whether input happened, a FastAPI service serves the data, and an opt-in Claude API call turns each day's digest into a short written summary — with a structured system prompt, API error handling, and the cost of every call printed.",
+      "A private, local time tracker for Windows: a Python sampler records which window is in front and whether input happened, a FastAPI service serves the data, and an opt-in Claude API call turns each day's digest into a short written summary, with a structured system prompt, API error handling, and the cost of every call printed.",
     href: "https://github.com/Muhammad-Haris-3/Cadence",
     tags: ["LLM Integration", "Claude API", "FastAPI", "Python"],
   },
   {
     name: "Downfall",
     summary:
-      "A station with no bikes records no demand, so the docks that fail most look like the docks nobody wants — and the data quietly recommends starving them further. Downfall watches all 2,508 New York bike-share stations, logs every stockout to an append-only register, and publishes no demand estimate until it has been marked against stations whose true demand was never hidden.",
+      "A station with no bikes records no demand, so the docks that fail most look like the docks nobody wants, and the data quietly recommends starving them further. Downfall watches all 2,508 New York bike-share stations, logs every stockout to an append-only register, and publishes no demand estimate until it has been marked against stations whose true demand was never hidden.",
     href: "https://downfall-sigma.vercel.app",
     tags: ["Censored Demand", "Survival Analysis", "GitHub Actions", "Live"],
   },
   {
     name: "Headway",
     summary:
-      "Transit agencies publish millions of arrival predictions and their own error bars, and nobody keeps score. Headway records the MBTA’s predictions before the outcome exists and grades them — currently collecting, and publishing no accuracy figure until a threshold fixed before the data existed is met.",
+      "Transit agencies publish millions of arrival predictions and their own error bars, and nobody keeps score. Headway records the MBTA’s predictions before the outcome exists and grades them, currently collecting, and publishing no accuracy figure until a threshold fixed before the data existed is met.",
     href: "https://headway-peach.vercel.app",
     tags: ["Data Engineering", "PostgreSQL", "FastAPI", "Live"],
   },
   {
     name: "Verdict",
     summary:
-      "A short piece on why most A/B tests are read wrong. Checking a test daily instead of once turns the 5% false-positive rate you were promised into 28.6% — measured live in the browser, with the correction derived rather than quoted.",
+      "A short piece on why most A/B tests are read wrong. Checking a test daily instead of once turns the 5% false-positive rate you were promised into 28.6%, measured live in the browser, with the correction derived rather than quoted.",
     href: "https://verdict-lime.vercel.app",
     tags: ["Statistics", "Experimentation", "Next.js", "Live"],
   },
   {
     name: "Triage",
     summary:
-      "A model that lost to counting. At the capacity a hospital actually has — a few hundred follow-up calls a month — a gradient-boosted model does not beat sorting by one column, and adding diagnosis features raised AUC while costing ten real patients.",
+      "A model that lost to counting. At the capacity a hospital actually has, a few hundred follow-up calls a month, a gradient-boosted model does not beat sorting by one column, and adding diagnosis features raised AUC while costing ten real patients.",
     href: "https://triage-brown.vercel.app",
     tags: ["Next.js", "FastAPI", "scikit-learn", "Live"],
   },
@@ -388,7 +388,7 @@ export const projects = [
   {
     name: "InsightForge",
     summary:
-      "A no-code analytics platform: upload a CSV and get quality checks, statistical tests, a predictive model, and a downloadable PDF report — backed by 203 automated tests across both layers.",
+      "A no-code analytics platform: upload a CSV and get quality checks, statistical tests, a predictive model, and a downloadable PDF report, backed by 203 automated tests across both layers.",
     href: "https://insight-forge-beta.vercel.app",
     tags: ["Next.js", "FastAPI", "scikit-learn", "Live"],
   },

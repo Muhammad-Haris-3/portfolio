@@ -1,13 +1,10 @@
 import Link from "next/link";
-import { projects } from "@/content/portfolio";
-import { cases, appNames } from "@/content/site";
+import { cases, more } from "@/content/site";
 import { Reveal } from "../components/Reveal";
 
 export const metadata = { title: "Work · Muhammad Haris" };
 
 export default function WorkPage() {
-  const caseNames = new Set(cases.map((c) => c.name));
-  const rest = projects.filter((p) => !caseNames.has(p.name) && !appNames.includes(p.name));
 
   return (
     <div className="wrap pb-16">
@@ -29,13 +26,13 @@ export default function WorkPage() {
 
       <h2 className="mb-4 font-display text-2xl font-semibold">More projects</h2>
       <div className="border-t border-line">
-        {rest.map((p, i) => (
-          <Reveal key={p.name} delay={(i % 6) * 40}>
-            <a href={p.href} target="_blank" rel="noreferrer" className="group grid gap-2 border-b border-line px-2 py-6 transition-all hover:bg-card hover:pl-5 md:grid-cols-[200px_minmax(0,1fr)_200px] md:items-baseline md:gap-6">
+        {more.map((p, i) => (
+          <Reveal key={p.slug} delay={(i % 6) * 40}>
+            <Link href={`/work/${p.slug}`} className="group grid gap-2 border-b border-line px-2 py-6 transition-all hover:bg-card hover:pl-5 md:grid-cols-[220px_minmax(0,1fr)_220px] md:items-baseline md:gap-6">
               <span className="font-display text-xl font-semibold">{p.name}</span>
-              <span className="line-clamp-2 text-muted group-hover:line-clamp-none">{p.summary}</span>
-              <span className="text-sm text-muted md:text-right">{p.tags.slice(0, 2).join(" · ")} ↗</span>
-            </a>
+              <span className="text-muted">{p.finding}</span>
+              <span className="text-sm text-muted md:text-right">{p.kicker} <span className="inline-block transition-transform group-hover:translate-x-1">→</span></span>
+            </Link>
           </Reveal>
         ))}
       </div>

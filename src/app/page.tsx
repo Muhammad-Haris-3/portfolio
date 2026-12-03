@@ -1,37 +1,52 @@
 import Link from "next/link";
 import Image from "next/image";
-import { cases, showOffTheClock, apps, appNames } from "@/content/site";
+import { cases, showOffTheClock, apps, allWork } from "@/content/site";
 import { dashboards } from "@/content/dashboards";
-import { projects } from "@/content/portfolio";
 import { Reveal } from "./components/Reveal";
 
 const slug = (s: string) => s.toLowerCase();
 
 export default function Home() {
-  const dataProjects = projects.filter((p) => !appNames.includes(p.name)).length;
+  const dataProjects = allWork.length;
   return (
     <div className="wrap">
       <section className="screen relative py-8">
-        <div aria-hidden className="glow pointer-events-none absolute -top-16 left-0 -z-10 h-[420px] w-[min(620px,100%)] rounded-full bg-[radial-gradient(circle,rgba(255,122,89,0.24)_0%,transparent_70%)] md:left-[25%]" />
-        <div className="grid items-center gap-8 md:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)] md:gap-14">
-          <div className="order-2 flex flex-col gap-5 md:order-1">
-            <p className="rise flex items-center gap-2.5 text-[15px] text-muted">
-              <span className="breathe h-2 w-2 rounded-full bg-accent" />
-              Data analyst · Multan, Pakistan · Open to full-time roles
-            </p>
+        <div aria-hidden className="glow pointer-events-none absolute -top-16 left-0 -z-10 h-[420px] w-[min(620px,100%)] rounded-full bg-[radial-gradient(circle,rgba(255,122,89,0.22)_0%,transparent_70%)] md:left-[20%]" />
+        <div className="grid grid-cols-[minmax(0,1fr)] items-center gap-10 lg:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)] lg:gap-16">
+          <div className="flex flex-col gap-6">
+            <div className="rise flex items-center gap-4">
+              <Image src="/Profile_Picture.png" alt="Muhammad Haris" width={192} height={192} priority className="h-20 w-20 flex-none rounded-full object-cover object-top ring-2 ring-accent/60 sm:h-24 sm:w-24" />
+              <div>
+                <div className="font-display text-xl font-semibold">Muhammad Haris</div>
+                <p className="flex items-center gap-2 text-[15px] text-muted">
+                  <span className="breathe h-2 w-2 rounded-full bg-accent" />
+                  Data analyst · Multan, Pakistan · Open to full-time roles
+                </p>
+              </div>
+            </div>
             <h1 className="rise display font-display font-bold" style={{ animationDelay: "100ms" }}>
               I test the claim before I chart it.
             </h1>
             <p className="rise max-w-2xl text-lg text-muted" style={{ animationDelay: "200ms" }}>
-              I write the analysis down before the data arrives, then grade it against what actually happened. Five case studies and {dashboards.length} Power BI dashboards below.
+              I write the analysis down before the data arrives, then grade it against what actually happened, and publish the result either way.
             </p>
             <div className="rise flex flex-wrap gap-3 pt-1" style={{ animationDelay: "300ms" }}>
               <a href="#work" className="lift rounded-full bg-accent px-6 py-3.5 font-semibold text-on-accent">See selected work</a>
               <a href="/cv.pdf" target="_blank" rel="noreferrer" className="rounded-full border border-line px-6 py-3.5 font-semibold transition-colors hover:border-ink">Download CV</a>
             </div>
           </div>
-          <Image src="/Profile_Picture.png" alt="Muhammad Haris" width={640} height={760} priority
-            className="rise order-1 h-[min(300px,40svh)] w-full rounded-3xl object-cover object-top ring-1 ring-line md:order-2 md:h-[min(640px,calc(100svh-var(--nav-h)-64px))]" style={{ animationDelay: "250ms" }} />
+          <dl className="rise grid grid-cols-3 gap-px overflow-hidden rounded-2xl border border-line bg-line lg:grid-cols-1" style={{ animationDelay: "250ms" }}>
+            {[
+              { v: String(dataProjects), l: "Analyst projects" },
+              { v: String(dashboards.length), l: "Power BI dashboards" },
+              { v: "3", l: "Google professional certificates" },
+            ].map((f) => (
+              <div key={f.l} className="bg-bg p-5 lg:px-7 lg:py-6">
+                <dt className="font-display text-[clamp(28px,3.6vw,48px)] font-bold leading-none text-accent">{f.v}</dt>
+                <dd className="mt-2 text-sm text-muted sm:text-[15px]">{f.l}</dd>
+              </div>
+            ))}
+          </dl>
         </div>
       </section>
 

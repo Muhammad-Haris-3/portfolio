@@ -18,7 +18,7 @@ export type CaseStudy = {
   finding: string;
   tags: string;
   intro: string;
-  facts: { value: string; label: string }[];
+  facts?: { value: string; label: string }[];
   question: string;
   approach: string[];
   details?: { label: string; items: string[] };
@@ -196,6 +196,149 @@ export const cases: CaseStudy[] = [
     links: [{ label: "Code", href: gh("Blackstart") }],
   },
 ];
+
+// Every other analyst project, each with its own page at /work/[slug].
+export const more: CaseStudy[] = [
+  {
+    slug: "sawtooth", name: "Sawtooth", kicker: "Pre-registered study · null result", tags: "DuckDB · Python",
+    finding: "Daily nurse-staffing data added nothing to Medicare's quarterly average when predicting inspection results.",
+    intro: "Medicare grades nursing homes on a quarterly average of nurse staffing. Sawtooth asked whether the daily detail hidden by that average predicts inspection results better.",
+    question: "Could a home post a respectable quarterly number while running skeleton crews every weekend, and would the daily data catch it?",
+    approach: ["Tested 49.2 million daily timecards against 20,543 held-out inspections, with the decision rule committed to git the day before the model ran."],
+    result: "Null: the gain in AUC was +0.0054 against a pre-registered 0.03, with the interval across zero. A home's worst staffing day correlates 0.955 with its quarterly mean, so the daily data had nothing new to add.",
+    limits: "An agency-staffing signal turned up afterwards. It is published as a hypothesis for someone else to test, not as a finding.",
+    image: "/dashboards/sawtooth-staffing.webp",
+    links: [{ label: "Live site", href: "https://sawtooth-henna.vercel.app" }, { label: "Code", href: gh("Sawtooth") }],
+  },
+  {
+    slug: "embargo", name: "Embargo", kicker: "Clinical trials · pre-registered", tags: "PostgreSQL · Python",
+    finding: "Trial results wait a median of 81 days in review before anyone can read them; 13.6% wait over a year.",
+    intro: "Submitted trial results enter a quality-control review, and until it ends the registry shows nothing, so a result in the queue looks the same as one never reported.",
+    question: "How long do results wait in review, and how many are unreadable right now?",
+    approach: ["Measured the review wait across 26,984 submissions, then built an estimator for the current queue and set its accuracy bar in advance."],
+    result: "Median wait 81 days, with 13.6% over a year. The queue estimator missed by up to 90% against a 10% tolerance, so no queue figure is published.",
+    limits: "No estimate of the current backlog: the check fixed beforehand stopped it, and the site says so.",
+    links: [{ label: "Live site", href: "https://embargo-silk.vercel.app" }, { label: "Code", href: gh("Embargo") }],
+  },
+  {
+    slug: "actuary", name: "Actuary", kicker: "Model validation · out of sample", tags: "Python · FEMA · NOAA",
+    finding: "FEMA's $76.7bn disaster risk index clears no pre-set bar, and 29% of it cannot be checked at all.",
+    intro: "FEMA scores every US county for expected disaster loss, and the figure directs grant money. Actuary scored the index against losses that arrived after the data that built it.",
+    question: "Does the risk index predict where disaster losses actually land?",
+    approach: ["Compared the March 2023 index with 439,152 storm records and 972,470 flood claims from 2020 to 2026, hazard by hazard, against a bar set in advance."],
+    result: "No hazard clears the 0.5 bar (the best, tornado, scores 0.36). The index sizes losses better (8 of 11 hazards) than it locates them (4 of 11), and two flood records agree with each other only 0.40.",
+    limits: "Not that the index over- or under-states losses: it was not built to predict, and a third of it cannot be tested.",
+    image: "/dashboards/actuary-dashboard.webp",
+    links: [{ label: "Live site", href: "https://actuary-ochre.vercel.app/" }, { label: "Code", href: gh("Actuary") }],
+  },
+  {
+    slug: "tally", name: "Tally", kicker: "Forecast evaluation · Pakistan", tags: "Python · GitHub Actions",
+    finding: "Pakistan's Finance Ministry forecasts inflation no better than a simple seasonal rule.",
+    intro: "The Finance Ministry publishes a monthly CPI forecast and nobody keeps score. Tally does.",
+    question: "Over 57 months, does the Ministry beat a rule anyone could compute from last year's prices?",
+    approach: ["Scored every forecast under a pre-registered test, then automated weekly price collection to issue Tally's own forecast before each release."],
+    result: "Average miss 1.40 points for the Ministry against 1.32 for the rule (Diebold-Mariano p = 0.50), and actual inflation landed inside the stated range only one month in three.",
+    limits: "No difference is claimed between the two: the test cannot separate them.",
+    image: "/dashboards/tally-scorecard.webp",
+    links: [{ label: "Code", href: gh("Tally") }],
+  },
+  {
+    slug: "longtail", name: "Longtail", kicker: "Forecasting · games", tags: "Python · gradient boosting",
+    finding: "A game's first week predicts its first year better than the industry rule of thumb.",
+    intro: "Steam launches are sized with a rule: year one is two to five times week one. Nobody publishes how wrong it is.",
+    question: "Can a model reading the first seven days beat that rule?",
+    approach: ["Forecast first-year demand for 3,889 games released in 2025, against the rule and the best simple formula, with a bar set beforehand."],
+    result: "Typical error fell from 59% (the rule) and 55% (best formula) to 46%. The median year one is 2.7x week one, but only 58.6% of games land in the 2-5x band.",
+    limits: "One year of launches on one store; live forecasts from October 2026 are graded at day 30, 90 and 365 as they mature.",
+    image: "/dashboards/longtail-dashboard.webp",
+    links: [{ label: "Code", href: gh("Longtail") }],
+  },
+  {
+    slug: "verdict", name: "Verdict", kicker: "Experimentation · simulation", tags: "Statistics · A/B testing",
+    finding: "Checking an A/B test every day turns a 5% false-win rate into 28.6%.",
+    intro: "A short, live piece on the cost of peeking at an experiment before it finishes.",
+    question: "How many false winners does daily checking create, and what threshold fixes it?",
+    approach: ["Simulated 4,000 A/A tests in the browser, where both arms are identical, and recorded the smallest p-value each ever showed."],
+    result: "4.9% false wins when looking once, 28.6% when looking daily for four weeks. The corrected threshold for 4 looks (0.0183) matches Pocock's published 0.0182.",
+    limits: "Simulated data with fixed settings; real tests vary in traffic and length.",
+    image: "/dashboards/verdict-dashboard.webp",
+    links: [{ label: "Live site", href: "https://verdict-lime.vercel.app" }, { label: "Code", href: gh("Verdict") }],
+  },
+  {
+    slug: "orderlens", name: "OrderLens", kicker: "Marketplace analytics", tags: "dbt · PostgreSQL · Tableau",
+    finding: "Customers punish broken delivery promises, not slow delivery.",
+    intro: "An end-to-end analysis of about 100,000 real marketplace orders, from nine raw CSVs to a costed recommendation.",
+    question: "Which operational failures cost the most revenue, and what should be fixed first?",
+    approach: ["Built a tested dimensional warehouse in dbt, then estimated the cost of a late delivery while controlling for wait, price, distance, category, region and season."],
+    result: "At the same 10-13 day wait, orders on time scored 4.30 and late ones 3.31. Missing the promised date costs about 1.56 points on a 5-point scale once other factors are controlled.",
+    limits: "One Brazilian marketplace over a fixed period; the estimate is about review scores, not repeat purchases.",
+    image: "/dashboards/orderlens-delivery.webp",
+    links: [{ label: "Code", href: gh("OrderLens") }],
+  },
+  {
+    slug: "downfall", name: "Downfall", kicker: "Censored demand · collecting", tags: "Survival analysis · PostgreSQL",
+    finding: "Empty bike docks record no demand, so the busiest failing stations look the quietest.",
+    intro: "Downfall watches every New York bike-share station, records when each runs out and recovers, and estimates the demand never written down.",
+    question: "How much demand is hidden at stations that run empty?",
+    approach: ["Logs every stockout across 2,508 stations to an append-only register, and fixed the coverage floor and validation bar before the estimator existed."],
+    result: "354,816 empty-station episodes in three months; 90% of stations ran dry at least once. No demand estimate is published until it passes the validation check.",
+    limits: "No station is yet described as under-served: the estimate must first be marked against stations whose true demand was never hidden.",
+    image: "/dashboards/downfall-stockouts.webp",
+    links: [{ label: "Live site", href: "https://downfall-sigma.vercel.app" }, { label: "Code", href: gh("downfall") }],
+  },
+  {
+    slug: "bellwether", name: "Bellwether", kicker: "Model monitoring", tags: "MLOps · PostgreSQL",
+    finding: "A self-grading model whose advantage mostly comes from one input: how new an account is.",
+    intro: "Bellwether scores live Wikipedia edits for the chance they will be undone, publishes each score before the outcome exists, and replaces its own model when accuracy decays.",
+    question: "Can a system notice its own decay and be trusted about its model?",
+    approach: ["Ran unattended from 10 August 2026: 65,667 edits collected and 48,064 forecasts committed before their outcomes existed, with every decision logged."],
+    result: "Removing the account-age input drops the margin over a simple rule from 0.107 to 0.039, below the 0.050 required. The model is ordinary; the monitoring caught several of its own mistakes.",
+    limits: "No live accuracy figure yet: outcomes settle after seven days, and a provisional number would break the project's own rule.",
+    links: [{ label: "Live site", href: "https://bellwether-phi.vercel.app" }, { label: "Code", href: gh("Bellwether") }],
+  },
+  {
+    slug: "halflife", name: "Halflife", kicker: "Event study · collecting", tags: "GitHub Actions · Python",
+    finding: "npm deletes per-version download data after seven days, so the record has to be kept from now on.",
+    intro: "Halflife keeps the record npm throws away, to test whether security advisories actually move people off the versions they name.",
+    question: "After an advisory, do downloads of the affected versions fall?",
+    approach: ["Polls 39,998 packages weekly into a public git history, under a frame frozen before collection began."],
+    result: "Collecting. The planned control group turned out not to exist: advised versions are 8-12 years old against controls weeks old, which would have produced a large, false result.",
+    limits: "Nothing is published until enough weeks of data exist.",
+    links: [{ label: "Code", href: gh("Halflife") }],
+  },
+  {
+    slug: "downwind", name: "Downwind", kicker: "Air quality · collecting", tags: "GitHub Actions · Python",
+    finding: "For 26 of 35 Punjab districts, the official air quality number comes from a single instrument.",
+    intro: "Punjab triggers school closures and smog emergencies on one air quality number per district. Downwind checks how far one station can be trusted.",
+    question: "How wrong is a district number taken from a single station?",
+    approach: ["Records the network's readings, and its gaps, continuously, with 60 days and 150,000 station-hours fixed in advance before any figure appears."],
+    result: "Collecting. On the first day, Lahore's ten stations disagreed by 78 AQI points, three health categories at once.",
+    limits: "No accuracy figure until the pre-set floors are met.",
+    links: [{ label: "Code", href: gh("Downwind") }],
+  },
+  {
+    slug: "headway", name: "Headway", kicker: "Transit · collecting", tags: "PostgreSQL · FastAPI",
+    finding: "Transit agencies publish millions of arrival predictions and nobody keeps score.",
+    intro: "Headway records the Boston MBTA's arrival predictions before the outcome exists, observes what actually happened, and grades them.",
+    question: "How accurate are published arrival predictions and their error bars?",
+    approach: ["Seals each day's predictions before arrivals happen, and fixed a floor of 7 days and 20,000 matched predictions before publishing."],
+    result: "Collecting; no accuracy figure yet.",
+    limits: "It forecasts nothing itself. It only referees the agency's own predictions.",
+    links: [{ label: "Live site", href: "https://headway-peach.vercel.app" }, { label: "Code", href: gh("Headway") }],
+  },
+  {
+    slug: "job-data-analysis", name: "Job Data Analysis", kicker: "Final year project", tags: "SQL · PostgreSQL",
+    finding: "Salary and skill-demand benchmarks from 785,000+ public job postings.",
+    intro: "My final year project: a SQL analysis of public job postings, published as a live web app.",
+    question: "Which skills are in demand, and what do they pay?",
+    approach: ["Analysed 785,000+ postings with SQL in PostgreSQL and turned the results into benchmarks."],
+    result: "Salary and skill-demand benchmarks, browsable in a live app.",
+    limits: "Postings, not hires: a listed salary is not a paid one.",
+    links: [{ label: "Live site", href: "https://job-data-analysis.vercel.app/" }],
+  },
+];
+
+export const allWork = [...cases, ...more];
 
 // Apps sit on the personal page, not in the analyst work.
 export const apps = [

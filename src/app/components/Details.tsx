@@ -11,7 +11,7 @@ export function Details({ label, items }: { label: string; items: string[] }) {
         type="button"
         onClick={() => setOpen(!open)}
         aria-expanded={open}
-        className="self-start rounded-full border border-line py-2.5 text-[15px] font-semibold transition-colors hover:border-ink"
+        className="self-start rounded-full border border-line px-5 py-2.5 text-[15px] font-semibold transition-colors hover:border-ink"
       >
         {open ? `Hide ${label}` : `Show ${label}`}
       </button>
