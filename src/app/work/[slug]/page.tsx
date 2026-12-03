@@ -43,7 +43,7 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
       </header>
 
       {c.facts && (
-      <div className="grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-line bg-line md:grid-cols-4">
+      <div className="hidden grid-cols-2 md:grid gap-px overflow-hidden rounded-2xl border border-line bg-line md:grid-cols-4">
         {c.facts.map((f) => (
           <div key={f.label} className="bg-bg p-5">
             <div className="font-display text-[clamp(26px,3.4vw,36px)] font-bold text-accent"><CountUp value={f.value} /></div>
@@ -54,6 +54,18 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
       )}
 
       </section>
+
+      {/* On phones the figures come after the opening screen, so nothing is cut off. */}
+      {c.facts && (
+      <div className="mb-2 grid grid-cols-2 md:hidden gap-px overflow-hidden rounded-2xl border border-line bg-line md:grid-cols-4">
+        {c.facts.map((f) => (
+          <div key={f.label} className="bg-bg p-5">
+            <div className="font-display text-[clamp(26px,3.4vw,36px)] font-bold text-accent"><CountUp value={f.value} /></div>
+            <div className="text-sm text-muted">{f.label}</div>
+          </div>
+        ))}
+      </div>
+      )}
 
       {c.image && (
         <Reveal>

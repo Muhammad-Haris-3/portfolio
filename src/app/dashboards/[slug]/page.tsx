@@ -36,11 +36,15 @@ export default async function DashboardPage({ params }: { params: Promise<{ slug
               )}
             </div>
           </header>
-          <a href={d.images[0].src} target="_blank" rel="noreferrer" title="Open full size" className="rise" style={{ animationDelay: "150ms" }}>
+          <a href={d.images[0].src} target="_blank" rel="noreferrer" title="Open full size" className="rise max-md:hidden" style={{ animationDelay: "150ms" }}>
             <Image src={d.images[0].src} alt={d.images[0].alt} width={1800} height={1012} priority className="max-h-[calc(100svh-var(--nav-h)-120px)] w-full rounded-2xl border border-line object-contain" />
           </a>
         </div>
       </section>
+
+      <a href={d.images[0].src} target="_blank" rel="noreferrer" title="Open full size" className="mb-8 block md:hidden">
+        <Image src={d.images[0].src} alt={d.images[0].alt} width={1800} height={1012} className="w-full rounded-2xl border border-line" />
+      </a>
 
       {d.images.slice(1).map((img) => (
         <a key={img.src} href={img.src} target="_blank" rel="noreferrer" title="Open full size" className="mb-8 block">

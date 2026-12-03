@@ -22,13 +22,13 @@ export default function AboutPage() {
     <div className="pb-8">
       <section className="relative overflow-hidden border-b border-line">
         <div aria-hidden className="glow pointer-events-none absolute -top-24 right-0 -z-10 h-[460px] w-[min(560px,100%)] rounded-full bg-[radial-gradient(circle,rgba(255,122,89,0.2)_0%,transparent_70%)]" />
-        <div className="wrap screen py-8"><div className="grid grid-cols-[minmax(0,1fr)] items-center gap-8 md:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)] md:gap-14">
-          <div className="rise order-2 flex flex-col gap-5 md:order-1">
+        <div className="wrap screen py-6 sm:py-8"><div className="grid grid-cols-[minmax(0,1fr)] items-center gap-5 md:gap-8 md:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)] md:gap-14">
+          <div className="rise order-2 flex flex-col gap-4 sm:gap-5 md:order-1">
             <p className="text-[15px] text-muted">About</p>
             <h1 className="display font-display font-bold">
               A data analyst who checks the answer before trusting it.
             </h1>
-            <p className="max-w-2xl text-lg text-muted">
+            <p className="max-w-2xl text-base text-muted sm:text-lg">
               I am Muhammad Haris, a Computer Science graduate from Multan. I like questions where the obvious answer might be wrong, so I fix my rules before I look at the data and publish the result whichever way it falls. I am looking for my first full-time data analyst role.
             </p>
             <div className="flex flex-wrap gap-3 pt-1">
@@ -36,7 +36,7 @@ export default function AboutPage() {
               <a href="/cv.pdf" target="_blank" rel="noreferrer" className="rounded-full border border-line px-6 py-3.5 font-semibold transition-colors hover:border-ink">Download CV</a>
             </div>
           </div>
-          <Image src="/Profile_Picture.png" alt="Muhammad Haris" width={480} height={480} priority className="rise order-1 mx-auto aspect-square w-[min(160px,40vw)] rounded-full object-cover object-top ring-2 ring-accent/60 md:order-2 md:w-[min(340px,calc(100svh-var(--nav-h)-120px))]" style={{ animationDelay: "150ms" }} />
+          <Image src="/Profile_Picture.png" alt="Muhammad Haris" width={480} height={480} priority className="rise order-1 mx-auto aspect-square w-[min(112px,30vw)] rounded-full object-cover object-top ring-2 ring-accent/60 md:order-2 md:w-[min(340px,calc(100svh-var(--nav-h)-120px))]" style={{ animationDelay: "150ms" }} />
         </div></div>
       </section>
 

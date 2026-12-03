@@ -8,7 +8,7 @@ export const metadata = { title: "Power BI dashboards · Muhammad Haris" };
 export default function DashboardsPage() {
   return (
     <div className="wrap pb-16">
-      <header className="rise flex max-w-3xl flex-col gap-4 py-14">
+      <header className="rise flex max-w-3xl flex-col gap-4 py-14 max-md:min-h-[calc(100svh-var(--nav-h))] max-md:justify-center max-md:py-8">
         <h1 className="font-display text-[clamp(40px,6vw,64px)] font-bold leading-[1.02] tracking-[-0.03em]">Power BI dashboards</h1>
         <p className="text-lg text-muted">{dashboards.length} one-page dashboards, each built from the same data as its project. Open one for the finding and the .pbix download.</p>
       </header>

@@ -25,7 +25,7 @@ export function Nav() {
   const active = (href: string) => (href === "/" ? path === "/" : path.startsWith(href));
 
   return (
-    <header className="sticky top-0 z-40 border-b border-line bg-bg/90 backdrop-blur">
+    <header className="relative z-40 border-b border-line bg-bg md:sticky md:top-0 md:bg-bg/90 md:backdrop-blur">
       <nav className="wrap flex h-[var(--nav-h)] items-center justify-between gap-6">
         <Link href="/" onClick={go("/")} className="font-display text-lg font-bold">
           Muhammad Haris
