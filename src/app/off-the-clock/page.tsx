@@ -28,6 +28,11 @@ export default function OffTheClock() {
         <p>Each week I compare plan against actual. The habit came from my projects: write down what you expect before you see the result.</p>
       </Row>
 
+      <Row title="Poetry I keep">
+        <p>A small library of Urdu ghazals I return to, searchable in Urdu or Roman, by poet or radeef.</p>
+        <a href="/off-the-clock/poetry" className="font-semibold text-accent hover:underline">Open the library →</a>
+      </Row>
+
       <Row title="Ideas I keep thinking about">
         <p className="text-muted">Coming soon.</p>
       </Row>
