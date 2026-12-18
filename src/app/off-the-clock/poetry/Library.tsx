@@ -13,7 +13,7 @@ export function Library({ urdu }: { urdu: string }) {
   const [shelf, setShelf] = useState("");
   const [topic, setTopic] = useState("");
   const [poet, setPoet] = useState("");
-  const [script, setScript] = useState<Script>("both");
+  const [script, setScript] = useState<Script>("ur");
 
   // A topic word ("aaina", "یاد") searches by topic, so every spelling and script is found; anything else matches the text.
   const qTopic = topicOf(q.trim());
@@ -41,7 +41,7 @@ export function Library({ urdu }: { urdu: string }) {
       />
 
       <div className="flex flex-col gap-3">
-        <Chips value={script} set={(v) => setScript((v || "both") as Script)} options={[["both", "Urdu + Roman"], ["ur", "Urdu"], ["ro", "Roman Urdu"]]} />
+        <Chips value={script} set={(v) => setScript((v || "ur") as Script)} options={[["ur", "Urdu"], ["ro", "Roman Urdu"], ["both", "Urdu + Roman"]]} />
         <Chips value={kind} set={setKind} options={[["", `All (${poems.length})`], ["Sher", `Single shers (${count((p) => p.kind === "Sher")})`], ["Ghazal", `Several shers (${count((p) => p.kind === "Ghazal")})`]]} />
         <Chips value={shelf} set={setShelf} options={[["", "Everything"], ["best", `★ Best (${count((p) => p.best)})`], ["fav", `♥ Favourites (${count((p) => p.fav)})`]]} />
         <Chips value={topic} set={setTopic} options={[["", "All topics"], ...topics.map((t) => [t, `${t} (${count((p) => p.topics.includes(t))})`] as [string, string])]} />
@@ -62,7 +62,7 @@ export function Library({ urdu }: { urdu: string }) {
         {(q || kind || shelf || topic || poet) && <button onClick={clear} className="ml-3 underline hover:text-accent">Clear filters</button>}
       </p>
 
-      <div className="flex flex-col gap-4">
+      <div className="flex flex-col gap-6">
         {shown.map((p) => <Card key={p.lines[0]} p={p} urdu={urdu} script={script} onRadeef={() => setQ(p.radeef)} onTopic={setTopic} />)}
         {!shown.length && <p className="text-muted">Nothing matches. Try another spelling, a topic, or fewer filters.</p>}
       </div>
@@ -93,55 +93,64 @@ function Chips({ value, set, options }: { value: string; set: (v: string) => voi
 
 type Script = "both" | "ur" | "ro";
 
-function Card({ p, urdu, script, onRadeef, onTopic }: { p: Poem; urdu: string; script: Script; onRadeef: () => void; onTopic: (t: string) => void }) {
-  const meta = (
-    <span className="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-muted">
-      <span className="font-semibold text-accent">{p.poet || "Poet not noted"}</span>
-      <span>{p.kind === "Ghazal" ? `${p.lines.length / 2} shers` : "Sher"}{p.best && " · ★"}</span>
-      {p.radeef && (
-        <button onClick={(e) => { e.preventDefault(); onRadeef(); }} className="hover:text-accent">
-          radeef: <span className={urdu}>{p.radeef}</span>
-        </button>
-      )}
-      {p.topics.map((t) => (
-        <button key={t} onClick={(e) => { e.preventDefault(); onTopic(t); }} className="rounded-full border border-line px-2.5 text-xs hover:text-accent">{t}</button>
-      ))}
-      {p.kind === "Ghazal" && <Copy text={copyText(script, p.lines, p.roman, p.poet)} label={`Copy all ${p.lines.length / 2} shers`} />}
-      {p.link && (
-        <a href={p.link} target="_blank" rel="noreferrer" onClick={(e) => e.stopPropagation()}
-          className="inline-flex items-center gap-1.5 rounded-full bg-accent px-3.5 py-1 text-xs font-semibold text-neutral-950 hover:opacity-85">
-          {p.link.includes("/couplets/") ? "Read on Rekhta ↗" : "Read full ghazal on Rekhta ↗"}
-        </a>
-      )}
-      {p.link && <span className="text-xs">Courtesy: Rekhta</span>}
-    </span>
-  );
+const icon = "grid size-9 place-items-center rounded-full text-muted transition hover:bg-line/60 hover:text-accent";
 
-  if (p.kind === "Sher") {
-    return (
-      <div className="flex flex-col gap-3 rounded-2xl bg-card p-6">
-        <Sher urdu={urdu} script={script} lines={p.lines} roman={p.roman} poet={p.poet} />
-        {meta}
-      </div>
-    );
-  }
+function Card({ p, urdu, script, onRadeef, onTopic }: { p: Poem; urdu: string; script: Script; onRadeef: () => void; onTopic: (t: string) => void }) {
+  const multi = p.kind === "Ghazal";
+  const [open, setOpen] = useState(false);
+  const shers = Array.from({ length: p.lines.length / 2 }, (_, i) => i * 2);
+  const visible = multi && !open ? [0] : shers;
+  const onGhazal = p.link?.includes("/ghazals/");
 
   return (
-    <details className="group rounded-2xl bg-card p-6">
-      <summary className="flex cursor-pointer list-none flex-col gap-3">
-        <Sher urdu={urdu} script={script} lines={p.lines.slice(0, 2)} roman={p.roman.slice(0, 2)} poet={p.poet} />
-        {meta}
-        <span className="self-start rounded-full border border-accent px-3.5 py-1 text-xs font-semibold text-accent group-open:hidden">Show all {p.lines.length / 2} shers ↓</span>
-      </summary>
-      <div className="mt-6 flex flex-col gap-6 border-t border-line pt-6">
-        {p.lines.slice(2).map((_, i) =>
-          i % 2 ? null : <Sher key={i} urdu={urdu} script={script} lines={p.lines.slice(i + 2, i + 4)} roman={p.roman.slice(i + 2, i + 4)} poet={p.poet} />
-        )}
-        <p className="text-sm text-muted">
-          {p.qafia.length > 1 && <>qafia: <span className={urdu}>{p.qafia.join(" · ")}</span></>}
-        </p>
+    <article className="rounded-2xl border border-line bg-card">
+      <header className="flex items-center justify-between gap-4 border-b border-line px-6 py-3 md:px-8">
+        <div className="flex min-w-0 flex-wrap items-baseline gap-x-3">
+          <span className="font-semibold text-accent">{p.poet || "Poet not noted"}</span>
+          <span className="shrink-0 text-sm text-muted">
+            {multi ? `${shers.length} shers` : "Sher"}
+            {p.best && " · ★ Best"}
+          </span>
+        </div>
+        <div className="flex shrink-0 items-center gap-1">
+          <Copy text={copyText(script, p.lines, p.roman, p.poet)} title={multi ? `Copy all ${shers.length} shers` : "Copy sher"} />
+          {p.link && (
+            <a href={p.link} target="_blank" rel="noreferrer" title={onGhazal ? "Full ghazal on Rekhta" : "This sher on Rekhta"} aria-label="Open on Rekhta" className={icon}>
+              <svg viewBox="0 0 24 24" className="size-[18px]" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></svg>
+            </a>
+          )}
+        </div>
+      </header>
+
+      <div className="divide-y divide-line/60 px-4 sm:px-6 md:px-8">
+        {visible.map((i) => (
+          <Sher key={i} urdu={urdu} script={script} lines={p.lines.slice(i, i + 2)} roman={p.roman.slice(i, i + 2)} poet={p.poet} copy={multi && open} />
+        ))}
       </div>
-    </details>
+
+      <footer className="flex flex-wrap items-center gap-x-5 gap-y-3 border-t border-line px-6 py-4 text-sm text-muted md:px-8">
+        {multi && (
+          <button onClick={() => setOpen(!open)} className="font-semibold text-accent hover:underline">
+            {open ? "Show less ↑" : `Show all ${shers.length} shers ↓`}
+          </button>
+        )}
+        {p.link && (
+          <a href={p.link} target="_blank" rel="noreferrer" className="font-semibold text-ink hover:text-accent hover:underline">
+            {onGhazal ? "Read full ghazal on Rekhta ↗" : "Read on Rekhta ↗"}
+          </a>
+        )}
+        <span className="flex flex-wrap items-center gap-2 md:ml-auto">
+          {p.radeef && (
+            <button onClick={onRadeef} title="Find shers with this radeef" className="rounded-full bg-line/50 px-3 py-0.5 hover:text-accent">
+              radeef <span className={`${urdu} ml-1`}>{p.radeef}</span>
+            </button>
+          )}
+          {p.topics.map((t) => (
+            <button key={t} onClick={() => onTopic(t)} className="rounded-full bg-line/50 px-3 py-0.5 hover:text-accent">{t}</button>
+          ))}
+        </span>
+      </footer>
+    </article>
   );
 }
 
@@ -150,38 +159,44 @@ function copyText(script: Script, lines: string[], roman: string[], poet: string
   return parts.map((x) => x.join("\n")).join("\n\n") + (poet ? `\n\n— ${poet}` : "");
 }
 
-function Copy({ text, label }: { text: string; label: string }) {
+function Copy({ text, title }: { text: string; title: string }) {
   const [done, setDone] = useState(false);
   return (
     <button
-      onClick={(e) => {
-        e.preventDefault();
-        e.stopPropagation();
-        navigator.clipboard.writeText(text).then(() => { setDone(true); setTimeout(() => setDone(false), 1500); });
-      }}
-      className="rounded-full border border-line px-2.5 text-xs text-muted hover:text-accent"
+      onClick={() => navigator.clipboard.writeText(text).then(() => { setDone(true); setTimeout(() => setDone(false), 1500); })}
+      title={done ? "Copied" : title}
+      aria-label={title}
+      className={icon}
     >
-      {done ? "Copied ✓" : label}
+      {done ? (
+        <svg viewBox="0 0 24 24" className="size-[18px] text-accent" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12l5 5L20 7" /></svg>
+      ) : (
+        <svg viewBox="0 0 24 24" className="size-[18px]" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><rect x="9" y="9" width="11" height="11" rx="2" /><path d="M5 15V5a1 1 0 0 1 1-1h9" /></svg>
+      )}
     </button>
   );
 }
 
-function Sher({ urdu, script, lines, roman, poet }: { urdu: string; script: Script; lines: string[]; roman: string[]; poet: string }) {
+function Sher({ urdu, script, lines, roman, poet, copy }: { urdu: string; script: Script; lines: string[]; roman: string[]; poet: string; copy: boolean }) {
   return (
-    <div className="flex flex-col gap-2">
-      <div className="flex justify-end"><Copy text={copyText(script, lines, roman, poet)} label="Copy sher" /></div>
+    <div className="group/sher relative py-8">
+      {copy && (
+        <div className="absolute left-0 top-6 opacity-60 transition group-hover/sher:opacity-100">
+          <Copy text={copyText(script, lines, roman, poet)} title="Copy this sher" />
+        </div>
+      )}
       {script !== "ro" && (
-        <div lang="ur" dir="rtl" className={`${urdu} -mt-2 text-right text-[22px] leading-[2] md:text-[26px]`}>
+        <div lang="ur" dir="rtl" className={`${urdu} text-center text-[19px] leading-[2.2] text-ink sm:text-[24px] md:text-[30px]`}>
           {lines.map((l, i) => <p key={i}>{l}</p>)}
         </div>
       )}
       {script === "ro" && (
-        <div className="font-display text-[20px] leading-relaxed md:text-[22px]">
+        <div className="text-center font-display text-[20px] leading-[1.9] text-ink md:text-[24px]">
           {roman.map((l, i) => <p key={i}>{l}</p>)}
         </div>
       )}
       {script === "both" && (
-        <div className="text-right text-sm italic text-muted">
+        <div className="mt-4 text-center text-[15px] leading-relaxed text-muted md:text-base">
           {roman.map((l, i) => <p key={i}>{l}</p>)}
         </div>
       )}
