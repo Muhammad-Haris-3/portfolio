@@ -2,6 +2,8 @@
 
 // The personal page is built but hidden until Haris is ready to show it.
 export const showOffTheClock = false;
+// The poetry library is reachable by its URL on its own, so it can be checked before Off the clock goes public.
+export const showPoetry = true;
 
 export const nav = [
   { label: "Work", href: "/work" },

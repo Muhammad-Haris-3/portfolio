@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import { Noto_Nastaliq_Urdu } from "next/font/google";
-import { showOffTheClock } from "@/content/site";
+import { showPoetry } from "@/content/site";
 import { Library } from "./Library";
 
 const nastaliq = Noto_Nastaliq_Urdu({ subsets: ["arabic"], weight: ["400", "600"] });
@@ -8,7 +8,7 @@ const nastaliq = Noto_Nastaliq_Urdu({ subsets: ["arabic"], weight: ["400", "600"
 export const metadata = { title: "Poetry · Muhammad Haris", robots: { index: false } };
 
 export default function Poetry() {
-  if (!showOffTheClock) notFound();
+  if (!showPoetry) notFound();
 
   return (
     <div className="wrap pb-16">
