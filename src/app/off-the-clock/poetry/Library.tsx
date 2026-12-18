@@ -13,6 +13,7 @@ export function Library({ urdu }: { urdu: string }) {
   const [shelf, setShelf] = useState("");
   const [topic, setTopic] = useState("");
   const [poet, setPoet] = useState("");
+  const [script, setScript] = useState<Script>("both");
 
   // A topic word ("aaina", "یاد") searches by topic, so every spelling and script is found; anything else matches the text.
   const qTopic = topicOf(q.trim());
@@ -40,6 +41,7 @@ export function Library({ urdu }: { urdu: string }) {
       />
 
       <div className="flex flex-col gap-3">
+        <Chips value={script} set={(v) => setScript((v || "both") as Script)} options={[["both", "Urdu + Roman"], ["ur", "Urdu"], ["ro", "Roman Urdu"]]} />
         <Chips value={kind} set={setKind} options={[["", `All (${poems.length})`], ["Ghazal", `Ghazals (${count((p) => p.kind === "Ghazal")})`], ["Sher", `Shers (${count((p) => p.kind === "Sher")})`]]} />
         <Chips value={shelf} set={setShelf} options={[["", "Everything"], ["best", `★ Best (${count((p) => p.best)})`], ["fav", `♥ Favourites (${count((p) => p.fav)})`]]} />
         <Chips value={topic} set={setTopic} options={[["", "All topics"], ...topics.map((t) => [t, `${t} (${count((p) => p.topics.includes(t))})`] as [string, string])]} />
@@ -61,7 +63,7 @@ export function Library({ urdu }: { urdu: string }) {
       </p>
 
       <div className="flex flex-col gap-4">
-        {shown.map((p) => <Card key={p.lines[0]} p={p} urdu={urdu} onRadeef={() => setQ(p.radeef)} onTopic={setTopic} />)}
+        {shown.map((p) => <Card key={p.lines[0]} p={p} urdu={urdu} script={script} onRadeef={() => setQ(p.radeef)} onTopic={setTopic} />)}
         {!shown.length && <p className="text-muted">Nothing matches. Try another spelling, a topic, or fewer filters.</p>}
       </div>
 
@@ -89,26 +91,29 @@ function Chips({ value, set, options }: { value: string; set: (v: string) => voi
   );
 }
 
-function Card({ p, urdu, onRadeef, onTopic }: { p: Poem; urdu: string; onRadeef: () => void; onTopic: (t: string) => void }) {
+type Script = "both" | "ur" | "ro";
+
+function Card({ p, urdu, script, onRadeef, onTopic }: { p: Poem; urdu: string; script: Script; onRadeef: () => void; onTopic: (t: string) => void }) {
   const meta = (
     <span className="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-muted">
       <span className="font-semibold text-accent">{p.poet || "Poet not noted"}</span>
       <span>{p.kind === "Ghazal" ? `Ghazal · ${p.lines.length / 2} shers` : "Sher"}{p.best && " · ★"}</span>
       {p.radeef && (
         <button onClick={(e) => { e.preventDefault(); onRadeef(); }} className="hover:text-accent">
-          radeef: <span className={p.urdu ? urdu : ""}>{p.radeef}</span>
+          radeef: <span className={urdu}>{p.radeef}</span>
         </button>
       )}
       {p.topics.map((t) => (
         <button key={t} onClick={(e) => { e.preventDefault(); onTopic(t); }} className="rounded-full border border-line px-2.5 text-xs hover:text-accent">{t}</button>
       ))}
+      {p.link && <a href={p.link} target="_blank" rel="noreferrer" onClick={(e) => e.stopPropagation()} className="underline hover:text-accent">Courtesy: Rekhta</a>}
     </span>
   );
 
   if (p.kind === "Sher") {
     return (
       <div className="flex flex-col gap-3 rounded-2xl bg-card p-6">
-        <Sher urdu={p.urdu ? urdu : ""} lines={p.lines} roman={p.roman} />
+        <Sher urdu={urdu} script={script} lines={p.lines} roman={p.roman} />
         {meta}
       </div>
     );
@@ -117,37 +122,37 @@ function Card({ p, urdu, onRadeef, onTopic }: { p: Poem; urdu: string; onRadeef:
   return (
     <details className="group rounded-2xl bg-card p-6">
       <summary className="flex cursor-pointer list-none flex-col gap-3">
-        <Sher urdu={p.urdu ? urdu : ""} lines={p.lines.slice(0, 2)} roman={p.roman.slice(0, 2)} />
+        <Sher urdu={urdu} script={script} lines={p.lines.slice(0, 2)} roman={p.roman.slice(0, 2)} />
         {meta}
         <span className="text-sm text-muted group-open:hidden">Read full ghazal ↓</span>
       </summary>
       <div className="mt-6 flex flex-col gap-6 border-t border-line pt-6">
         {p.lines.slice(2).map((_, i) =>
-          i % 2 ? null : <Sher key={i} urdu={p.urdu ? urdu : ""} lines={p.lines.slice(i + 2, i + 4)} roman={p.roman.slice(i + 2, i + 4)} />
+          i % 2 ? null : <Sher key={i} urdu={urdu} script={script} lines={p.lines.slice(i + 2, i + 4)} roman={p.roman.slice(i + 2, i + 4)} />
         )}
         <p className="text-sm text-muted">
-          {p.qafia.length > 1 && <>qafia: <span className={p.urdu ? urdu : ""}>{p.qafia.join(" · ")}</span> · </>}
+          {p.qafia.length > 1 && <>qafia: <span className={urdu}>{p.qafia.join(" · ")}</span> · </>}
           {p.poet || "Poet not noted"}
-          {p.link && <> · Courtesy: <a href={p.link} target="_blank" rel="noreferrer" className="underline hover:text-accent">Rekhta</a></>}
         </p>
       </div>
     </details>
   );
 }
 
-function Sher({ urdu, lines, roman }: { urdu: string; lines: string[]; roman: string[] }) {
+function Sher({ urdu, script, lines, roman }: { urdu: string; script: Script; lines: string[]; roman: string[] }) {
   return (
     <div className="flex flex-col gap-2">
-      {urdu ? (
-        <div lang="ur" dir="rtl" className={`${urdu} text-right -mt-2 text-[22px] leading-[2] md:text-[26px]`}>
-          {lines.map((l, i) => <p key={i}>{l}</p>)}
-        </div>
-      ) : (
-        <div className="font-display text-[20px] leading-relaxed md:text-[22px]">
+      {script !== "ro" && (
+        <div lang="ur" dir="rtl" className={`${urdu} -mt-2 text-right text-[22px] leading-[2] md:text-[26px]`}>
           {lines.map((l, i) => <p key={i}>{l}</p>)}
         </div>
       )}
-      {roman.length > 0 && (
+      {script === "ro" && (
+        <div className="font-display text-[20px] leading-relaxed md:text-[22px]">
+          {roman.map((l, i) => <p key={i}>{l}</p>)}
+        </div>
+      )}
+      {script === "both" && (
         <div className="text-right text-sm italic text-muted">
           {roman.map((l, i) => <p key={i}>{l}</p>)}
         </div>

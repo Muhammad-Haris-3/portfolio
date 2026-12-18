@@ -2,9 +2,9 @@
 //
 // How to add: one entry per block, blocks separated by a blank line.
 //   @ Poet name | https://rekhta link | best | fav     <- header: every field is optional
-//   misra 1
-//   misra 2                                              <- every two lines make one sher
-//   ~                                                    <- optional: Roman lines follow
+//   Urdu misra 1
+//   Urdu misra 2                                         <- every two lines make one sher
+//   ~                                                    <- then the same lines in Roman Urdu
 //   roman misra 1
 // One sher = "Sher"; two or more = "Ghazal". Radeef, qafia and topics are worked out by the code.
 // best = marked "Amazing / Outclass / Most favourite" in Notion; fav = "My personal favorites".
@@ -44,172 +44,319 @@ zaalim ab ke bhi na roega to mar jaaega
 پا بجولاں ہی سہی ناچتے گاتے جاتے
 اس کی وہ جانے اسے پاس وفا تھا کہ نہ تھا
 تم فرازؔ اپنی طرف سے تو نبھاتے جاتے
+~
+silsile tod gaya vo sabhi jaate jaate
+varna itne to maraasim the ki aate jaate
+shikva-e-zulmat-e-shab se to kahin behtar tha
+apne hisse ki koi shama jalaate jaate
+kitna aasaan tha tire hijr mein marna jaanaan
+phir bhi ik umr lagi jaan se jaate jaate
+jashn-e-maqtal hi na barpa hua varna ham bhi
+paa-ba-jaulaan hi sahi naachte gaate jaate
+us ki vo jaane use paas-e-vafa tha ki na tha
+tum 'faraz' apni taraf se to nibhaate jaate
 
 @ Hafeez Jalandhari | best
+ہم ہی میں تھی نہ کوئی بات یاد نہ تم کو آ سکے
+تم نے ہمیں بھلا دیا ہم نہ تمہیں بھلا سکے
+~
 ham hī meñ thī na koī baat yaad na tum ko aa sake
 tum ne hameñ bhulā diyā ham na tumheñ bhulā sake
 
 @ Anwar Shuoor
+اچھا خاصا بیٹھے بیٹھے گم ہو جاتا ہوں
+اب میں اکثر میں نہیں رہتا تم ہو جاتا ہوں
+~
 achchhā ḳhāsā baiThe baiThe gum ho jaatā huuñ
 ab maiñ aksar maiñ nahīñ rahtā tum ho jaatā huuñ
 
 @ Akhtar Ansari
+یاد ماضی عذاب ہے یا رب
+چھین لے مجھ سے حافظہ میرا
+~
 yād-e-māzī 'azāb hai yā-rab
 chhīn le mujh se hāfiza merā
 
 @ Nasir Kazmi
+دل دھڑکنے کا سبب یاد آیا
+وہ تری یاد تھی اب یاد آیا
+~
 dil dhaḌakne kā sabab yaad aayā
 vo tirī yaad thī ab yaad aayā
 
 @ Gulzar
+آپ کے بعد ہر گھڑی ہم نے
+آپ کے ساتھ ہی گزاری ہے
+~
 aap ke baa'd har ghaḌī ham ne
 aap ke saath hī guzārī hai
 
 @ Hasrat Mohani
+نہیں آتی تو یاد ان کی مہینوں تک نہیں آتی
+مگر جب یاد آتے ہیں تو اکثر یاد آتے ہیں
+~
 nahīñ aatī to yaad un kī mahīnoñ tak nahīñ aatī
 magar jab yaad aate haiñ to aksar yaad aate haiñ
 
 @ Ahmad Faraz
+آج اک اور برس بیت گیا اس کے بغیر
+جس کے ہوتے ہوئے ہوتے تھے زمانے میرے
+~
 aaj ik aur baras biit gayā us ke baġhair
 jis ke hote hue hote the zamāne mere
 
 @ Faiz Ahmad Faiz
+تمہاری یاد کے جب زخم بھرنے لگتے ہیں
+کسی بہانے تمہیں یاد کرنے لگتے ہیں
+~
 tumhārī yaad ke jab zaḳhm bharne lagte haiñ
 kisī bahāne tumheñ yaad karne lagte haiñ
 
 @ Jaleel Manikpuri
+تصدق اس کرم کے میں کبھی تنہا نہیں رہتا
+کہ جس دن تم نہیں آتے تمہاری یاد آتی ہے
+~
 tasadduq is karam ke maiñ kabhī tanhā nahīñ rahtā
 ki jis din tum nahīñ aate tumhārī yaad aatī hai
 
 @ Faiz Ahmad Faiz
+''آپ کی یاد آتی رہی رات بھر''
+چاندنی دل دکھاتی رہی رات بھر
+~
 ''aap kī yaad aatī rahī raat bhar''
 chāñdnī dil dukhātī rahī raat bhar
 
 @ Jaleel Manikpuri
+جاتے ہو خدا حافظ ہاں اتنی گزارش ہے
+جب یاد ہم آ جائیں ملنے کی دعا کرنا
+~
 jaate ho ḳhudā-hāfiz haañ itnī guzārish hai
 jab yaad ham aa jaa.eñ milne kī duā karnā
 
 @ Momin Khan Momin
+وہ جو ہم میں تم میں قرار تھا تمہیں یاد ہو کہ نہ یاد ہو
+وہی یعنی وعدہ نباہ کا تمہیں یاد ہو کہ نہ یاد ہو
+~
 vo jo ham meñ tum meñ qarār thā tumheñ yaad ho ki na yaad ho
 vahī yaanī va.ada nibāh kā tumheñ yaad ho ki na yaad ho
 
 @ Ahmad Faraz
+یاد آئی ہے تو پھر ٹوٹ کے یاد آئی ہے
+کوئی گزری ہوئی منزل کوئی بھولی ہوئی دوست
+~
 yaad aa.ī hai to phir TuuT ke yaad aa.ī hai
 koī guzrī huī manzil koī bhūlī huī dost
 
 @ Saqi Farooqi
+اک یاد کی موجودگی سہہ بھی نہیں سکتے
+یہ بات کسی اور سے کہہ بھی نہیں سکتے
+~
 ik yaad kī maujūdgī sah bhī nahīñ sakte
 ye baat kisī aur se kah bhī nahīñ sakte
 
 @ Ahmad Nadeem Qasmi
+اک سفینہ ہے تری یاد اگر
+اک سمندر ہے مری تنہائی
+~
 ik safīna hai tirī yaad agar
 ik samundar hai mirī tanhā.ī
 
 @ Ibn-e-Insha
+وہ راتیں چاند کے ساتھ گئیں وہ باتیں چاند کے ساتھ گئیں
+اب سکھ کے سپنے کیا دیکھیں جب دکھ کا سورج سر پر ہو
+~
 vo rāteñ chāñd ke saath ga.iiñ vo bāteñ chāñd ke saath ga.iiñ
 ab sukh ke sapne kyā dekheñ jab dukh kā sūraj sar par ho
 
 @ Mahshar Inayati
+ان کا غم ان کا تصور ان کی یاد
+کٹ رہی ہے زندگی آرام سے
+~
 un kā ġham un kā tasavvur un kī yaad
 kaT rahī hai zindagī ārām se
 
 @ Nasir Kazmi
+اس قدر رویا ہوں تیری یاد میں
+آئنے آنکھوں کے دھندلے ہو گئے
+~
 is qadar royā huuñ terī yaad meñ
 ā.īne āñkhoñ ke dhundle ho ga.e
 
 @ Akhtar Saeed Khan
+زندگی کیا ہوئے وہ اپنے زمانے والے
+یاد آتے ہیں بہت دل کو دکھانے والے
+~
 zindagī kyā hue vo apne zamāne vaale
 yaad aate haiñ bahut dil ko dukhāne vaale
 
 @ Qateel Shifai
+ہم اسے یاد بہت آئیں گے
+جب اسے بھی کوئی ٹھکرائے گا
+~
 ham use yaad bahut ā.eñge
 jab use bhī koī Thukrā.egā
 
 @ Ahmad Faraz
+کتنے ناداں ہیں ترے بھولنے والے کہ تجھے
+یاد کرنے کے لیے عمر پڑی ہو جیسے
+~
 kitne nādāñ haiñ tire bhūlne vaale ki tujhe
 yaad karne ke liye umr paḌī ho jaise
 
 @ Sikandar Ali Wajd
+جانے والے کبھی نہیں آتے
+جانے والوں کی یاد آتی ہے
+~
 jaane vaale kabhī nahīñ aate
 jaane vāloñ kī yaad aatī hai
 
 @ Zeb Ghauri
+دل ہے کہ تری یاد سے خالی نہیں رہتا
+شاید ہی کبھی میں نے تجھے یاد کیا ہو
+~
 dil hai ki tirī yaad se ḳhālī nahīñ rahtā
 shāyad hī kabhī maiñ ne tujhe yaad kiyā ho
 
 @ Josh Malsiani
+جس کو تم بھول گئے یاد کرے کون اس کو
+جس کو تم یاد ہو وہ اور کسے یاد کرے
+~
 jis ko tum bhuul ga.e yaad kare kaun us ko
 jis ko tum yaad ho vo aur kise yaad kare
 
 @ Qateel Shifai
+تھک گیا میں کرتے کرتے یاد تجھ کو
+اب تجھے میں یاد آنا چاہتا ہوں
+~
 thak gayā maiñ karte karte yaad tujh ko
 ab tujhe maiñ yaad aanā chāhtā huuñ
 
 @ Iqbal Ashhar
+آج پھر نیند کو آنکھوں سے بچھڑتے دیکھا
+آج پھر یاد کوئی چوٹ پرانی آئی
+~
 aaj phir niiñd ko āñkhoñ se bichhaḌte dekhā
 aaj phir yaad koī choT purānī aa.ī
 
 @ Iftikhar Mughal
+کسی سبب سے اگر بولتا نہیں ہوں میں
+تو یوں نہیں کہ تجھے سوچتا نہیں ہوں میں
+~
 kisī sabab se agar boltā nahīñ huuñ maiñ
 to yuuñ nahīñ ki tujhe sochtā nahīñ huuñ maiñ
 
 @ Imam Bakhsh Nasikh
+وہ نہیں بھولتا جہاں جاؤں
+ہائے میں کیا کروں کہاں جاؤں
+~
 vo nahīñ bhūltā jahāñ jā.ūñ
 haa.e maiñ kyā karūñ kahāñ jā.ūñ
 
 @ Khumar Barabankavi
+سنا ہے ہمیں وہ بھلانے لگے ہیں
+تو کیا ہم انہیں یاد آنے لگے ہیں
+~
 sunā hai hameñ vo bhulāne lage haiñ
 to kyā ham unheñ yaad aane lage haiñ
 
 @ Nasir Kazmi
+ذرا سی بات سہی تیرا یاد آ جانا
+ذرا سی بات بہت دیر تک رلاتی تھی
+~
 zarā sī baat sahī terā yaad aa jaanā
 zarā sī baat bahut der tak rulātī thī
 
 @ Nida Fazli
+تم سے چھٹ کر بھی تمہیں بھولنا آسان نہ تھا
+تم کو ہی یاد کیا تم کو بھلانے کے لیے
+~
 tum se chhuT kar bhī tumheñ bhūlnā āsān na thā
 tum ko hī yaad kiyā tum ko bhulāne ke liye
 
 @ Firaq Gorakhpuri
+اب تو ان کی یاد بھی آتی نہیں
+کتنی تنہا ہو گئیں تنہائیاں
+~
 ab to un kī yaad bhī aatī nahīñ
 kitnī tanhā ho ga.iiñ tanhā.iyāñ
 
 @ Shakeel Badayuni
+ان کا ذکر ان کی تمنا ان کی یاد
+وقت کتنا قیمتی ہے آج کل
+~
 un kā zikr un kī tamannā un kī yaad
 vaqt kitnā qīmtī hai aaj kal
 
 @ Meer Taqi Meer
+یاد اس کی اتنی خوب نہیں میرؔ باز آ
+نادان پھر وہ جی سے بھلایا نہ جائے گا
+~
 yaad us kī itnī ḳhuub nahīñ 'mīr' baaz aa
 nādān phir vo jī se bhulāyā na jā.egā
 
 @ Ahmad Faraz
+اس زندگی میں اتنی فراغت کسے نصیب
+اتنا نہ یاد آ کہ تجھے بھول جائیں ہم
+~
 is zindagī meñ itnī farāġhat kise nasīb
 itnā na yaad aa ki tujhe bhuul jaa.eñ ham
 
 @ Jamal Ehsani
+یاد رکھنا ہی محبت میں نہیں ہے سب کچھ
+بھول جانا بھی بڑی بات ہوا کرتی ہے
+~
 yaad rakhnā hī mohabbat meñ nahīñ hai sab kuchh
 bhuul jaanā bhī baḌī baat huā kartī hai
 
 @ Bahadur Shah Zafar
+تم نے کیا نہ یاد کبھی بھول کر ہمیں
+ہم نے تمہاری یاد میں سب کچھ بھلا دیا
+~
 tum ne kiyā na yaad kabhī bhuul kar hameñ
 ham ne tumhārī yaad meñ sab kuchh bhulā diyā
 
 @ Shaikh Ibrahim Zauq
+تم بھول کر بھی یاد نہیں کرتے ہو کبھی
+ہم تو تمہاری یاد میں سب کچھ بھلا چکے
+~
 tum bhuul kar bhī yaad nahīñ karte ho kabhī
 ham to tumhārī yaad meñ sab kuchh bhulā chuke
 
 @ Nasir Kazmi
+وہ کوئی دوست تھا اچھے دنوں کا
+جو پچھلی رات سے یاد آ رہا ہے
+~
 vo koī dost thā achchhe dinoñ kā
 jo pichhlī raat se yaad aa rahā hai
 
 @ Khumar Barabankavi
+وہی پھر مجھے یاد آنے لگے ہیں
+جنہیں بھولنے میں زمانے لگے ہیں
+~
 vahī phir mujhe yaad aane lage haiñ
 jinheñ bhūlne meñ zamāne lage haiñ
 
 @ Firaq Gorakhpuri
+غرض کہ کاٹ دیے زندگی کے دن اے دوست
+وہ تیری یاد میں ہوں یا تجھے بھلانے میں
+~
 ġharaz ki kaaT diye zindagī ke din ai dost
 vo terī yaad meñ hoñ yā tujhe bhulāne meñ
 
 @
+دنیا سے دور ہو گیا دیں کا نہیں رہا
+اس آگہی سے میں تو کہیں کا نہیں رہا
+رگ رگ میں ہے موجزن مرے خوں کے ساتھ ساتھ
+اب رنج صرف قلب حزیں کا نہیں رہا
+دیوار و در سے ایسے ٹپکتی ہے بے دلی
+جیسے مکان اپنے مکیں کا نہیں رہا
+تو وہ مہک جو اپنی فضا سے بچھڑ گئی
+میں وہ شجر جو اپنی زمیں کا نہیں رہا
+سارا وجود محو عبادت ہے سر بسر
+سجدہ مرا کبھی جبیں کا نہیں رہا
+میرا خدا ازل سے ہے سینوں میں جاگزیں
+وہ تو کبھی بھی عرش بریں کا نہیں رہا
+~
 Dunya say dour ho gaya deen ka nahi raha
 is aa'gahi say mai tou kahi ka nahi rahaa
 rag rag mai hai moujazan meray khoon k sath sath
@@ -236,6 +383,19 @@ vo to kabhi bhi arshay baree ka nahi raha
 اسی کو ڈھونڈ جسے تنگ آ کے چھوڑ دیا
 وہ انجمن میں ملا بھی تو اس نے بات نہ کی
 کبھی کبھی کوئی جملہ چھپا کے چھوڑ دیا
+~
+hazaar chehre hain maujood aadmi ghaayab
+ye kis kharaabe mein duniya ne la ke chhod diya
+main ja chuka hoon mire vaaste udaas na ho
+main vo hoon tu ne jise muskura ke chhod diya
+kisi ne ye na bataaya ki faasla kya hai
+har ek ne mujhe rasta dikha ke chhod diya
+hamaare dil mein hai kya jhaank kar na dekh sake
+khud apni zaat se parda utha ke chhod diya
+vo tera rog bhi hai aur tira ilaaj bhi hai
+usi ko dhoondh jise tang aa ke chhod diya
+vo anjuman mein mila bhi to us ne baat na ki
+kabhi kabhi koi jumla chhupa ke chhod diya
 
 @
 جس نے سمجھا ہو ہمیشہ دوستی کو کاروبار
@@ -244,28 +404,52 @@ vo to kabhi bhi arshay baree ka nahi raha
 اوڑھ کر پھولوں کی چادر تو بھی سو سکتا نہیں
 ایک دو دکھ ہوں تو پھر ان سے کروں جی بھر کے پیار
 سب کو سینے سے لگا لوں یہ تو ہو سکتا نہیں
+~
+jis ne samjha ho hamesha dosti ko kaarobaar
+dosto vo to kisi ka dost ho sakta nahin
+yaad ke sholon pe jalta hai agar mera badan
+odh kar phoolon ki chaadar tu bhi so sakta nahin
+ek do dukh hon to phir un se karun ji bhar ke pyaar
+sab ko seene se laga loon ye to ho sakta nahin
 
 @
 آدمی کا آدمی ہر حال میں ہمدرد ہو
 اک توجہ چاہئے انساں کو انساں کی طرف
+~
+aadmi ka aadmi har haal mein hamdard ho
+ik tavajjoh chaahiye insaan ko insaan ki taraf
 
 @ | best
 میں آخر آدمی ہوں کوئی لغزش ہو ہی جاتی ہے
 مگر اک وصف ہے مجھ میں دل آزاری نہیں کرتا
 مرے بچے تجھے اتنا توکل راس آ جائے
 کہ سر پر امتحاں ہے اور تیاری نہیں کرتا
+~
+main aakhir aadmi hoon koi laghzish ho hi jaati hai
+magar ik vasf hai mujh mein dil-aazaari nahin karta
+mire bachche tujhe itna tavakkul raas aa jaaye
+ki sar par imtihaan hai aur taiyaari nahin karta
 
 @ Anis Moin
 نہ جانے باہر بھی کتنے آسیب منتظر ہوں
 ابھی میں اندر کے آدمی سے ڈرا ہوا ہوں
+~
+na jaane baahar bhi kitne aaseb muntazir hon
+abhi main andar ke aadmi se dara hua hoon
 
 @ Nida Fazli
 خوش حال گھر شریف طبیعت سبھی کا دوست
 وہ شخص تھا زیادہ مگر آدمی تھا کم
+~
+khush-haal ghar shareef tabiat sabhi ka dost
+vo shakhs tha zyaada magar aadmi tha kam
 
 @ Hosh Jaunpuri | best
 خدا بدل نہ سکا آدمی کو آج بھی ہوشؔ
 اور اب تک آدمی نے سیکڑوں خدا بدلے
+~
+khuda badal na saka aadmi ko aaj bhi 'hosh'
+aur ab tak aadmi ne saikdon khuda badle
 
 @
 ہم کو تم کو سب سے پہلے درمیاں رکھا گیا
@@ -274,28 +458,52 @@ vo to kabhi bhi arshay baree ka nahi raha
 یعنی اس بنیاد پر سارا جہاں رکھا گیا
 کل ملا کر بس اسی اک بات کا دکھ ہے ہمیں
 ہم یہاں کے تھے ہی کب ہم کو یہاں رکھا گیا
+~
+ham ko tum ko sab se pehle darmiyaan rakha gaya
+phir kahin ja kar zameen par aasmaan rakha gaya
+yaani avval tum hamaari neev mein rakkhe gaye
+yaani is buniyaad par saara jahaan rakha gaya
+kul mila kar bas isi ik baat ka dukh hai hamein
+ham yahaan ke the hi kab ham ko yahaan rakha gaya
 
 @
 روپ رنگ ملتا ہے خد و خال ملتے ہیں
 آدمی نہیں ملتا آدمی کے پیکر میں
 کیا بتائیں ہم دل پر شادؔ کیا گزرتی ہے
 غم چھپانا پڑتا ہے جب خوشی کے پیکر میں
+~
+roop rang milta hai khad-o-khaal milte hain
+aadmi nahin milta aadmi ke paikar mein
+kya bataayen ham dil par 'shaad' kya guzarti hai
+gham chhupaana padta hai jab khushi ke paikar mein
 
 @ Shaukat Pardesi
 حسن اخلاص ہی نہیں ورنہ
 آدمی آدمی تو آج بھی ہے
+~
+husn-e-ikhlaas hi nahin varna
+aadmi aadmi to aaj bhi hai
 
 @
 آدمی ہوں وصف پیغمبر نہ مانگ
 مجھ سے میرے دوست میرا سر نہ مانگ
+~
+aadmi hoon vasf-e-paighambar na maang
+mujh se mere dost mera sar na maang
 
 @
 میرا بھی ایک باپ تھا اچھا سا ایک باپ
 وہ جس جگہ پہنچ کے مرا تھا وہیں ہوں میں
+~
+mera bhi ek baap tha achchha sa ek baap
+vo jis jagah pahunch ke mara tha vahin hoon main
 
 @
 رخ عالم کو پیش و پس نہ کر دیں یہ جنوں پیشہ
 خدا نے آدمی کو وقفے وقفے سے پکارا ہے
+~
+rukh-e-aalam ko pesh-o-pas na kar den ye junoon-pesha
+khuda ne aadmi ko vaqfe vaqfe se pukaara hai
 
 @ Mirza Ghalib
 بسکہ دشوار ہے ہر کام کا آساں ہونا
@@ -306,10 +514,22 @@ vo to kabhi bhi arshay baree ka nahi raha
 ہائے اس زود پشیماں کا پشیماں ہونا
 حیف اس چار گرہ کپڑے کی قسمت غالبؔ
 جس کی قسمت میں ہو عاشق کا گریباں ہونا
+~
+baski dushvaar hai har kaam ka aasaan hona
+aadmi ko bhi mayassar nahin insaan hona
+vaa-e-divaangi-e-shauq ki har dam mujh ko
+aap jaana udhar aur aap hi hairaan hona
+ki mire qatl ke baad us ne jafa se tauba
+haae us zood-pashemaan ka pashemaan hona
+haif us chaar girah kapde ki qismat 'ghalib'
+jis ki qismat mein ho aashiq ka garebaan hona
 
 @ | best
 ہم نے مانا کہ تغافل نہ کرو گے لیکن
 خاک ہو جائیں گے ہم تم کو خبر ہوتے تک
+~
+ham ne maana ki taghaful na karoge lekin
+khaak ho jaayenge ham tum ko khabar hote tak
 
 @
 بے ہنر لوگ ہیں منظر عام پر
@@ -318,6 +538,13 @@ vo to kabhi bhi arshay baree ka nahi raha
 آج رکھتا ہے دنیا کا ڈر آدمی
 گرد میرے سبھی با ہنر لوگ ہیں
 میں ہی کاوشؔ ہوں اک بے ہنر آدمی
+~
+be-hunar log hain manzar-e-aam par
+aur gosha-nasheen baa-hunar aadmi
+pehle rakhta tha seene mein khauf-e-khuda
+aaj rakhta hai duniya ka dar aadmi
+gird mere sabhi baa-hunar log hain
+main hi 'kaavish' hoon ik be-hunar aadmi
 
 @ Firaq Gorakhpuri
 ایک مدت سے تری یاد بھی آئی نہ ہمیں
@@ -330,30 +557,60 @@ vo to kabhi bhi arshay baree ka nahi raha
 چارہ ہی کیا ہے بجز صبر سو ہوتا بھی نہیں
 منہ سے ہم اپنے برا تو نہیں کہتے کہ فراقؔ
 ہے ترا دوست مگر آدمی اچھا بھی نہیں
+~
+ek muddat se tiri yaad bhi aai na hamein
+aur ham bhool gaye hon tujhe aisa bhi nahin
+ye bhi sach hai ki mohabbat pe nahin main majboor
+ye bhi sach hai ki tira husn kuchh aisa bhi nahin
+yun to hangaame uthaate nahin divaana-e-ishq
+magar ai dost kuchh aison ka thikaana bhi nahin
+fitrat-e-husn to maaloom hai tujh ko hamdam
+chaara hi kya hai bajuz sabr so hota bhi nahin
+munh se ham apne bura to nahin kehte ki 'firaq'
+hai tira dost magar aadmi achchha bhi nahin
 
 @
 وقت رہتا نہیں کہیں ٹک کر
 عادت اس کی بھی آدمی سی ہے
+~
+vaqt rehta nahin kahin tik kar
+aadat is ki bhi aadmi si hai
 
 @
 اگر شعور نہ ہو تو بہشت ہے دنیا
 بڑے عذاب میں گزری ہے آگہی کے ساتھ
+~
+agar shaoor na ho to bahisht hai duniya
+bade azaab mein guzri hai aagahi ke saath
 
 @
 عمر جو بے خودی میں گزری ہے
 بس وہی آگہی میں گزری ہے
 آسرا ان کی رہبری ٹھہری
 جن کی خود رہزنی میں گزری ہے
+~
+umr jo be-khudi mein guzri hai
+bas vahi aagahi mein guzri hai
+aasra un ki rahbari thehri
+jin ki khud rahzani mein guzri hai
 
 @
 نہ خوشی دے تو کچھ دلاسہ دے
 دوست جیسے ہو مجھ کو بہلا دے
+~
+na khushi de to kuchh dilaasa de
+dost jaise ho mujh ko behla de
 
 @
 ہوا نہ جانے کہاں لے گئی وہ تیر کہ جو
 نشانے پر بھی نہ تھا اور کمان میں بھی نہ تھا
 جمالؔ پہلی شناسائی کا وہ اک لمحہ
 اسے بھی یاد نہ تھا میرے دھیان میں بھی نہ تھا
+~
+hava na jaane kahaan le gayi vo teer ki jo
+nishaane par bhi na tha aur kamaan mein bhi na tha
+'jamal' pehli shanasaai ka vo ik lamha
+use bhi yaad na tha mere dhyaan mein bhi na tha
 
 @ | best
 تجھے ہے فکر میری مجھ سے بڑھ کر اے مرے مولا
@@ -362,6 +619,13 @@ vo to kabhi bhi arshay baree ka nahi raha
 کہ ہر ٹوٹی ہوئی امید قائم ہوتی جاتی ہے
 بڑا گھاٹے کا سودا ہے صداؔ یہ سانس لینا بھی
 بڑھے ہے عمر جیوں جیوں زندگی کم ہوتی جاتی ہے
+~
+tujhe hai fikr meri mujh se badh kar ai mire maula
+mujhe darkaar hai jo shai faraaham hoti jaati hai
+uthi kya ik nigaah-e-lutf phir apni taraf yaaro
+ki har tooti hui ummeed qaayam hoti jaati hai
+bada ghaate ka sauda hai 'sada' ye saans lena bhi
+badhe hai umr jyon jyon zindagi kam hoti jaati hai
 
 @
 خدا کرے نہ کبھی مل سکے دوام وصال
@@ -378,12 +642,32 @@ vo to kabhi bhi arshay baree ka nahi raha
 اگر سوال اٹھایا، تو زندگی سے گئے
 نہ پوچھئے کہ وہ کس کرب سے گزرتے ہیں
 جو آگہی کے سبب عیش بندگی سے گئے
+~
+khuda kare na kabhi mil sake davaam-e-visaal
+jiyenge khaak agar tere khvaab hi se gaye
+hai ye bhi khauf hamein be-tavajjohi se siva
+ki jis nazar se tavaqqo hai gar usi se gaye
+maqaam kis ka kahaan hai, buland kis se hai kaun?
+miyaan ye fikr karoge to shaayari se gaye
+gali thi sehn ka hissa hamaare bachpan mein
+makaan bade hue lekin kushaadgi se gaye
+ye tez raushni raaton ka husn kha gayi hai
+tumhaare shehar mein ham apni chaandni se gaye
+faqeeh-e-shehr ki har baat maan lo chup-chaap
+agar savaal uthaaya, to zindagi se gaye
+na poochhiye ki vo kis karb se guzarte hain
+jo aagahi ke sabab aish-e-bandagi se gaye
 
 @
 وہ مسرتوں کا ہجوم کیا جو طواف عشق و طرب کرے
 وہ خوشی جو اوروں کو دے سکوں مجھے اس خوشی کی تلاش ہے
 یہ جو پستیاں ہیں عروج کی یہ تباہیاں جو ہیں ذہن کی
 کوئی راہ بر ہے تو آئے پھر انہیں رہبری کی تلاش ہے
+~
+vo masarraton ka hujoom kya jo tavaaf-e-ishq-o-tarab kare
+vo khushi jo auron ko de sakun mujhe us khushi ki talaash hai
+ye jo pastiyaan hain urooj ki ye tabaahiyaan jo hain zehn ki
+koi raahbar hai to aaye phir unhen rahbari ki talaash hai
 
 @
 ترے ناز و ادا کو تیرے دیوانے سمجھتے ہیں
@@ -396,6 +680,17 @@ vo to kabhi bhi arshay baree ka nahi raha
 رموز زندگی کچھ پھر بھی مستانے سمجھتے ہیں
 ذکیؔ اپنوں نے تو ہم کو ہمیشہ ہی ستایا ہے
 حقیقت کچھ ہماری پھر بھی بے گانے سمجھتے ہیں
+~
+tire naaz-o-ada ko tere divaane samajhte hain
+haqeeqat shama ki kya hai ye parvaane samajhte hain
+junoon ke kaif-o-kam se aagahi tujh ko nahin naaseh
+guzarti hai jo divaanon pe divaane samajhte hain
+tiri makhmoor aankhon ko koi kuchh bhi kahe lekin
+ham un ko saaqi-e-dauraan ke paimaane samajhte hain
+na kuchh ahl-e-junoon samjhe na kuchh ahl-e-khirad samjhe
+rumooz-e-zindagi kuchh phir bhi mastaane samajhte hain
+'zaki' apnon ne to ham ko hamesha hi sataaya hai
+haqeeqat kuchh hamaari phir bhi begaane samajhte hain
 
 @
 پھول جب کوئی بکھرتا ہے تو ہنس دیتے ہیں
@@ -408,6 +703,17 @@ vo to kabhi bhi arshay baree ka nahi raha
 ٹوٹ کے خواب بکھرتا ہے تو ہنس دیتے ہیں
 زندگی جہد مسلسل ہے ہراساں کیوں ہو
 ولولہ جب کوئی مرتا ہے تو ہنس دیتے ہیں
+~
+phool jab koi bikharta hai to hans dete hain
+dard jab had se guzarta hai to hans dete hain
+parda-e-zehn pe maazi ke jharokon se kabhi
+ek chehra sa ubharta hai to hans dete hain
+subh tak jalna pighalna hai hamaari qismat
+rang-e-shab yun jo nikharta hai to hans dete hain
+aagahi bhoolne deti nahin hasti ka maal
+toot ke khvaab bikharta hai to hans dete hain
+zindagi jahd-e-musalsal hai haraasaan kyun ho
+valvala jab koi marta hai to hans dete hain
 
 @
 کیا ہو سکے حساب کہ جب آگہی کہے
@@ -416,14 +722,27 @@ vo to kabhi bhi arshay baree ka nahi raha
 چارہ گری نہیں رہی جب چارہ گر گیا
 ہستی سے مل گیا مجھے کچھ نیستی کا فہم
 صحرا وہاں ملا جہاں دریا اتر گیا
+~
+kya ho sake hisaab ki jab aagahi kahe
+ab tak to raayegaani mein saara safar gaya
+dast-e-hunar jhatakte hi zaaya hunar gaya
+chaara-gari nahin rahi jab chaara-gar gaya
+hasti se mil gaya mujhe kuchh nesti ka fahm
+sehra vahaan mila jahaan dariya utar gaya
 
 @
 اظہرؔ سماعتیں ہیں لطیفوں کی منتظر
 محفل میں اپنے شعر کسے اب سنائیں ہم
+~
+'azhar' samaaten hain latifon ki muntazir
+mehfil mein apne sher kise ab sunaayen ham
 
 @
 آئی تھی چند گام اسی بے وفا کے ساتھ
 پھر عمر بھر کو بھول گئی زندگی ہمیں
+~
+aai thi chand gaam usi bevafa ke saath
+phir umr bhar ko bhool gayi zindagi hamein
 
 @
 پھسل رہی ہے جوانی کی ریت مٹھی سے
@@ -432,6 +751,13 @@ vo to kabhi bhi arshay baree ka nahi raha
 کسی کے واسطے اک عہد سے مکرنا ہے
 میں چپ نہیں ہوں کسی مصلحت کے پیش نظر
 میں جانتا ہوں کہاں اختلاف کرنا ہے
+~
+phisal rahi hai javaani ki ret mutthi se
+guzar rahe hain mire din unhen guzarna hai
+mira mizaaj nahin hai magar mujhe 'faizan'
+kisi ke vaaste ik ahd se mukarna hai
+main chup nahin hoon kisi maslahat ke pesh-e-nazar
+main jaanta hoon kahaan ikhtilaaf karna hai
 
 @
 معرفت کے لئے آگہی کے لئے
@@ -448,32 +774,67 @@ vo to kabhi bhi arshay baree ka nahi raha
 جو تھا مشہور اپنی خودی کے لئے
 رہبرؔ اعزاز عہدہ قیادت انا
 مسئلہ بن گئے آدمی کے لئے
+~
+maarifat ke liye aagahi ke liye
+noor-e-haq chaahiye raushni ke liye
+ji rahe hain kisi ki khushi ke liye
+varna kya hai yahaan zindagi ke liye
+aap apna taaruf sar-e-anjuman
+kitna mushkil hai ik ajnabi ke liye
+dasht-e-ghurbat mein kuchh aur mumkin nahin
+jugnuon ke siva raushni ke liye
+rakh diye aabshaaron ne dil khol kar
+dasht mein ek pyaasi nadi ke liye
+vaqt ke aage us ne bhi rakh di sipar
+jo tha mashhoor apni khudi ke liye
+'rahbar' aizaaz ohda qiyaadat ana
+masla ban gaye aadmi ke liye
 
 @
 مجھ کو اپنا نہ سمجھ پھر بھی کوئی بات تو کر
 باعث اجر ہے بیمار سے باتیں کرنا
+~
+mujh ko apna na samajh phir bhi koi baat to kar
+baais-e-ajr hai beemaar se baaten karna
 
 @
 جیسے جیسے آگہی بڑھتی گئی ویسے ظہیرؔ
 ذہن و دل اک دوسرے سے منفصل ہوتے گئے
+~
+jaise jaise aagahi badhti gayi vaise 'zaheer'
+zehn-o-dil ik doosre se munfasil hote gaye
 
 @
 پانی پانی کر گئی مجھ کو قلندر کی یہ بات
 تو جھکا جب غیر کے آگے نہ من تیرا نہ تن
 اپنے من میں ڈوب کر پا جا سراغ زندگی
 تو اگر میرا نہیں بنتا نہ بن اپنا تو بن
+~
+paani paani kar gayi mujh ko qalandar ki ye baat
+tu jhuka jab ghair ke aage na man tera na tan
+apne man mein doob kar pa ja suraagh-e-zindagi
+tu agar mera nahin banta na ban apna to ban
 
 @ Mohammad Rafi Sauda
 سوداؔ جو بے خبر ہے وہی یاں کرے ہے عیش
 مشکل بہت ہے ان کو جو رکھتے ہیں آگہی
+~
+'sauda' jo be-khabar hai vahi yaan kare hai aish
+mushkil bahut hai un ko jo rakhte hain aagahi
 
 @
 قتل گہہ میں یہ چراغاں ہے مرے دم سے بشیرؔ
 مجھ کو دیکھا تو چمکنے لگے خنجر سارے
+~
+qatl-gah mein ye charaaghaan hai mire dam se 'bashir'
+mujh ko dekha to chamakne lage khanjar saare
 
 @
 نگہ اگر ہو تو ہر ذرہ میں ہزاروں طور
 نگہ اگر نہ ہو بالائے طور کچھ بھی نہیں
+~
+nigah agar ho to har zarre mein hazaaron toor
+nigah agar na ho baalaa-e-toor kuchh bhi nahin
 
 @
 ترا وصل ہے مجھے بے خودی ترا ہجر ہے مجھے آگہی
@@ -482,6 +843,13 @@ vo to kabhi bhi arshay baree ka nahi raha
 مجھے بے پری کا ہو کیا گلا مری بے پری پر و بال ہے
 وہی میں ہوں اور وہی زندگی وہی صبح و شام کی سر خوشی
 وہی میرا حسن خیال ہے وہی ان کی شان جمال ہے
+~
+tira vasl hai mujhe be-khudi tira hijr hai mujhe aagahi
+tira vasl mujh ko firaaq hai tira hijr mujh ko visaal hai
+main hoon dar par us ke pada hua mujhe aur chaahiye kya bhala
+mujhe be-pari ka ho kya gila miri be-pari par-o-baal hai
+vahi main hoon aur vahi zindagi vahi subh-o-shaam ki sar-khushi
+vahi mera husn-e-khayaal hai vahi un ki shaan-e-jamaal hai
 
 @ Fana Nizami Kanpuri | fav
 دنیائے تصور ہم آباد نہیں کرتے
@@ -493,24 +861,41 @@ yaad aate ho tum ḳhud hī ham yaad nahīñ karte
 @ | fav
 حرص دولت کی نہ عز و جاہ کی
 بس تمنا ہے دل آگاہ کی
+~
+hirs daulat ki na izz-o-jaah ki
+bas tamanna hai dil-e-aagaah ki
 
 @ | fav
 دل پر چوٹ پڑی ہے تب تو آہ لبوں تک آئی ہے
 یوں ہی چھن سے بول اٹھنا تو شیشہ کا دستور نہیں
+~
+dil par chot padi hai tab to aah labon tak aai hai
+yun hi chhan se bol uthna to sheesha ka dastoor nahin
 
 @ Umair Najmi | fav
 کتاب عشق میں ہر آہ ایک آیت ہے
 پر آنسوؤں کو حروف مقطعات سمجھ
+~
+kitaab-e-ishq mein har aah ek aayat hai
+par aansuon ko huroof-e-muqattaat samajh
 
 @ Ameer Minai | fav
 ضبط دیکھو ادھر نگاہ نہ کی
 مر گئے مرتے مرتے آہ نہ کی
+~
+zabt dekho idhar nigaah na ki
+mar gaye marte marte aah na ki
 
 @ | fav
 دل گئے ایماں گئے عقلیں گئیں جانیں گئیں
 تم نے کیا کیا کر دکھایا اک نگاہ ناز سے
 آہ کل تک وہ نوازش آج اتنی بے رخی
 کچھ تو نسبت چاہئے انجام کو آغاز سے
+~
+dil gaye imaan gaye aqlen gayin jaanen gayin
+tum ne kya kya kar dikhaaya ik nigaah-e-naaz se
+aah kal tak vo navaazish aaj itni be-rukhi
+kuchh to nisbat chaahiye anjaam ko aaghaaz se
 
 @ Jigar Moradabadi | https://www.rekhta.org/ghazals/tire-jamaal-e-haqiiqat-kii-taab-hii-na-huii-jigar-moradabadi-ghazals?sort=&lang=ur | fav
 تری خوشی سے اگر غم میں بھی خوشی نہ ہوئی
@@ -527,14 +912,35 @@ yaad aate ho tum ḳhud hī ham yaad nahīñ karte
 ترے بغیر کبھی گھر میں روشنی نہ ہوئی
 گئے تھے ہم بھی جگرؔ جلوہ گاہ جاناں میں
 وہ پوچھتے ہی رہے ہم سے بات بھی نہ ہوئی
+~
+tiri khushi se agar gham mein bhi khushi na hui
+vo zindagi to mohabbat ki zindagi na hui
+kahaan vo shokh mulaaqaat khud se bhi na hui
+bas ek baar hui aur phir kabhi na hui
+thehar thehar dil-e-betaab pyaar to kar loon
+ab is ke baad mulaaqaat phir hui na hui
+saba ye un se hamaara payaam keh dena
+gaye ho jab se yahaan subh-o-shaam hi na hui
+idhar se bhi hai siva kuchh udhar ki majboori
+ki ham ne aah to ki un se aah bhi na hui
+khayaal-e-yaar salaamat tujhe khuda rakkhe
+tire baghair kabhi ghar mein raushni na hui
+gaye the ham bhi 'jigar' jalva-gaah-e-jaanaan mein
+vo poochhte hi rahe ham se baat bhi na hui
 
 @ | fav
 محبت ہے اذیت ہے ہجوم یاس و حسرت ہے
 جوانی اور اتنی دکھ بھری کیسی قیامت ہے
+~
+mohabbat hai aziyyat hai hujoom-e-yaas-o-hasrat hai
+javaani aur itni dukh bhari kaisi qayaamat hai
 
 @ | fav
 اس کے دہان تنگ کی تنگی نہ پوچھئے
 اعجاز سمجھے بات جو منہ سے نکل گئی
+~
+us ke dahaan-e-tang ki tangi na poochhiye
+ejaaz samjhe baat jo munh se nikal gayi
 
 @ Hafeez Jalandhari | https://www.rekhta.org/ghazals/koii-chaaraa-nahiin-duaa-ke-sivaa-hafeez-jalandhari-ghazals?sort=&lang=ur | fav
 کوئی چارہ نہیں دعا کے سوا
@@ -549,6 +955,19 @@ yaad aate ho tum ḳhud hī ham yaad nahīñ karte
 کچھ نہیں میری ہی خطا کے سوا
 اے حفیظؔ آہ آہ پر آخر
 کیا کہیں دوست واہ وا کے سوا
+~
+koi chaara nahin dua ke siva
+koi sunta nahin khuda ke siva
+dil sabhi kuchh zabaan par laaya
+ik faqat arz-e-mudda ke siva
+koi raazi na reh saka mujh se
+mere allah tiri raza ke siva
+but-kade se chale ho kaabe ko
+kya milega tumhen khuda ke siva
+doston ke ye mukhlisaana teer
+kuchh nahin meri hi khata ke siva
+ai 'hafeez' aah aah par aakhir
+kya kahen dost vaah-va ke siva
 
 @ Karamat Bukhari | https://www.rekhta.org/ghazals/jis-shajar-par-samar-nahiin-hotaa-karamat-bukhari-ghazals?sort=&lang=ur | fav
 جس شجر پر ثمر نہیں ہوتا
@@ -561,12 +980,28 @@ yaad aate ho tum ḳhud hī ham yaad nahīñ karte
 گھر تو ہوتا ہے پر نہیں ہوتا
 اہل دل جو بھی کام کرتے ہیں
 اس میں شیطاں کا شر نہیں ہوتا
+~
+jis shajar par samar nahin hota
+us ko patthar ka dar nahin hota
+aankh mein bhi chamak nahin hoti
+jab vo pesh-e-nazar nahin hota
+aah to ab bhi dil se uthti hai
+lekin us mein asar nahin hota
+gham ke maaron ka jo bhi maskan ho
+ghar to hota hai par nahin hota
+ahl-e-dil jo bhi kaam karte hain
+us mein shaitaan ka shar nahin hota
 
 @ | fav
 میری قسمت سے قفس کا یا تو در کھلتا نہیں
 در جو کھلتا ہے تو بند بال و پر کھلتا نہیں
 رفتہ رفتہ ہی نقاب اٹھے گی روئے حسن سے
 وہ تو وہ ہے ایک دم کوئی بشر کھلتا نہیں
+~
+meri qismat se qafas ka ya to dar khulta nahin
+dar jo khulta hai to band-e-baal-o-par khulta nahin
+rafta rafta hi naqaab uthegi roo-e-husn se
+vo to vo hai ek dam koi bashar khulta nahin
 
 @ Aziz Qaisi | https://www.rekhta.org/ghazals/aah-e-be-asar-niklii-naala-naa-rasaa-niklaa-aziz-qaisi-ghazals?sort=&lang=ur | fav
 کاش وہ مریض غم یہ بھی دیکھتا عالم
@@ -575,14 +1010,27 @@ yaad aate ho tum ḳhud hī ham yaad nahīñ karte
 جو خراب صہبا تھا بس وہ پارسا نکلا
 خضر جان کر ہم نے جس سے راہ پوچھی تھی
 آ کے بیچ جنگل میں کیا بتائیں کیا نکلا
+~
+kaash vo mareez-e-gham ye bhi dekhta aalam
+chaara-gar ye kya guzri dard jab dava nikla
+ahl-e-khair doobe the nekiyon ki masti mein
+jo kharaab-e-sahba tha bas vo paarsa nikla
+khizr jaan kar ham ne jis se raah poochhi thi
+aa ke beech jangal mein kya bataayen kya nikla
 
 @ | fav
 نامراد دنیا میں رہ کے خوب بھر پائے
 چل نکل چلیں اے دل کچھ نہیں یہاں اپنا
+~
+naamuraad duniya mein reh ke khoob bhar paaye
+chal nikal chalen ai dil kuchh nahin yahaan apna
 
 @ | fav
 بوجھ لمحوں کا ہر اک سر پہ اٹھائے گزرا
 کوئی اس شہر میں سستانے کو ٹھہرا ہی نہیں
+~
+bojh lamhon ka har ik sar pe uthaaye guzra
+koi is shehar mein sustaane ko thehra hi nahin
 
 @ | fav
 زباں سے آہ نکلی دل سے نالہ آنکھوں سے آنسو
@@ -593,16 +1041,33 @@ yaad aate ho tum ḳhud hī ham yaad nahīñ karte
 بتوں نے بن کے بت سجدہ کرایا پہلے بت گر سے
 صفیؔ کو مسکرا کر دیکھ لو غصہ سے کیا حاصل
 اسے تم زہر کیوں دیتے ہو جو مرتا ہے شکر سے
+~
+zabaan se aah nikli dil se naala aankhon se aansu
+magar ik teri dhun hai jo nikalti hi nahin sar se
+are naadaan sachcha chaahne vaala nahin milta
+vo laila thi ki jis ko mil gaya majnun muqaddar se
+khuda ki shaan matlab-aashna aise bhi hote hain
+buton ne ban ke but sajda karaaya pehle but-gar se
+'safi' ko muskura kar dekh lo ghusse se kya haasil
+use tum zehr kyun dete ho jo marta hai shakkar se
 
-@ | fav
+@ Haneef Kaifi | https://www.rekhta.org/ghazals/kii-nazar-main-ne-jab-ehsaas-ke-aaiine-men-haneef-kaifi-ghazals | fav
 اپنے انداز سے اندازہ لگایا سب نے
 مجھ کو یاروں نے غلط کر لیا تخمینے میں
 ایک لمحے کو ہی آ جائے میسر کیفیؔ
 وہ نظر جو مجھے دیکھے مرے آئینے میں
+~
+apne andaaz se andaaza lagaaya sab ne
+mujh ko yaaron ne ghalat kar liya takhmeene mein
+ek lamhe ko hi aa jaaye mayassar 'kaifi'
+vo nazar jo mujhe dekhe mire aaine mein
 
 @ | fav
 مشکل بہت پڑے گی برابر کی چوٹ ہے
 آئینہ دیکھئے گا ذرا دیکھ بھال کے
+~
+mushkil bahut padegi baraabar ki chot hai
+aaina dekhiyega zara dekh-bhaal ke
 
 @ | fav
 اتنے حصوں میں بٹ گیا ہوں میں
@@ -615,10 +1080,24 @@ yaad aate ho tum ḳhud hī ham yaad nahīñ karte
 زہر بازار میں ملا ہی نہیں
 جس کے کارن فساد ہوتے ہیں
 اس کا کوئی اتا پتا ہی نہیں
+~
+itne hisson mein bat gaya hoon main
+mere hisse mein kuchh bacha hi nahin
+zindagi maut teri manzil hai
+doosra koi raasta hi nahin
+sach ghate ya badhe to sach na rahe
+jhooth ki koi intiha hi nahin
+zindagi ab bata kahaan jaayen
+zehr baazaar mein mila hi nahin
+jis ke kaaran fasaad hote hain
+us ka koi ata-pata hi nahin
 
 @ | fav
 خواب کا رشتہ حقیقت سے نہ جوڑا جائے
 آئینہ ہے اسے پتھر سے نہ توڑا جائے
+~
+khvaab ka rishta haqeeqat se na joda jaaye
+aaina hai ise patthar se na toda jaaye
 
 @ | fav
 مری دعا کو خدا مستجاب کر دے گا
@@ -631,10 +1110,24 @@ yaad aate ho tum ḳhud hī ham yaad nahīñ karte
 جو آسماں سے نہ ہوگا حباب کر دے گا
 بھلائی اپنی ہے سب کی بھلائی میں بیخودؔ
 کبھی ہمیں بھی خدا کامیاب کر دے گا
+~
+miri dua ko khuda mustajaab kar dega
+tira ghuroor mujhe kaamyaab kar dega
+kiya hai jis ke ladakpan ne dil mira tukde
+kaleja khoon ab us ka shabaab kar dega
+javaab saaf na de mujh ko ye vo aafat hai
+mire sukoon ko bhi iztiraab kar dega
+badon ki baat badi hai hamein nahin baavar
+jo aasmaan se na hoga habaab kar dega
+bhalaai apni hai sab ki bhalaai mein 'bekhud'
+kabhi hamein bhi khuda kaamyaab kar dega
 
 @ | fav
 عشق کرنے میں کیا برائی ہے
 ہاں کیا جائے بارہا کیا جائے
+~
+ishq karne mein kya buraai hai
+haan kiya jaaye baarha kiya jaaye
 
 @ | fav
 ارض و سما کہاں تری وسعت کو پا سکے
@@ -643,14 +1136,27 @@ yaad aate ho tum ḳhud hī ham yaad nahīñ karte
 اس کا پیام دل کے سوا کون لا سکے
 گو بحث کر کے بات بٹھائی بھی کیا حصول
 دل سے اٹھا غلاف اگر تو اٹھا سکے
+~
+arz-o-sama kahaan tiri vusat ko pa sake
+mera hi dil hai vo ki jahaan tu sama sake
+qaasid nahin ye kaam tira apni raah le
+us ka payaam dil ke siva kaun la sake
+go bahs kar ke baat bithaai bhi kya husool
+dil se utha ghilaaf agar tu utha sake
 
 @ | fav
 پھر تمہیں نیند نہیں آنے کی
 کہیں سن لی جو کہانی میری
+~
+phir tumhen neend nahin aane ki
+kahin sun li jo kahaani meri
 
 @ Raza Hamdani | fav
 اک بار جو ٹوٹے تو کبھی جڑ نہیں سکتا
 آئینہ نہیں دل مگر آئینہ نما ہے
+~
+ik baar jo toote to kabhi jud nahin sakta
+aaina nahin dil magar aaina-numa hai
 
 @ Ahmad Husain Mail | https://www.rekhta.org/ghazals/pyaar-apne-pe-jo-aataa-hai-to-kyaa-karte-hain-ahmad-husain-mail-ghazals?sort=&lang=ur | fav
 اس قدر تھا مجھے الفت میں بھروسا ان پر
@@ -671,6 +1177,25 @@ yaad aate ho tum ḳhud hī ham yaad nahīñ karte
 ایسے ہنس مکھ ہیں کہ غصے میں ہنسا کرتے ہیں
 عاشقانہ ہے عقیدہ بھی ہمارا مائلؔ
 لے کے ہم نام بتاں ذکر خدا کرتے ہیں
+~
+is qadar tha mujhe ulfat mein bharosa un par
+ki jafa bhi to ye samjha ki vafa karte hain
+hai yahi arz khuda se ki falaan but mil jaaye
+vahi achchhe jo namaazon mein dua karte hain
+lab kisi ke jo hile kaan idhar dhyaan idhar
+dil laga kar vo mira zikr suna karte hain
+kaan baaton ki taraf aankh hai kaamon ki taraf
+ho ke anjaan mira zikr suna karte hain
+subh ko dekh ke aaine mein bose ka nishaan
+muskuraate hue honton mein gila karte hain
+kaise kaise mujhe be-saakhta milte hain khitaab
+ghussa aata hai to kya kya vo kaha karte hain
+kya hua mujh ko raqeebon ne agar di taazeem
+teri mehfil mein to fitne hi utha karte hain
+cheen peshaani pe hai mauj-e-tabassum lab mein
+aise hans-mukh hain ki ghusse mein hansa karte hain
+aashiqaana hai aqeeda bhi hamaara 'mail'
+le ke ham naam-e-butaan zikr-e-khuda karte hain
 
 @ | fav
 اب تو لے دے کے وہی شخص بچا ہے مجھ میں
@@ -679,26 +1204,49 @@ yaad aate ho tum ḳhud hī ham yaad nahīñ karte
 آئنہ اس پہ ہے خاموش کہ کیا ہے مجھ میں
 اب تو بس جان ہی دینے کی ہے باری اے نورؔ
 میں کہاں تک کروں ثابت کہ وفا ہے مجھ میں
+~
+ab to le de ke vahi shakhs bacha hai mujh mein
+mujh ko mujh se jo juda kar ke chhupa hai mujh mein
+aaina ye to bataata hai main kya hoon lekin
+aaina is pe hai khaamosh ki kya hai mujh mein
+ab to bas jaan hi dene ki hai baari ai 'noor'
+main kahaan tak karun saabit ki vafa hai mujh mein
 
 @ | fav
 یہ انکشاف ستاروں سے بھر گیا دامن
 کسی نے اتنا کہا جب کہ وہ ہمارا نہیں
 جو ریزہ ریزہ نہیں دل اسے نہیں کہتے
 کہیں نہ آئینہ اس کو جو پارہ پارہ نہیں
+~
+ye inkishaaf sitaaron se bhar gaya daaman
+kisi ne itna kaha jab ki vo hamaara nahin
+jo reza reza nahin dil use nahin kehte
+kahin na aaina us ko jo paara paara nahin
 
 @ | fav
 کیا بات ہے کہ بات ہی دل کی ادا نہ ہو
 مطلب کا میرے جیسے کوئی قافیہ نہ ہو
+~
+kya baat hai ki baat hi dil ki ada na ho
+matlab ka mere jaise koi qaafiya na ho
 
 @ | fav
 زندگی ضبط کی قائل ہے کہ سنتی ہی نہیں
 ایسے زخموں کی صدائیں جو دوا چاہتے ہیں
 ہم کہ خود‌ سوز ہیں جینے نہیں دیتے خود کو
 تو میسر ہے تو کچھ تیرے سوا چاہتے ہیں
+~
+zindagi zabt ki qaayal hai ki sunti hi nahin
+aise zakhmon ki sadaayen jo dava chaahte hain
+ham ki khud-soz hain jeene nahin dete khud ko
+tu mayassar hai to kuchh tere siva chaahte hain
 
 @ Arman Ahmad | fav
 آپ کو خود کی نظر لگ جائے گی
 آئنے سے فاصلہ رکھا کرو
+~
+aap ko khud ki nazar lag jaayegi
+aaine se faasla rakkha karo
 
 @ Ibn-e-Mufti | https://www.rekhta.org/ghazals/kar-buraa-to-bhalaa-nahiin-hotaa-ibn-e-mufti-ghazals?sort=&lang=ur | fav
 اک وہی لاپتہ نہیں ہوتا
@@ -713,52 +1261,102 @@ yaad aate ho tum ḳhud hī ham yaad nahīñ karte
 پیار کا حادثہ نہیں ہوتا
 اس کی مخمور آنکھ کے آگے
 مے کدہ مے کدہ نہیں ہوتا
+~
+ik vahi laapata nahin hota
+jis ko apna pata nahin hota
+kaun aashiq hai kaun hai maashooq
+pyaar mein faisla nahin hota
+koi aisi jagah hi dikhlaao
+jis jagah par khuda nahin hota
+saari duniya to ho gayi meri
+ik faqat tu mira nahin hota
+dil nazar par agar nazar rakhte
+pyaar ka haadsa nahin hota
+us ki makhmoor aankh ke aage
+mai-kada mai-kada nahin hota
 
 @ Shahrukh Abeer | https://www.rekhta.org/ghazals/khud-se-jo-raabta-nahiin-karte-shahrukh-abeer-ghazals?lang=ur | fav
 خود سے جو رابطہ نہیں کرتے
 زندگی سے وفا نہیں کرتے
+~
+khud se jo raabta nahin karte
+zindagi se vafa nahin karte
 
 @ Jamal Ehsani | https://www.rekhta.org/ghazals/koii-mauzuu-ho-teraa-havaala-achchhaa-lagtaa-hai-jamal-ehsani-ghazals?lang=ur | fav
 کوئی موضوع ہو تیرا حوالہ اچھا لگتا ہے
 پھر اس کے بعد ہر چپ رہنے والا اچھا لگتا ہے
+~
+koi mauzoo ho tera havaala achchha lagta hai
+phir us ke baad har chup rehne vaala achchha lagta hai
 
 @ Jaleel Manikpuri | https://www.rekhta.org/ghazals/husn-kii-laaii-huii-ek-bhii-aafat-na-gaii-jaleel-manikpuri-ghazals?lang=ur | fav
 حسن دل کش اسے کہتے ہیں کہ ہم ساری عمر
 ان کو دیکھا کیے دیدار کی حسرت نہ گئی
 میں زمانے میں ہوں آئینۂ تصویر جلیلؔ
 کہ تصور سے کبھی یار کی صورت نہ گئی
+~
+husn-e-dil-kash use kehte hain ki ham saari umr
+un ko dekha kiye deedaar ki hasrat na gayi
+main zamaane mein hoon aaina-e-tasveer 'jaleel'
+ki tasavvur se kabhi yaar ki soorat na gayi
 
 @ | fav
 فن کے کچھ اور بھی ہوتے ہیں تقاضے محسنؔ
 ہر سخن گو تو سخن ور نہیں ہونے پاتا
+~
+fan ke kuchh aur bhi hote hain taqaaze 'mohsin'
+har sukhan-go to sukhan-var nahin hone paata
 
 @ Waseem Barelvi | https://www.rekhta.org/ghazals/aiina-shayari/apne-har-har-lafz-kaa-khud-aaina-ho-jaauungaa-waseem-barelvi-ghazals?sort=&lang=ur | fav
 اپنے ہر ہر لفظ کا خود آئنہ ہو جاؤں گا
 اس کو چھوٹا کہہ کے میں کیسے بڑا ہو جاؤں گا
 تم گرانے میں لگے تھے تم نے سوچا ہی نہیں
 میں گرا تو مسئلہ بن کر کھڑا ہو جاؤں گا
+~
+apne har har lafz ka khud aaina ho jaaunga
+us ko chhota keh ke main kaise bada ho jaaunga
+tum giraane mein lage the tum ne socha hi nahin
+main gira to masla ban kar khada ho jaaunga
 
 @ Rahat Indori | https://www.rekhta.org/ghazals/aiina-shayari/roz-taaron-ko-numaaish-men-khalal-padtaa-hai-rahat-indori-ghazals?sort=&lang=ur | fav
 روز پتھر کی حمایت میں غزل لکھتے ہیں
 روز شیشوں سے کوئی کام نکل پڑتا ہے
 اس کی یاد آئی ہے سانسو ذرا آہستہ چلو
 دھڑکنوں سے بھی عبادت میں خلل پڑتا ہے
+~
+roz patthar ki himaayat mein ghazal likhte hain
+roz sheeshon se koi kaam nikal padta hai
+us ki yaad aai hai saanso zara aahista chalo
+dhadkanon se bhi ibaadat mein khalal padta hai
 
 @ Rajendra Kalkal | https://www.rekhta.org/ghazals/aiina-shayari/khvaab-aankhon-ko-hamaarii-jo-dikhaae-aaina-rajendra-kalkal-ghazals?sort=&lang=ur | fav
 بانٹنا تو چاہتا ہے دکھ بزرگوں کے مگر
 جھریوں کو کس طرح ان کی چھپائے آئنہ
+~
+baantna to chaahta hai dukh buzurgon ke magar
+jhurriyon ko kis tarah un ki chhupaaye aaina
 
 @ Parveen Umm-e-Mushtaq | https://www.rekhta.org/ghazals/aiina-shayari/pahluu-o-pusht-o-siina-o-rukhsaar-aaina-parveen-umm-e-mushtaq-ghazals?sort=&lang=ur | fav
 غش کھا کے گر پڑے نہ کہیں رعب حسن سے
 اس واسطے ہے پشت بہ دیوار آئنہ
 کس میں ہے آب و تاب سوا دیکھ لیجئے
 اک بار اس کا چہرہ اور اک بار آئنہ
+~
+ghash kha ke gir pade na kahin raab-e-husn se
+is vaaste hai pusht-ba-divaar aaina
+kis mein hai aab-o-taab siva dekh lijiye
+ik baar us ka chehra aur ik baar aaina
 
 @ | fav
 کن کن کو اپنا دوست سمجھتا رہا ہوں میں
 ہنستا ہوں اپنا حلقۂ احباب دیکھ کر
 اس کا مقام اور تھا حسامؔ دکھ ہوا
 ان عام پتھروں میں وہ نایاب دیکھ کر
+~
+kin kin ko apna dost samajhta raha hoon main
+hansta hoon apna halqa-e-ahbaab dekh kar
+us ka maqaam aur tha 'husaam' dukh hua
+in aam pattharon mein vo naayaab dekh kar
 
 @ Sanaullah Zaheer | https://www.rekhta.org/ghazals/aiina-shayari/kuchh-is-liye-bhii-mujhe-aaina-pasand-nahiin-sanaullah-zaheer-ghazals?sort=&lang=ur | fav
 تمہارے سامنے سچ بولنے سے رک گئے ہیں
@@ -767,22 +1365,41 @@ yaad aate ho tum ḳhud hī ham yaad nahīñ karte
 مگر وہ شخص ہمیں اب بھی نا پسند نہیں
 ظہیرؔ اس کو بچانا ہے ڈوبنے سے مجھے
 وہ دوست جس کو مرا تیرنا پسند نہیں
+~
+tumhaare saamne sach bolne se ruk gaye hain
+hamein batao tumhen aur kya pasand nahin
+ye aur baat ki dil mein jagah na denge use
+magar vo shakhs hamein ab bhi na-pasand nahin
+'zaheer' us ko bachaana hai doobne se mujhe
+vo dost jis ko mira tairna pasand nahin
 
 @ | fav
 ستمگر بے وفا کوئی تو ہوگا
 مرے محبوب سا کوئی تو ہوگا
+~
+sitamgar bevafa koi to hoga
+mire mehboob sa koi to hoga
 
 @ | fav
 بھنور میں چھوڑ دیا گرچہ نا خدا نے ظہیرؔ
 نہ دیکھ پائے گا لیکن وہ ڈوبنا میرا
+~
+bhanvar mein chhod diya garche na-khuda ne 'zaheer'
+na dekh paayega lekin vo doobna mera
 
 @ Naeem Akhtar Khadimi | https://www.rekhta.org/ghazals/aiina-shayari/tuu-kisii-aur-se-na-haaregaa-naeem-akhtar-khadimi-ghazals?sort=&lang=ur | fav
 تو کسی اور سے نہ ہارے گا
 تجھ کو تیرا غرور مارے گا
+~
+tu kisi aur se na haarega
+tujh ko tera ghuroor maarega
 
 @ Wasif Ali Wasif | https://www.rekhta.org/ghazals/aiina-shayari/dil-un-se-jo-maangaa-to-pashemaan-hue-ham-wasif-ali-wasif-ghazals?sort=&lang=ur | fav
 پہچان گئے تجھ کو زلیخائے زمانہ
 بدنام ہوئے یوسف کنعان ہوئے ہم
+~
+pehchaan gaye tujh ko zulekha-e-zamaana
+badnaam hue yusuf-e-kanaan hue ham
 
 @ Umair Samar | https://www.rekhta.org/ghazals/aiina-shayari/dil-bataa-kaun-saa-qudrat-kaa-karishma-dekhuun-umair-samar-ghazals?sort=&lang=ur | fav
 دل بتا کون سا قدرت کا کرشمہ دیکھوں
@@ -795,12 +1412,28 @@ yaad aate ho tum ḳhud hī ham yaad nahīñ karte
 بے زباں اڑتے پرندوں کا عقیدہ دیکھوں
 جس نے لوگوں کی حقیقت کو سمجھ رکھا ہے
 بس اسی شخص کو دنیا میں اکیلا دیکھوں
+~
+dil bata kaun sa qudrat ka karishma dekhoon
+chaand dekhoon ya use chhat pe tahalta dekhoon
+kaash taqdeer vo lamha bhi mayassar kar de
+aaina ban ke main jab us ka sanvarna dekhoon
+kis se haasil hui tehzeeb ki daulat tujh ko
+teri poshaak ko dekhoon tira lehja dekhoon
+fikr bachchon ki mujhe jab bhi pareshaan kare
+be-zabaan udte parindon ka aqeeda dekhoon
+jis ne logon ki haqeeqat ko samajh rakkha hai
+bas usi shakhs ko duniya mein akela dekhoon
 
 @ Umair Samar | https://www.rekhta.org/ghazals/aiina-shayari/har-gunah-gaar-paarsaa-hogaa-umair-samar-ghazals?sort=&lang=ur | fav
 ہر گنہگار پارسا ہوگا
 یہ عدالت کا فیصلہ ہوگا
 اس کو غدار مانا جائے گا
 جس کے ہاتھوں میں آئنہ ہوگا
+~
+har gunahgaar paarsa hoga
+ye adaalat ka faisla hoga
+us ko ghaddaar maana jaayega
+jis ke haathon mein aaina hoga
 
 @ Sanaullah Zaheer | https://www.rekhta.org/ghazals/aiina-shayari/mujhe-to-tere-alaava-pata-kisii-kaa-nahiin-sanaullah-zaheer-ghazals?sort=&lang=ur | fav
 مجھے تو تیرے علاوہ پتہ کسی کا نہیں
@@ -811,38 +1444,73 @@ yaad aate ho tum ḳhud hī ham yaad nahīñ karte
 قصور اس میں ترا یا مرا کسی کا نہیں
 ظہیرؔ ہم ہی چلاتے تھے روشنی کے تیر
 ہمارے بعد تو یہ مشغلہ کسی کا نہیں
+~
+mujhe to tere ilaava pata kisi ka nahin
+tu jaanta hai main tera hoon ya kisi ka nahin
+utaar leta hai sab ke nuqoosh seene mein
+ye aur baat ki ye aaina kisi ka nahin
+agar mile the to ik din juda bhi hona tha
+qusoor is mein tira ya mira kisi ka nahin
+'zaheer' ham hi chalaate the raushni ke teer
+hamaare baad to ye mashghala kisi ka nahin
 
 @ | fav
 ہنر مندی کا دعویٰ مت کرو ساحلؔ کہ دنیا میں
 جنہیں کچھ بھی نہیں آتا وہ سب کچھ کر نکلتے ہیں
+~
+hunar-mandi ka daava mat karo 'sahil' ki duniya mein
+jinhen kuchh bhi nahin aata vo sab kuchh kar nikalte hain
 
 @ Deepesh Sharma Soubhari | https://www.rekhta.org/ghazals/aiina-shayari/dhuul-aankhon-se-abhii-niklii-nahiin-deepesh-sharma-soubhari-ghazals?sort=&lang=ur | fav
 یوں بھی تجھ کو بھولنا دشوار ہے
 اور تجھ میں عیب بھی کوئی نہیں
 دھوپ اتنی تیز تھی کہنا پڑا
 سائے کی مجھ کو ضرورت ہی نہیں
+~
+yun bhi tujh ko bhoolna dushvaar hai
+aur tujh mein aib bhi koi nahin
+dhoop itni tez thi kehna pada
+saaye ki mujh ko zaroorat hi nahin
 
 @ Naeem Akhtar Khadimi | https://www.rekhta.org/ghazals/aiina-shayari/kahaa-ye-kis-ne-ki-chehra-nayaa-lagaao-mat-naeem-akhtar-khadimi-ghazals?sort=&lang=ur | fav
 کہیں یہ دائرۂ طنز میں نہ آ جائے
 ہمارے سامنے اس طرح مسکراؤ مت
 عجب نہیں کہ یہ دنیا گلے میں آ جائے
 بہت زیادہ گلے سے اسے لگاؤ مت
+~
+kahin ye daaira-e-tanz mein na aa jaaye
+hamaare saamne is tarah muskurao mat
+ajab nahin ki ye duniya gale mein aa jaaye
+bahut zyaada gale se ise lagao mat
 
 @ | fav
 اک خواب رائیگاں کو سجانے نکل گئے
 ہم بھی ہوا پہ نقش بنانے نکل گئے
 آنکھوں کے آئنے میں لکھی تھیں اداسیاں
 ہم مسکرا کے ان کو چھپانے نکل گئے
+~
+ik khvaab-e-raayegaan ko sajaane nikal gaye
+ham bhi hava pe naqsh banaane nikal gaye
+aankhon ke aaine mein likhi thin udaasiyaan
+ham muskura ke un ko chhupaane nikal gaye
 
 @ Naeem Akhtar Khadimi | https://www.rekhta.org/ghazals/aiina-shayari/use-har-rukh-se-todaa-jaa-rahaa-hai-naeem-akhtar-khadimi-ghazals?sort=&lang=ur | fav
 جہاں تک مجھ سے مطلب ہے جہاں کو
 وہیں تک مجھ کو پوچھا جا رہا ہے
 زمانے پر بھروسہ کرنے والو
 بھروسے کا زمانہ جا رہا ہے
+~
+jahaan tak mujh se matlab hai jahaan ko
+vahin tak mujh ko poochha ja raha hai
+zamaane par bharosa karne vaalo
+bharose ka zamaana ja raha hai
 
 @ Farhan Khan Farhan | https://www.rekhta.org/ghazals/aiina-shayari/silsila-tuutne-bikharne-kaa-farhan-khan-farhan-ghazals?sort=&lang=ur | fav
 آپ کے ساتھ ہی ارادہ ہے
 اب تو فرحانؔ جینے مرنے کا
+~
+aap ke saath hi iraada hai
+ab to 'farhan' jeene marne ka
 
 @ Hayat Sheikhpurvi | https://www.rekhta.org/ghazals/aiina-shayari/insaan-ke-saath-jism-kaa-saaya-na-jaaegaa-hayat-sheikhpurvi-ghazals?sort=&lang=ur | fav
 جانا ہے جس کو اٹھ کے مرے سامنے سے جائے
@@ -851,6 +1519,13 @@ yaad aate ho tum ḳhud hī ham yaad nahīñ karte
 دل میں جو ہے وہ ہم سے چھپایا نا جائے گا
 کوئی خبر تو دے کہ نشانے پہ ہم بھی ہیں
 اس کا پھر ایک تیر بھی ضائع نہ جائے گا
+~
+jaana hai jis ko uth ke mire saamne se jaaye
+nazron se ab kisi ko giraaya na jaayega
+ham aaina-sifaat hain chilman-sifat nahin
+dil mein jo hai vo ham se chhupaaya na jaayega
+koi khabar to de ki nishaane pe ham bhi hain
+us ka phir ek teer bhi zaaya na jaayega
 
 @ Iqbal Aazar | https://www.rekhta.org/ghazals/aiina-shayari/aasmaan-bijliyaan-giraa-detaa-iqbal-aazar-ghazals?lang=ur | fav
 آسماں بجلیاں گرا دیتا
@@ -871,18 +1546,47 @@ yaad aate ho tum ḳhud hī ham yaad nahīñ karte
 درد ہر روز اک نیا دیتا
 تم اگر دل پہ ہاتھ رکھ دیتے
 دل سے آذرؔ تمہیں دعا دیتا
+~
+aasmaan bijliyaan gira deta
+main agar dil se bad-dua deta
+saari duniya hi raakh ho jaati
+vo jo parde sabhi utha deta
+shukr hai ham bhi ped rakhte hain
+varna mausam hamein jala deta
+main bhi sab kuchh khareed sakta tha
+khote sikke agar chala deta
+zulf-e-barham sanvaarta to koi
+khud ko main aaina bana deta
+azm mera pahaad jaisa tha
+varna dariya mujhe baha deta
+ham bhi muddat ke bik chuke hote
+koi boli agar laga deta
+zulm ki ek hi ada kyun hai
+dard har roz ik naya deta
+tum agar dil pe haath rakh dete
+dil se 'aazar' tumhen dua deta
 
 @ | fav
 وہاں حرف و بیاں کے سب حوالے ٹوٹ جاتے ہیں
 وہاں خاموش آنکھوں میں عجب اظہار رہتا ہے
 وہاں مٹی کی صورت میں کوئی ملتا نہیں ہم کو
 وہاں خود آئنہ بن کر ترا کردار رہتا ہے
+~
+vahaan harf-o-bayaan ke sab havaale toot jaate hain
+vahaan khaamosh aankhon mein ajab izhaar rehta hai
+vahaan mitti ki soorat mein koi milta nahin ham ko
+vahaan khud aaina ban kar tira kirdaar rehta hai
 
 @ | fav
 خود نشانہ چلا ہے تیر کے پاس
 یا نشانے کو تیر کھینچتا ہے
 دست‌ مفلس تو ناتواں ہے نعیمؔ
 مال و زر تو امیر کھینچتا ہے
+~
+khud nishaana chala hai teer ke paas
+ya nishaane ko teer khenchta hai
+dast-e-muflis to naatavaan hai 'naeem'
+maal-o-zar to ameer khenchta hai
 
 @ | fav
 وہ میری عیادت پر تیار نظر آئے
@@ -891,26 +1595,49 @@ yaad aate ho tum ḳhud hī ham yaad nahīñ karte
 انکار کرو ایسے اقرار نظر آئے
 اللہ کے اور بندوں کے بیچ میں حائل ہیں
 ضامنؔ ہمیں کچھ ایسے دیں دار نظر آئے
+~
+vo meri iyaadat par taiyaar nazar aaye
+sad shukr ki sehat ke aasaar nazar aaye
+maidaan-e-siyaasat mein ye gur hi to sab kuchh hai
+inkaar karo aise iqraar nazar aaye
+allah ke aur bandon ke beech mein haayal hain
+'zamin' hamein kuchh aise deen-daar nazar aaye
 
 @ | fav
 بشرؔ یہ عشق تو جیسے کوئی کرامت ہے
 مجھے تو دشت بھی دریا دکھائی دیتا ہے
+~
+'bashar' ye ishq to jaise koi karaamat hai
+mujhe to dasht bhi dariya dikhaai deta hai
 
 @ Kausar Rizvi | https://www.rekhta.org/ghazals/aiina-shayari/ik-jhalak-kaa-faqat-zuhuur-huaa-kausar-rizvi-ghazals?sort=&lang=ur | fav
 بے وفائی نہ کی مگر کوثرؔ
 کچھ تو تھا اس لیے وہ دور ہوا
+~
+bevafaai na ki magar 'kausar'
+kuchh to tha is liye vo door hua
 
 @ | fav
 کوئی آئینہ میری ذات کا ہے
 کسی کی ذات کا میں آئنہ ہوں
 بہت آئے گئے دنیا میں اخترؔ
 جو کہتے تھے کہ میں ہی تو خدا ہوں
+~
+koi aaina meri zaat ka hai
+kisi ki zaat ka main aaina hoon
+bahut aaye gaye duniya mein 'akhtar'
+jo kehte the ki main hi to khuda hoon
 
 @ | fav
 کم سے کم اب آپ تو میرا ہنر پہچانئے
 میں صدف ہی رہ گیا کتنوں کو گوہر کر دیا
 جانتے ہیں ہم کہ وہ احسان مانیں گے نہیں
 جن کو آتشؔ نے سراپا عشق میں تر کر دیا
+~
+kam se kam ab aap to mera hunar pehchaaniye
+main sadaf hi reh gaya kitnon ko gauhar kar diya
+jaante hain ham ki vo ehsaan maanenge nahin
+jin ko 'aatish' ne saraapa ishq mein tar kar diya
 
 @ Prashant Kumar | https://www.rekhta.org/ghazals/aiina-shayari/haan-maante-hain-sach-hii-bataataa-hai-aaina-prashant-kumar-ghazals?sort=&lang=ur | fav
 ہاں مانتے ہیں سچ ہی بتاتا ہے آئنہ
@@ -923,26 +1650,52 @@ yaad aate ho tum ḳhud hī ham yaad nahīñ karte
 ہر وقت ہنستے رہنا سکھاتا ہے آئنہ
 ویسے یہ خاص بات تو ہر آئنے میں ہے
 روؤ گے تم تو اشک بہاتا ہے آئنہ
+~
+haan maante hain sach hi bataata hai aaina
+phir bhi bahut se raaz chhupaata hai aaina
+guzre qareeb se to haqeeqat pata chali
+daayaan hamesha baayaan dikhaata hai aaina
+jab raat khud pe guzri to ham ko yaqeen hua
+rote hue ko aur rulaata hai aaina
+gham zindagi ke hon ya mohabbat ka dard ho
+har vaqt hanste rehna sikhaata hai aaina
+vaise ye khaas baat to har aaine mein hai
+rooge tum to ashk bahaata hai aaina
 
 @ | fav
 جو گیا تھا چھوڑ کے بے سبب اسے درد دل کا پتہ نہیں
 کہ چراغ یاد کا بام پر جو جلا تھا اب بھی بجھا نہیں
+~
+jo gaya tha chhod ke be-sabab use dard-e-dil ka pata nahin
+ki charaagh yaad ka baam par jo jala tha ab bhi bujha nahin
 
 @ | fav
 تکمیل فن کے نام پہ مٹتا رہا ہوں میں
 نقصان دہ رہا ہے مجھے فائدہ مرا
+~
+takmeel-e-fan ke naam pe mitta raha hoon main
+nuqsaan-deh raha hai mujhe faaida mira
 
 @ | fav
 سرخ رو خود کو کریں ہم آپ کو رسوا کریں
 وقت ایسا دن نہ دکھلائے کہ ہم ایسا کریں
+~
+surkh-roo khud ko karen ham aap ko rusva karen
+vaqt aisa din na dikhlaaye ki ham aisa karen
 
 @ | fav
 فکر کا یہ جانور پالا ہوا ہے شوق سے
 کیا بتائیں اب تمہیں پیتا ہے کیا کھاتا ہے کیا
+~
+fikr ka ye jaanvar paala hua hai shauq se
+kya bataayen ab tumhen peeta hai kya khaata hai kya
 
 @ Atif Rais Siddiqui | https://www.rekhta.org/ghazals/aiina-shayari/aainon-par-jamii-aziyyat-hai-atif-rais-siddiqui-ghazals?sort=&lang=ur | fav
 یاد اک درد مستقل عاطفؔ
 یہ کہاں موسمی اذیت ہے
+~
+yaad ik dard-e-mustaqil 'atif'
+ye kahaan mausami aziyyat hai
 
 @ | fav
 تری طلب کا دل آویز حادثہ ہم نے
@@ -951,14 +1704,27 @@ yaad aate ho tum ḳhud hī ham yaad nahīñ karte
 خود اپنے گھر کو جلایا ہے مشعلوں کی طرح
 یہی مزاج ہے اپنا کسی کا دل نہ دکھے
 جدائیوں کو بھی چاہا ہے قربتوں کی طرح
+~
+tiri talab ka dil-aavez haadsa ham ne
+bhula diya hai kai aur haadson ki tarah
+nahin kisi se shikaayat ki baarha ham ne
+khud apne ghar ko jalaaya hai mashalon ki tarah
+yahi mizaaj hai apna kisi ka dil na dukhe
+judaaiyon ko bhi chaaha hai qurbaton ki tarah
 
 @ | fav
 ہونٹوں پہ ہنسی سینوں میں کہرام بپا ہے
 دیوانوں نے جینے کا چلن سیکھ لیا ہے
+~
+honton pe hansi seenon mein kohraam bapa hai
+divaanon ne jeene ka chalan seekh liya hai
 
 @ Bekhud Dehlvi | fav
 آئنہ دیکھ کر وہ یہ سمجھے
 مل گیا حسن بے مثال ہمیں
+~
+aaina dekh kar vo ye samjhe
+mil gaya husn-e-be-misaal hamein
 
 @ | fav
 وہ دوستی تو خیر اب نصیب دشمناں ہوئی
@@ -967,10 +1733,20 @@ yaad aate ho tum ḳhud hī ham yaad nahīñ karte
 تجھے بھی نیند آ گئی مجھے بھی صبر آ گیا
 پکارتی ہیں فرصتیں کہاں گئیں وہ صحبتیں
 زمیں نگل گئی انہیں کہ آسمان کھا گیا
+~
+vo dosti to khair ab naseeb-e-dushmanaan hui
+vo chhoti chhoti ranjishon ka lutf bhi chala gaya
+judaaiyon ke zakhm dard-e-zindagi ne bhar diye
+tujhe bhi neend aa gayi mujhe bhi sabr aa gaya
+pukaarti hain fursaten kahaan gayin vo sohbaten
+zameen nigal gayi unhen ki aasmaan kha gaya
 
 @ | fav
 میں تو منیرؔ آئینے میں خود کو تک کر حیران ہوا
 یہ چہرہ کچھ اور طرح تھا پہلے کسی زمانے میں
+~
+main to 'munir' aaine mein khud ko tak kar hairaan hua
+ye chehra kuchh aur tarah tha pehle kisi zamaane mein
 
 @ | fav
 اپنا خاکہ لگتا ہوں
@@ -981,6 +1757,15 @@ yaad aate ho tum ḳhud hī ham yaad nahīñ karte
 اس کا سایا لگتا ہوں
 سارے رشتے تشنہ ہیں
 کیا میں دریا لگتا ہوں
+~
+apna khaaka lagta hoon
+ek tamaasha lagta hoon
+aainon ko zang laga
+ab main kaisa lagta hoon
+ab main koi shakhs nahin
+us ka saaya lagta hoon
+saare rishte tishna hain
+kya main dariya lagta hoon
 
 @ Nawab Saif Ali Sayyaf | https://www.rekhta.org/ghazals/jab-yaad-tumhaarii-aatii-thii-ik-dard-saa-paidaa-hotaa-thaa-nwab-saif-ali-sayyaf-ghazals?sort=&lang=ur | fav
 جب یاد تمہاری آتی تھی اک درد سا پیدا ہوتا تھا
@@ -991,16 +1776,33 @@ yaad aate ho tum ḳhud hī ham yaad nahīñ karte
 ہم آہیں جس دم بھرتے تھے اک محشر برپا ہوتا تھا
 جس دن سے تمہیں دیکھا ہم نے آنکھوں میں ہے اب تک وہ نقشہ
 جو بیچ میں تم نے ڈالا تھا اس پردے سے کیا ہوتا تھا
+~
+jab yaad tumhaari aati thi ik dard sa paida hota tha
+kuchh baat na ham se banti thi kuchh kaam na achchha hota tha
+dil jaane vaala tha to gaya kyun gham karte kyun pachhtaate
+jab haath se ik shai kho baithe phir haath male kya hota tha
+thi dard ki jab tak dil mein khatak hilta tha falak larzaan thi zameen
+ham aahen jis dam bharte the ik mahshar barpa hota tha
+jis din se tumhen dekha ham ne aankhon mein hai ab tak vo naqsha
+jo beech mein tum ne daala tha us parde se kya hota tha
 
 @ | fav
 تری آشنائی سے ہی حد ہوئی
 بہت کی تھیں دنیا میں ہم یاریاں
+~
+tiri aashnaai se hi had hui
+bahut ki thin duniya mein ham yaariyaan
 
 @ | fav
 دیکھیے قابل قبول اپنی نماز ہو نہ ہو
 سجدہ تو کر جبین شوق در گہہ ناز ہو نہ ہو
 چھیڑئیے ساز زندگی نغمہ نواز ہو نہ ہو
 آہ تو کر کے دیکھیے سوز میں ساز ہو نہ ہو
+~
+dekhiye qaabil-e-qubool apni namaaz ho na ho
+sajda to kar jabeen-e-shauq dar-gah-e-naaz ho na ho
+chhediye saaz-e-zindagi naghma-navaaz ho na ho
+aah to kar ke dekhiye soz mein saaz ho na ho
 
 @ | fav
 رفتہ رفتہ میری آہوں میں اثر آ ہی گیا
@@ -1011,6 +1813,15 @@ yaad aate ho tum ḳhud hī ham yaad nahīñ karte
 کچھ نہ کچھ دشمن کی صحبت کا اثر آ ہی گیا
 یہ تو سچ ہے وصل کا دن میری قسمت میں کہاں
 فرض کر لو بھولے دھوکے سے اگر آ ہی گیا
+~
+rafta rafta meri aahon mein asar aa hi gaya
+aate aate vo sitamgar raah par aa hi gaya
+ham to baithe hi rahe apni aseeri ko liye
+banne vaala kaam be-vahm-o-gumaan banta gaya
+khair vo dushman na hon nafrat to karne hi lage
+kuchh na kuchh dushman ki sohbat ka asar aa hi gaya
+ye to sach hai vasl ka din meri qismat mein kahaan
+farz kar lo bhoole dhoke se agar aa hi gaya
 
 @ | fav
 زیر زمیں رہے نہ تہہ آسماں رہے
@@ -1019,12 +1830,24 @@ yaad aate ho tum ḳhud hī ham yaad nahīñ karte
 قابو میں دل رہے نہ کہے میں زباں رہے
 تیور دکھائے اس نے کچھ ایسے کہ ہم منیرؔ
 منہ میں زبان ہوتے ہوئے بے زباں رہے
+~
+zer-e-zameen rahe na tah-e-aasmaan rahe
+aalam vo koi aur hi tha ham jahaan rahe
+vo mehrbaan ho ke jo poochhen bhi haal-e-zaar
+qaabu mein dil rahe na kahe mein zabaan rahe
+tevar dikhaaye us ne kuchh aise ki ham 'munir'
+munh mein zabaan hote hue be-zabaan rahe
 
 @ | fav
 معجزے ہوں گے صبر کے بدلے
 اے دل بے قرار آہستہ
 دن کہیں رات میں نہ ڈھل جائے
 اپنی زلفیں سنوار آہستہ
+~
+mojize honge sabr ke badle
+ai dil-e-beqaraar aahista
+din kahin raat mein na dhal jaaye
+apni zulfen sanvaar aahista
 
 @ | fav
 کوئی تو بات مری بھی سن لے
@@ -1035,12 +1858,26 @@ yaad aate ho tum ḳhud hī ham yaad nahīñ karte
 میری دشمن مری بینائی تھی
 تو نہ تھا پر میں اکیلا تو نہ تھا
 ساتھ میرے مری تنہائی تھی
+~
+koi to baat miri bhi sun le
+khaamushi zor se chillaai thi
+tu ne kyun zehr pilaaya mujh ko
+kya miri baat mein sachchaai thi
+aaina se main bhala kya kehta
+meri dushman miri beenaai thi
+tu na tha par main akela to na tha
+saath mere miri tanhaai thi
 
 @ | fav
 سینے کو چاک کر کے جگر سے نکل گئی
 ان کی نگاہ ناز چھری تھی کہ چل گئی
 وہ صحبتیں وہ عیش وہ دن اب کہاں قمرؔ
 ان کی نگاہ پھرتے ہی دنیا بدل گئی
+~
+seene ko chaak kar ke jigar se nikal gayi
+un ki nigaah-e-naaz chhuri thi ki chal gayi
+vo sohbaten vo aish vo din ab kahaan 'qamar'
+un ki nigaah phirte hi duniya badal gayi
 
 @ | fav
 کچھ ایسے مقام محبت بھی آئے
@@ -1051,6 +1888,15 @@ yaad aate ho tum ḳhud hī ham yaad nahīñ karte
 جو منزل پہ ہو اور منزل نہ پائے
 تری رہ گزر میں مسافر تو کیا ہیں
 یہاں زندگی راستہ بھول جائے
+~
+kuchh aise maqaam-e-mohabbat bhi aaye
+ki dil ro diya aur ham muskuraaye
+in aankhon ki masti ka aalam na poochho
+tasavvur se aksar qadam ladkhadaaye
+badi cheez hai us ki gum-karda-raahi
+jo manzil pe ho aur manzil na paaye
+tiri rahguzar mein musaafir to kya hain
+yahaan zindagi raasta bhool jaaye
 
 @ Firaq Gorakhpuri | fav
 بہت پہلے سے ان قدموں کی آہٹ جان لیتے ہیں
@@ -1061,6 +1907,15 @@ yaad aate ho tum ḳhud hī ham yaad nahīñ karte
 ہم اپنے سر ترا اے دوست ہر احسان لیتے ہیں
 فراقؔ اکثر بدل کر بھیس ملتا ہے کوئی کافر
 کبھی ہم جان لیتے ہیں کبھی پہچان لیتے ہیں
+~
+bahut pehle se un qadmon ki aahat jaan lete hain
+tujhe ai zindagi ham door se pehchaan lete hain
+jise soorat bataate hain pata deti hai seerat ka
+ibaarat dekh kar jis tarah maani jaan lete hain
+tujhe ghaata na hone denge kaarobaar-e-ulfat mein
+ham apne sar tira ai dost har ehsaan lete hain
+'firaq' aksar badal kar bhes milta hai koi kaafir
+kabhi ham jaan lete hain kabhi pehchaan lete hain
 
 @ | fav
 دل ناداں نہ دھڑک اے دل ناداں نہ دھڑک
@@ -1071,16 +1926,33 @@ yaad aate ho tum ḳhud hī ham yaad nahīñ karte
 چاند اب اس کی گلی میں اتر آیا ہوگا
 کیفؔ پردیس میں مت یاد کرو اپنا مکاں
 اب کے بارش نے اسے توڑ گرایا ہوگا
+~
+dil-e-naadaan na dhadak ai dil-e-naadaan na dhadak
+koi khat le ke padosi ke ghar aaya hoga
+gul se lipti hui titli ko gira kar dekho
+aandhiyo tum ne darakhton ko giraaya hoga
+khelne ke liye bachche nikal aaye honge
+chaand ab us ki gali mein utar aaya hoga
+'kaif' pardes mein mat yaad karo apna makaan
+ab ke baarish ne use tod giraaya hoga
 
 @ | fav
 خوشبو جیسے لوگ ملے افسانے میں
 ایک پرانا خط کھولا انجانے میں
+~
+khushboo jaise log mile afsaane mein
+ek puraana khat khola anjaane mein
 
 @ | fav
 آہٹ سی کوئی آئے تو لگتا ہے کہ تم ہو
 سایہ کوئی لہرائے تو لگتا ہے کہ تم ہو
 جب شاخ کوئی ہاتھ لگاتے ہی چمن میں
 شرمائے لچک جائے تو لگتا ہے کہ تم ہو
+~
+aahat si koi aaye to lagta hai ki tum ho
+saaya koi lehraaye to lagta hai ki tum ho
+jab shaakh koi haath lagaate hi chaman mein
+sharmaaye lachak jaaye to lagta hai ki tum ho
 
 @ | fav
 میری آنکھوں میں ترے پیار کا آنسو آئے
@@ -1091,30 +1963,58 @@ yaad aate ho tum ḳhud hī ham yaad nahīñ karte
 سب کو اپنانے کا اس شوخ کو جادو آئے
 اس نے چھو کر مجھے پتھر سے پھر انسان کیا
 مدتوں بعد مری آنکھوں میں آنسو آئے
+~
+meri aankhon mein tire pyaar ka aansu aaye
+koi khushboo main lagaaun tiri khushboo aaye
+vaqt-e-rukhsat kahin taare kahin jugnu aaye
+haar pehnaane mujhe phool se baazu aaye
+us ki baaten ki gul-o-laala pe shabnam barse
+sab ko apnaane ka us shokh ko jaadu aaye
+us ne chhoo kar mujhe patthar se phir insaan kiya
+muddaton baad miri aankhon mein aansu aaye
 
 @ | fav
 بیگانہ وار گزری چلی جا رہی ہے زیست
 مڑ مڑ کے دوستوں کی طرح دیکھتی بھی ہے
+~
+begaana-vaar guzri chali ja rahi hai zeest
+mud mud ke doston ki tarah dekhti bhi hai
 
 @ | fav
 ربط جو تجھ سے بنایا سو بنائے رکھا
 تو ہی کیا تیرا تصور بھی بکھرنے نہ دیا
 ضبط اتنا کہ چراغوں سے ہوئے محو کلام
 یاد اتنی کہ تجھے دل سے اترنے نہ دیا
+~
+rabt jo tujh se banaaya so banaaye rakkha
+tu hi kya tera tasavvur bhi bikharne na diya
+zabt itna ki charaaghon se hue mahv-e-kalaam
+yaad itni ki tujhe dil se utarne na diya
 
 @ Alina Itrat | fav
 کوئی آواز نہ آہٹ نہ کوئی ہلچل ہے
 ایسی خاموشی سے گزرے تو گزر جائیں گے
+~
+koi aavaaz na aahat na koi halchal hai
+aisi khaamoshi se guzre to guzar jaayenge
 
 @ | fav
 نظر نظر بیقرار سی ہے نفس نفس میں شرار سا ہے
 میں جانتا ہوں کہ تم نہ آؤ گے پھر بھی کچھ انتظار سا ہے
 کبھی تو آؤ کبھی تو بیٹھو کبھی تو دیکھو کبھی تو پوچھو
 تمہاری بستی میں ہم فقیروں کا حال کیوں سوگوار سا ہے
+~
+nazar nazar beqaraar si hai nafas nafas mein sharaar sa hai
+main jaanta hoon ki tum na aaoge phir bhi kuchh intezaar sa hai
+kabhi to aao kabhi to baitho kabhi to dekho kabhi to poochho
+tumhaari basti mein ham faqeeron ka haal kyun sogvaar sa hai
 
 @ | fav
 یاد ماضی کی پراسرار حسیں گلیوں میں
 میرے ہم راہ ابھی گھوم رہا ہے کوئی
+~
+yaad-e-maazi ki pur-asraar haseen galiyon mein
+mere hamraah abhi ghoom raha hai koi
 
 @ | fav
 پہلے تو اس کی یاد نے سونے نہیں دیا
@@ -1123,20 +2023,38 @@ yaad aate ho tum ḳhud hī ham yaad nahīñ karte
 اترے گا آنگنوں میں خدا جاگتے رہو
 تم بھی سنو کہ شہر خموشاں میں رات دن
 سناٹے دے رہے ہیں صدا جاگتے رہو
+~
+pehle to us ki yaad ne sone nahin diya
+phir us ki aahaton ne kaha jaagte raho
+sajdon mein hai khuloos to phir chaandni ke saath
+utrega aanganon mein khuda jaagte raho
+tum bhi suno ki shehr-e-khamoshaan mein raat din
+sannaate de rahe hain sada jaagte raho
 
 @ | fav
 پتھر کے ساتھ باندھ کے دریا میں ڈالیے
 ورنہ یہ جسم ڈوب کے اوپر بھی آئے گا
+~
+patthar ke saath baandh ke dariya mein daaliye
+varna ye jism doob ke oopar bhi aayega
 
 @ | fav
 اے مرے وعدہ شکن ایک نہ آنے سے ترے
 دل کو بہکانے کئی تلخ توہم آئے
+~
+ai mire vaada-shikan ek na aane se tire
+dil ko behkaane kai talkh tavahhum aaye
 
 @ | fav
 ہونٹوں پہ غیبتوں کی خراشیں لیے ہوئے
 یہ کون آئنوں کے قبیلے میں آ گیا
 کچھ دیر تک تو اس سے مری گفتگو رہی
 پھر یہ ہوا کہ وہ مرے لہجے میں آ گیا
+~
+honton pe ghibaton ki kharaashen liye hue
+ye kaun aainon ke qabeele mein aa gaya
+kuchh der tak to us se miri guftugu rahi
+phir ye hua ki vo mire lehje mein aa gaya
 
 @ | fav
 تمہیں فرصت ہو دنیا سے تو ہم سے آ کے ملنا
@@ -1157,6 +2075,25 @@ yaad aate ho tum ḳhud hī ham yaad nahīñ karte
 تو ہونے کو قیامت کے سوا کیا رہ گیا ہے
 شمار و بے شماری کے تردد سے گزر کر
 مآل عشق وحدت کے سوا کیا رہ گیا ہے
+~
+tumhen fursat ho duniya se to ham se aa ke milna
+hamaare paas fursat ke siva kya reh gaya hai
+bahut mumkin hai kuchh din mein ise ham tark kar den
+tumhaara qurb aadat ke siva kya reh gaya hai
+bahut naadim kiya tha ham ne ik sheereen-sukhan ko
+so ab khud par nadaamat ke siva kya reh gaya hai
+kahaan le jaayen ai dil ham tiri vusat-pasandi
+ki ab duniya mein vusat ke siva kya reh gaya hai
+salaamat hai koi khvaahish na koi yaad zinda
+bata ai shaam vahshat ke siva kya reh gaya hai
+kisi aahat mein aahat ke siva kuchh bhi nahin ab
+kisi soorat mein soorat ke siva kya reh gaya hai
+hamaare darmiyaan saari hi baaten ho chuki hain
+so ab un ki vazaahat ke siva kya reh gaya hai
+baja kehte ho tum honi to ho kar hi rahegi
+to hone ko qayaamat ke siva kya reh gaya hai
+shumaar-o-be-shumaari ke taraddud se guzar kar
+maal-e-ishq vahdat ke siva kya reh gaya hai
 
 @ | fav
 آہٹ بھی اگر کی تو تہہ ذات نہیں کی
@@ -1167,38 +2104,73 @@ yaad aate ho tum ḳhud hī ham yaad nahīñ karte
 تم نے تو رعایت بھی مرے ساتھ نہیں کی
 ترتیب دیا اس کے لیے شور انا کو
 ہم نے بھی کئی دن سے بہت رات نہیں کی
+~
+aahat bhi agar ki to tah-e-zaat nahin ki
+lafzon ne kai din se koi baat nahin ki
+izhaar na aankhen na tahakkum na qareena
+lehje ne bhi arse se mulaaqaat nahin ki
+israar tha maathe pe na aankhon mein nami thi
+tum ne to riaayat bhi mire saath nahin ki
+tarteeb diya us ke liye shor-e-ana ko
+ham ne bhi kai din se bahut raat nahin ki
 
 @ | fav
 خزاں کی زرد ہوائیں تری تلاش میں ہیں
 چمن سے روٹھ درختوں کی ٹہنیوں سے نہ روٹھ
 عزیز جان کھلی کھڑکیوں کی خوشبو کو
 گلی سے ترک مراسم سہی گھروں سے نہ روٹھ
+~
+khizaan ki zard havaayen tiri talaash mein hain
+chaman se rooth darakhton ki tehniyon se na rooth
+aziz jaan khuli khidkiyon ki khushboo ko
+gali se tark-e-maraasim sahi gharon se na rooth
 
 @ | fav
 صبح سویرے ننگے پاؤں گھاس پہ چلنا ایسا ہے
 جیسے باپ کا پہلا بوسہ قربت جیسے ماؤں کی
+~
+subh savere nange paaon ghaas pe chalna aisa hai
+jaise baap ka pehla bosa qurbat jaise maaon ki
 
 @ | fav
 ایسا ہوا نہیں ہے پر ایسا نہ ہو کہیں
 اس نے مجھے نہ دیکھ کے دیکھا نہ ہو کہیں
 یہ کون جھانکتا ہے کواڑوں کی اوٹ سے
 بتی بجھا کے دیکھ سویرا نہ ہو کہیں
+~
+aisa hua nahin hai par aisa na ho kahin
+us ne mujhe na dekh ke dekha na ho kahin
+ye kaun jhaankta hai kivaadon ki ot se
+batti bujha ke dekh savera na ho kahin
 
 @ | fav
 دل راکھ ہو چکا تو چمک اور بڑھ گئی
 یہ تیری یاد تھی کہ عمل کیمیا کا تھا
+~
+dil raakh ho chuka to chamak aur badh gayi
+ye teri yaad thi ki amal keemiya ka tha
 
 @ | fav
 دن کچھ ایسے گزارتا ہے کوئی
 جیسے احساں اتارتا ہے کوئی
 پیڑ پر پک گیا ہے پھل شاید
 پھر سے پتھر اچھالتا ہے کوئی
+~
+din kuchh aise guzaarta hai koi
+jaise ehsaan utaarta hai koi
+ped par pak gaya hai phal shaayad
+phir se patthar uchhaalta hai koi
 
 @ Mirza Ghalib | fav
 غالبؔ برا نہ مان جو واعظ برا کہے
 ایسا بھی کوئی ہے کہ سب اچھا کہیں جسے
 یا رب ہمیں تو خواب میں بھی مت دکھائیو
 یہ محشر خیال کہ دنیا کہیں جسے
+~
+'ghalib' bura na maan jo vaaiz bura kahe
+aisa bhi koi hai ki sab achchha kahen jise
+ya rab hamein to khvaab mein bhi mat dikhaaiyo
+ye mahshar-e-khayaal ki duniya kahen jise
 
 @ Khumar Barabankavi | fav
 حسن جب مہرباں ہو تو کیا کیجیے
@@ -1215,14 +2187,35 @@ yaad aate ho tum ḳhud hī ham yaad nahīñ karte
 ایسے کھل کے نہ سب سے ملا کیجیے
 عقل و دل اپنی اپنی کہیں جب خمارؔ
 عقل کی سنئے دل کا کہا کیجیے
+~
+husn jab mehrbaan ho to kya kijiye
+ishq ke maghfirat ki dua kijiye
+is saleeqe se un se gila kijiye
+jab gila kijiye hans diya kijiye
+doosron par agar tabsira kijiye
+saamne aaina rakh liya kijiye
+aap sukh se hain tark-e-taalluq ke baad
+itni jaldi na ye faisla kijiye
+zindagi kat rahi hai bade chain se
+aur gham hon to vo bhi ata kijiye
+koi dhoka na kha jaaye meri tarah
+aise khul ke na sab se mila kijiye
+aql-o-dil apni apni kahen jab 'khumar'
+aql ki suniye dil ka kaha kijiye
 
 @ Firaq Gorakhpuri | fav
 شب فراقؔ اٹھے دل میں اور بھی کچھ درد
 کہوں یہ کیسے تری یاد رات بھر آئی
+~
+shab-e-'firaq' uthe dil mein aur bhi kuchh dard
+kahun ye kaise tiri yaad raat bhar aai
 
 @ | fav
 مری جگہ کوئی آئینہ رکھ لیا ہوتا
 نہ جانے تیرے تماشے میں میرا کام ہے کیا
+~
+miri jagah koi aaina rakh liya hota
+na jaane tere tamaashe mein mera kaam hai kya
 
 @ | fav
 یاد کے دائرے کیوں پھیلتے جاتے ہیں شکیبؔ
@@ -1231,18 +2224,35 @@ yaad aate ho tum ḳhud hī ham yaad nahīñ karte
 میں تو چھاؤں میں کسی پیڑ کی بیٹھا ہی نہیں
 کوئی بھولا ہوا چہرہ نظر آئے شاید
 آئنہ غور سے تو نے کبھی دیکھا ہی نہیں
+~
+yaad ke daaire kyun phailte jaate hain 'shakeb'
+us ne taalaab mein kankar abhi phenka hi nahin
+barq kyun un ko jalaane pe kamar-basta hai
+main to chhaaon mein kisi ped ki baitha hi nahin
+koi bhoola hua chehra nazar aaye shaayad
+aaina ghaur se tu ne kabhi dekha hi nahin
 
 @ | fav
 آرزوئے زیست بھی یاں آرزوئے دید ہے
 تو نہ پیارا ہو تو مجھ کو ہو نہ پیاری زندگی
 یاں تو اے نیرنگؔ دونوں کے لیے ساماں نہیں
 موت بھی مجھ پر گراں ہے گر ہے بھاری زندگی
+~
+aarzoo-e-zeest bhi yaan aarzoo-e-deed hai
+tu na pyaara ho to mujh ko ho na pyaari zindagi
+yaan to ai 'nairang' donon ke liye saamaan nahin
+maut bhi mujh par giraan hai gar hai bhaari zindagi
 
 @ | fav
 چاندنی دیکھ کے یاد آتے ہیں کیا کیا وہ مجھے
 چاند جب شب کو قمرؔ جلوہ نما ہوتا ہے
 ضبط کرتا ہوں تو گھٹتا ہے قفس میں مرا دم
 آہ کرتا ہوں تو صیاد خفا ہوتا ہے
+~
+chaandni dekh ke yaad aate hain kya kya vo mujhe
+chaand jab shab ko 'qamar' jalva-numa hota hai
+zabt karta hoon to ghutta hai qafas mein mira dam
+aah karta hoon to sayyaad khafa hota hai
 `;
 
 // Makes spellings comparable: "jaey ga", "jaaega", "jayega" and "جاۓ گا" all fold to one form.
