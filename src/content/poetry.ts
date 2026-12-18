@@ -370,7 +370,7 @@ sajda mera kabhi jabee ka nahi raha
 mera khuda azal say hai seenoo mai ja guzii
 vo to kabhi bhi arshay baree ka nahi raha
 
-@
+@ Shahzad Ahmad | https://www.rekhta.org/couplets/hazaar-chehre-hain-maujuud-aadmii-gaaeb-shahzad-ahmad-couplets
 ہزار چہرے ہیں موجود آدمی غائب
 یہ کس خرابے میں دنیا نے لا کے چھوڑ دیا
 میں جا چکا ہوں مرے واسطے اداس نہ ہو
@@ -397,7 +397,7 @@ usi ko dhoondh jise tang aa ke chhod diya
 vo anjuman mein mila bhi to us ne baat na ki
 kabhi kabhi koi jumla chhupa ke chhod diya
 
-@
+@ Iqbal Sajid | https://www.rekhta.org/ghazals/sang-dil-huun-is-qadar-aankhen-bhigo-saktaa-nahiin-iqbal-sajid-ghazals
 جس نے سمجھا ہو ہمیشہ دوستی کو کاروبار
 دوستو وہ تو کسی کا دوست ہو سکتا نہیں
 یاد کے شعلوں پہ جلتا ہے اگر میرا بدن
@@ -412,14 +412,14 @@ odh kar phoolon ki chaadar tu bhi so sakta nahin
 ek do dukh hon to phir un se karun ji bhar ke pyaar
 sab ko seene se laga loon ye to ho sakta nahin
 
-@
+@ Hafeez Jaunpuri | https://www.rekhta.org/couplets/aadmii-kaa-aadmii-har-haal-men-hamdard-ho-hafeez-jaunpuri-couplets
 آدمی کا آدمی ہر حال میں ہمدرد ہو
 اک توجہ چاہئے انساں کو انساں کی طرف
 ~
 aadmi ka aadmi har haal mein hamdard ho
 ik tavajjoh chaahiye insaan ko insaan ki taraf
 
-@ | best
+@ Aasi Karnali | https://www.rekhta.org/couplets/main-aakhir-aadmii-huun-koii-lagzish-ho-hii-jaatii-hai-aasi-karnali-couplets | best
 میں آخر آدمی ہوں کوئی لغزش ہو ہی جاتی ہے
 مگر اک وصف ہے مجھ میں دل آزاری نہیں کرتا
 مرے بچے تجھے اتنا توکل راس آ جائے
@@ -451,7 +451,7 @@ vo shakhs tha zyaada magar aadmi tha kam
 khuda badal na saka aadmi ko aaj bhi 'hosh'
 aur ab tak aadmi ne saikdon khuda badle
 
-@
+@ Shivendra Singh | https://www.rekhta.org/poets/shivendra-singh/all
 ہم کو تم کو سب سے پہلے درمیاں رکھا گیا
 پھر کہیں جا کر زمیں پر آسماں رکھا گیا
 یعنی اول تم ہماری نیو میں رکھے گئے
@@ -466,7 +466,7 @@ yaani is buniyaad par saara jahaan rakha gaya
 kul mila kar bas isi ik baat ka dukh hai hamein
 ham yahaan ke the hi kab ham ko yahaan rakha gaya
 
-@
+@ Khushbir Singh Shaad | https://www.rekhta.org/poets/khushbir-singh-shaad/couplets
 روپ رنگ ملتا ہے خد و خال ملتے ہیں
 آدمی نہیں ملتا آدمی کے پیکر میں
 کیا بتائیں ہم دل پر شادؔ کیا گزرتی ہے
@@ -484,14 +484,14 @@ gham chhupaana padta hai jab khushi ke paikar mein
 husn-e-ikhlaas hi nahin varna
 aadmi aadmi to aaj bhi hai
 
-@
+@ Tahir Faraz | https://www.rekhta.org/ghazals/aadmii-huun-vasf-e-paigambar-na-maang-tahir-faraz-ghazals
 آدمی ہوں وصف پیغمبر نہ مانگ
 مجھ سے میرے دوست میرا سر نہ مانگ
 ~
 aadmi hoon vasf-e-paighambar na maang
 mujh se mere dost mera sar na maang
 
-@
+@ Rais Farogh | https://www.rekhta.org/couplets/meraa-bhii-ek-baap-thaa-achchhaa-saa-ek-baap-rais-farogh-couplets
 میرا بھی ایک باپ تھا اچھا سا ایک باپ
 وہ جس جگہ پہنچ کے مرا تھا وہیں ہوں میں
 ~
@@ -524,14 +524,14 @@ haae us zood-pashemaan ka pashemaan hona
 haif us chaar girah kapde ki qismat 'ghalib'
 jis ki qismat mein ho aashiq ka garebaan hona
 
-@ | best
+@ Mirza Ghalib | https://www.rekhta.org/couplets/ham-ne-maanaa-ki-tagaaful-na-karoge-lekin-mirza-ghalib-couplets | best
 ہم نے مانا کہ تغافل نہ کرو گے لیکن
 خاک ہو جائیں گے ہم تم کو خبر ہوتے تک
 ~
 ham ne maana ki taghaful na karoge lekin
 khaak ho jaayenge ham tum ko khabar hote tak
 
-@
+@ Kavish Kamal | https://www.rekhta.org/ghazals/kyon-banaa-barq-e-sho-la-sharar-aadmii-kavish-kamal-ghazals
 بے ہنر لوگ ہیں منظر عام پر
 اور گوشہ نشیں با ہنر آدمی
 پہلے رکھتا تھا سینے میں خوف خدا
@@ -569,21 +569,21 @@ chaara hi kya hai bajuz sabr so hota bhi nahin
 munh se ham apne bura to nahin kehte ki 'firaq'
 hai tira dost magar aadmi achchha bhi nahin
 
-@
+@ Gulzar | https://www.rekhta.org/couplets/vaqt-rahtaa-nahiin-kahiin-tik-kar-gulzar-couplets
 وقت رہتا نہیں کہیں ٹک کر
 عادت اس کی بھی آدمی سی ہے
 ~
 vaqt rehta nahin kahin tik kar
 aadat is ki bhi aadmi si hai
 
-@
+@ Sahba Akhtar | https://www.rekhta.org/couplets/agar-shuuur-na-ho-to-bahisht-hai-duniyaa-sahba-akhtar-couplets
 اگر شعور نہ ہو تو بہشت ہے دنیا
 بڑے عذاب میں گزری ہے آگہی کے ساتھ
 ~
 agar shaoor na ho to bahisht hai duniya
 bade azaab mein guzri hai aagahi ke saath
 
-@
+@ Gulzar Dehlvi | https://www.rekhta.org/ghazals/umr-jo-be-khudii-men-guzrii-hai-gulzar-dehlvi-ghazals
 عمر جو بے خودی میں گزری ہے
 بس وہی آگہی میں گزری ہے
 آسرا ان کی رہبری ٹھہری
@@ -594,14 +594,14 @@ bas vahi aagahi mein guzri hai
 aasra un ki rahbari thehri
 jin ki khud rahzani mein guzri hai
 
-@
+@ Javed Akhtar | https://www.rekhta.org/ghazals/na-khushii-de-to-kuchh-dilaasa-de-javed-akhtar-ghazals
 نہ خوشی دے تو کچھ دلاسہ دے
 دوست جیسے ہو مجھ کو بہلا دے
 ~
 na khushi de to kuchh dilaasa de
 dost jaise ho mujh ko behla de
 
-@
+@ Jamal Ehsani | https://www.rekhta.org/ghazals/charaag-saamne-vaale-makaan-men-bhii-na-thaa-jamal-ehsani-ghazals
 ہوا نہ جانے کہاں لے گئی وہ تیر کہ جو
 نشانے پر بھی نہ تھا اور کمان میں بھی نہ تھا
 جمالؔ پہلی شناسائی کا وہ اک لمحہ
@@ -612,7 +612,7 @@ nishaane par bhi na tha aur kamaan mein bhi na tha
 'jamal' pehli shanasaai ka vo ik lamha
 use bhi yaad na tha mere dhyaan mein bhi na tha
 
-@ | best
+@ Sada Ambalvi | https://www.rekhta.org/ghazals/tabii-at-rafta-rafta-khuugar-e-gam-hotii-jaatii-hai-sada-ambalvi-ghazals | best
 تجھے ہے فکر میری مجھ سے بڑھ کر اے مرے مولا
 مجھے درکار ہے جو شے فراہم ہوتی جاتی ہے
 اٹھی کیا اک نگاہ لطف پھر اپنی طرف یارو
@@ -627,7 +627,7 @@ ki har tooti hui ummeed qaayam hoti jaati hai
 bada ghaate ka sauda hai 'sada' ye saans lena bhi
 badhe hai umr jyon jyon zindagi kam hoti jaati hai
 
-@
+@ Irfan Sattar | https://www.rekhta.org/ghazals/shaguftagii-se-gae-dil-giraftagii-se-gae-irfan-sattar-ghazals
 خدا کرے نہ کبھی مل سکے دوام وصال
 جئیں گے خاک اگر تیرے خواب ہی سے گئے
 ہے یہ بھی خوف ہمیں بے توجہی سے سوا
@@ -658,7 +658,7 @@ agar savaal uthaaya, to zindagi se gaye
 na poochhiye ki vo kis karb se guzarte hain
 jo aagahi ke sabab aish-e-bandagi se gaye
 
-@
+@ Matin Niazi | https://www.rekhta.org/ghazals/yahii-justujuu-kaa-kamaal-hai-yahii-aagahii-kii-talaash-hai-matin-niazi-ghazals
 وہ مسرتوں کا ہجوم کیا جو طواف عشق و طرب کرے
 وہ خوشی جو اوروں کو دے سکوں مجھے اس خوشی کی تلاش ہے
 یہ جو پستیاں ہیں عروج کی یہ تباہیاں جو ہیں ذہن کی
@@ -669,7 +669,7 @@ vo khushi jo auron ko de sakun mujhe us khushi ki talaash hai
 ye jo pastiyaan hain urooj ki ye tabaahiyaan jo hain zehn ki
 koi raahbar hai to aaye phir unhen rahbari ki talaash hai
 
-@
+@ Zaki Kakorvi | https://www.rekhta.org/poets/zaki-kakorvi/ghazals
 ترے ناز و ادا کو تیرے دیوانے سمجھتے ہیں
 حقیقت شمع کی کیا ہے یہ پروانے سمجھتے ہیں
 جنوں کے کیف و کم سے آگہی تجھ کو نہیں ناصح
@@ -692,7 +692,7 @@ rumooz-e-zindagi kuchh phir bhi mastaane samajhte hain
 'zaki' apnon ne to ham ko hamesha hi sataaya hai
 haqeeqat kuchh hamaari phir bhi begaane samajhte hain
 
-@
+@ Mumtaz Mirza | https://www.rekhta.org/ghazals/phuul-jab-koii-bikhartaa-hai-to-hans-dete-hain-mumtaz-mirza-ghazals
 پھول جب کوئی بکھرتا ہے تو ہنس دیتے ہیں
 درد جب حد سے گزرتا ہے تو ہنس دیتے ہیں
 پردۂ ذہن پہ ماضی کے جھروکوں سے کبھی
@@ -715,7 +715,7 @@ toot ke khvaab bikharta hai to hans dete hain
 zindagi jahd-e-musalsal hai haraasaan kyun ho
 valvala jab koi marta hai to hans dete hain
 
-@
+@ Qasim Yaqub | https://www.rekhta.org/ghazals/dast-e-hunar-jhatakte-hii-zaaea-hunar-gayaa-qasim-yaqub-ghazals
 کیا ہو سکے حساب کہ جب آگہی کہے
 اب تک تو رائیگانی میں سارا سفر گیا
 دست ہنر جھٹکتے ہی ضائع ہنر گیا
@@ -737,14 +737,14 @@ sehra vahaan mila jahaan dariya utar gaya
 'azhar' samaaten hain latifon ki muntazir
 mehfil mein apne sher kise ab sunaayen ham
 
-@
+@ Javed Kamal Rampuri | https://www.rekhta.org/couplets/aaii-thii-chand-gaam-usii-be-vafaa-ke-saath-javed-kamal-rampuri-couplets
 آئی تھی چند گام اسی بے وفا کے ساتھ
 پھر عمر بھر کو بھول گئی زندگی ہمیں
 ~
 aai thi chand gaam usi bevafa ke saath
 phir umr bhar ko bhool gayi zindagi hamein
 
-@
+@ Faizan Arif | https://www.rekhta.org/couplets/kuchh-ehtimaam-safar-kaa-zaruur-karnaa-hai-faizan-arif-ghazals
 پھسل رہی ہے جوانی کی ریت مٹھی سے
 گزر رہے ہیں مرے دن انہیں گزرنا ہے
 مرا مزاج نہیں ہے مگر مجھے فیضانؔ
@@ -797,14 +797,14 @@ masla ban gaye aadmi ke liye
 mujh ko apna na samajh phir bhi koi baat to kar
 baais-e-ajr hai beemaar se baaten karna
 
-@
+@ Zaheer Siddiqui | https://www.rekhta.org/ghazals/zakhm-e-taaza-barg-e-gul-men-muntaqil-hote-gae-zaheer-siddiqui-ghazals
 جیسے جیسے آگہی بڑھتی گئی ویسے ظہیرؔ
 ذہن و دل اک دوسرے سے منفصل ہوتے گئے
 ~
 jaise jaise aagahi badhti gayi vaise 'zaheer'
 zehn-o-dil ik doosre se munfasil hote gaye
 
-@
+@ Allama Iqbal | https://www.rekhta.org/ghazals/phir-charaag-e-laala-se-raushan-hue-koh-o-daman-allama-iqbal-ghazals-3
 پانی پانی کر گئی مجھ کو قلندر کی یہ بات
 تو جھکا جب غیر کے آگے نہ من تیرا نہ تن
 اپنے من میں ڈوب کر پا جا سراغ زندگی
@@ -822,7 +822,7 @@ tu agar mera nahin banta na ban apna to ban
 'sauda' jo be-khabar hai vahi yaan kare hai aish
 mushkil bahut hai un ko jo rakhte hain aagahi
 
-@
+@ Bashir Farooqi | https://www.rekhta.org/couplets/logo-ham-chhaan-chuke-jaa-ke-samundar-saare-bashir-farooqi-ghazals
 قتل گہہ میں یہ چراغاں ہے مرے دم سے بشیرؔ
 مجھ کو دیکھا تو چمکنے لگے خنجر سارے
 ~
@@ -836,7 +836,7 @@ mujh ko dekha to chamakne lage khanjar saare
 nigah agar ho to har zarre mein hazaaron toor
 nigah agar na ho baalaa-e-toor kuchh bhi nahin
 
-@
+@ Jalaluddin Akbar | https://www.rekhta.org/couplets/tiraa-vasl-hai-mujhe-be-khudii-tiraa-hijr-hai-mujhe-aagahii-jalaluddin-akbar-couplets
 ترا وصل ہے مجھے بے خودی ترا ہجر ہے مجھے آگہی
 ترا وصل مجھ کو فراق ہے ترا ہجر مجھ کو وصال ہے
 میں ہوں در پر اس کے پڑا ہوا مجھے اور چاہیئے کیا بھلا
@@ -858,14 +858,14 @@ vahi mera husn-e-khayaal hai vahi un ki shaan-e-jamaal hai
 duniyā-e-tasavvur ham ābād nahīñ karte
 yaad aate ho tum ḳhud hī ham yaad nahīñ karte
 
-@ | fav
+@ Aasi Ghazipuri | https://www.rekhta.org/couplets/hirs-daulat-kii-na-izz-o-jaah-kii-aasi-ghazipuri-ghazals | fav
 حرص دولت کی نہ عز و جاہ کی
 بس تمنا ہے دل آگاہ کی
 ~
 hirs daulat ki na izz-o-jaah ki
 bas tamanna hai dil-e-aagaah ki
 
-@ | fav
+@ Andaleeb Shadani | https://www.rekhta.org/couplets/dil-par-chot-padii-hai-tab-to-aah-labon-tak-aaii-hai-andaleeb-shadani-couplets | fav
 دل پر چوٹ پڑی ہے تب تو آہ لبوں تک آئی ہے
 یوں ہی چھن سے بول اٹھنا تو شیشہ کا دستور نہیں
 ~
@@ -886,7 +886,7 @@ par aansuon ko huroof-e-muqattaat samajh
 zabt dekho idhar nigaah na ki
 mar gaye marte marte aah na ki
 
-@ | fav
+@ Ghulam Bhik Nairang | https://www.rekhta.org/couplets/kis-tarah-vaaqif-hon-haal-e-aashiq-e-jaan-baaz-se-ghulam-bhik-nairang-ghazals | fav
 دل گئے ایماں گئے عقلیں گئیں جانیں گئیں
 تم نے کیا کیا کر دکھایا اک نگاہ ناز سے
 آہ کل تک وہ نوازش آج اتنی بے رخی
@@ -928,7 +928,7 @@ tire baghair kabhi ghar mein raushni na hui
 gaye the ham bhi 'jigar' jalva-gaah-e-jaanaan mein
 vo poochhte hi rahe ham se baat bhi na hui
 
-@ | fav
+@ Akhtar Ansari | https://www.rekhta.org/ghazals/mohabbat-hai-aziyyat-hai-hujuum-e-yaas-o-hasrat-hai-akhtar-ansari-ghazals | fav
 محبت ہے اذیت ہے ہجوم یاس و حسرت ہے
 جوانی اور اتنی دکھ بھری کیسی قیامت ہے
 ~
@@ -992,7 +992,7 @@ ghar to hota hai par nahin hota
 ahl-e-dil jo bhi kaam karte hain
 us mein shaitaan ka shar nahin hota
 
-@ | fav
+@ Sehr Ishqabadi | https://www.rekhta.org/ghazals/merii-qismat-se-qafas-kaa-yaa-to-dar-khultaa-nahiin-sehr-ishqabadi-ghazals | fav
 میری قسمت سے قفس کا یا تو در کھلتا نہیں
 در جو کھلتا ہے تو بند بال و پر کھلتا نہیں
 رفتہ رفتہ ہی نقاب اٹھے گی روئے حسن سے
@@ -1018,14 +1018,14 @@ jo kharaab-e-sahba tha bas vo paarsa nikla
 khizr jaan kar ham ne jis se raah poochhi thi
 aa ke beech jangal mein kya bataayen kya nikla
 
-@ | fav
+@ Natiq Gulavthi | https://www.rekhta.org/ghazals/kis-ko-mehrbaan-kahiye-kaun-mehrbaan-apnaa-natiq-gulavthi-ghazals | fav
 نامراد دنیا میں رہ کے خوب بھر پائے
 چل نکل چلیں اے دل کچھ نہیں یہاں اپنا
 ~
 naamuraad duniya mein reh ke khoob bhar paaye
 chal nikal chalen ai dil kuchh nahin yahaan apna
 
-@ | fav
+@ Shakeb Jalali | https://www.rekhta.org/ghazals/gam-e-dil-hiita-e-tahriir-men-aataa-hii-nahiin-shakeb-jalali-ghazals | fav
 بوجھ لمحوں کا ہر اک سر پہ اٹھائے گزرا
 کوئی اس شہر میں سستانے کو ٹھہرا ہی نہیں
 ~
@@ -1062,14 +1062,14 @@ mujh ko yaaron ne ghalat kar liya takhmeene mein
 ek lamhe ko hi aa jaaye mayassar 'kaifi'
 vo nazar jo mujhe dekhe mire aaine mein
 
-@ | fav
+@ Ameer Minai | https://www.rekhta.org/couplets/mushkil-bahut-padegii-baraabar-kii-chot-hai-ameer-minai-couplets | fav
 مشکل بہت پڑے گی برابر کی چوٹ ہے
 آئینہ دیکھئے گا ذرا دیکھ بھال کے
 ~
 mushkil bahut padegi baraabar ki chot hai
 aaina dekhiyega zara dekh-bhaal ke
 
-@ | fav
+@ Krishn Bihari Noor | https://www.rekhta.org/couplets/itne-hisson-men-bat-gayaa-huun-main-krishn-bihari-noor-couplets | fav
 اتنے حصوں میں بٹ گیا ہوں میں
 میرے حصے میں کچھ بچا ہی نہیں
 زندگی موت تیری منزل ہے
@@ -1092,14 +1092,14 @@ zehr baazaar mein mila hi nahin
 jis ke kaaran fasaad hote hain
 us ka koi ata-pata hi nahin
 
-@ | fav
+@ Malikzada Manzoor Ahmad | https://www.rekhta.org/ghazals/khvaab-kaa-rishta-haqiiqat-se-na-jodaa-jaae-malikzada-manzoor-ahmad-ghazals | fav
 خواب کا رشتہ حقیقت سے نہ جوڑا جائے
 آئینہ ہے اسے پتھر سے نہ توڑا جائے
 ~
 khvaab ka rishta haqeeqat se na joda jaaye
 aaina hai ise patthar se na toda jaaye
 
-@ | fav
+@ Bekhud Dehlvi | https://www.rekhta.org/ghazals/hijaab-duur-tumhaaraa-shabaab-kar-degaa-bekhud-dehlvi-ghazals | fav
 مری دعا کو خدا مستجاب کر دے گا
 ترا غرور مجھے کامیاب کر دے گا
 کیا ہے جس کے لڑکپن نے دل مرا ٹکڑے
@@ -1122,14 +1122,14 @@ jo aasmaan se na hoga habaab kar dega
 bhalaai apni hai sab ki bhalaai mein 'bekhud'
 kabhi hamein bhi khuda kaamyaab kar dega
 
-@ | fav
+@ Tahzeeb Hafi | https://www.rekhta.org/ghazals/jab-kisii-ek-ko-rihaa-kiyaa-jaae-tahzeeb-hafi-ghazals | fav
 عشق کرنے میں کیا برائی ہے
 ہاں کیا جائے بارہا کیا جائے
 ~
 ishq karne mein kya buraai hai
 haan kiya jaaye baarha kiya jaaye
 
-@ | fav
+@ Khwaja Meer Dard | https://www.rekhta.org/ghazals/arz-o-samaa-kahaan-tirii-vusat-ko-paa-sake-khwaja-meer-dard-ghazals | fav
 ارض و سما کہاں تری وسعت کو پا سکے
 میرا ہی دل ہے وہ کہ جہاں تو سما سکے
 قاصد نہیں یہ کام ترا اپنی راہ لے
@@ -1144,7 +1144,7 @@ us ka payaam dil ke siva kaun la sake
 go bahs kar ke baat bithaai bhi kya husool
 dil se utha ghilaaf agar tu utha sake
 
-@ | fav
+@ Imdad Imam Asar | https://www.rekhta.org/ghazals/rote-hain-sun-ke-kahaanii-merii-imdad-imam-asar-ghazals | fav
 پھر تمہیں نیند نہیں آنے کی
 کہیں سن لی جو کہانی میری
 ~
@@ -1197,7 +1197,7 @@ aise hans-mukh hain ki ghusse mein hansa karte hain
 aashiqaana hai aqeeda bhi hamaara 'mail'
 le ke ham naam-e-butaan zikr-e-khuda karte hain
 
-@ | fav
+@ Krishn Bihari Noor | https://www.rekhta.org/ghazals/aag-hai-paanii-hai-mittii-hai-havaa-hai-mujh-men-krishn-bihari-noor-ghazals | fav
 اب تو لے دے کے وہی شخص بچا ہے مجھ میں
 مجھ کو مجھ سے جو جدا کر کے چھپا ہے مجھ میں
 آئنہ یہ تو بتاتا ہے میں کیا ہوں لیکن
@@ -1223,7 +1223,7 @@ kisi ne itna kaha jab ki vo hamaara nahin
 jo reza reza nahin dil use nahin kehte
 kahin na aaina us ko jo paara paara nahin
 
-@ | fav
+@ Raj Narayan Raaz | https://www.rekhta.org/ghazals/kyaa-baat-hai-ki-baat-hii-dil-kii-adaa-na-ho-raj-narayan-raaz-ghazals | fav
 کیا بات ہے کہ بات ہی دل کی ادا نہ ہو
 مطلب کا میرے جیسے کوئی قافیہ نہ ہو
 ~
@@ -1300,7 +1300,7 @@ un ko dekha kiye deedaar ki hasrat na gayi
 main zamaane mein hoon aaina-e-tasveer 'jaleel'
 ki tasavvur se kabhi yaar ki soorat na gayi
 
-@ | fav
+@ Mohsin Bhopali | https://www.rekhta.org/ghazals/zaaviya-koii-muqarrar-nahiin-hone-paataa-mohsin-bhopali-ghazals | fav
 فن کے کچھ اور بھی ہوتے ہیں تقاضے محسنؔ
 ہر سخن گو تو سخن ور نہیں ہونے پاتا
 ~
@@ -1662,21 +1662,21 @@ har vaqt hanste rehna sikhaata hai aaina
 vaise ye khaas baat to har aaine mein hai
 rooge tum to ashk bahaata hai aaina
 
-@ | fav
+@ Bhawna Kunwar | https://www.rekhta.org/ghazals/jo-gayaa-thaa-chhod-ke-be-sabab-use-dard-e-dil-kaa-pata-nahiin-dr-bhawna-kunwar-ghazals | fav
 جو گیا تھا چھوڑ کے بے سبب اسے درد دل کا پتہ نہیں
 کہ چراغ یاد کا بام پر جو جلا تھا اب بھی بجھا نہیں
 ~
 jo gaya tha chhod ke be-sabab use dard-e-dil ka pata nahin
 ki charaagh yaad ka baam par jo jala tha ab bhi bujha nahin
 
-@ | fav
+@ Salman Sarwat | https://www.rekhta.org/ghazals/apnii-misaal-aap-hai-ye-tajziya-miraa-salman-sarwat-ghazals | fav
 تکمیل فن کے نام پہ مٹتا رہا ہوں میں
 نقصان دہ رہا ہے مجھے فائدہ مرا
 ~
 takmeel-e-fan ke naam pe mitta raha hoon main
 nuqsaan-deh raha hai mujhe faaida mira
 
-@ | fav
+@ Kavish Kamal | https://www.rekhta.org/poets/kavish-kamal/ghazals | fav
 سرخ رو خود کو کریں ہم آپ کو رسوا کریں
 وقت ایسا دن نہ دکھلائے کہ ہم ایسا کریں
 ~
@@ -1726,7 +1726,7 @@ divaanon ne jeene ka chalan seekh liya hai
 aaina dekh kar vo ye samjhe
 mil gaya husn-e-be-misaal hamein
 
-@ | fav
+@ Nasir Kazmi | https://www.rekhta.org/ghazals/dayaar-e-dil-kii-raat-men-charaag-saa-jalaa-gayaa-nasir-kazmi-ghazals | fav
 وہ دوستی تو خیر اب نصیب دشمناں ہوئی
 وہ چھوٹی چھوٹی رنجشوں کا لطف بھی چلا گیا
 جدائیوں کے زخم درد زندگی نے بھر دیے
@@ -1741,14 +1741,14 @@ tujhe bhi neend aa gayi mujhe bhi sabr aa gaya
 pukaarti hain fursaten kahaan gayin vo sohbaten
 zameen nigal gayi unhen ki aasmaan kha gaya
 
-@ | fav
+@ Muneer Niyazi | https://www.rekhta.org/couplets/main-to-muniir-aaiine-men-khud-ko-tak-kar-hairaan-huaa-muneer-niyazi-couplets | fav
 میں تو منیرؔ آئینے میں خود کو تک کر حیران ہوا
 یہ چہرہ کچھ اور طرح تھا پہلے کسی زمانے میں
 ~
 main to 'munir' aaine mein khud ko tak kar hairaan hua
 ye chehra kuchh aur tarah tha pehle kisi zamaane mein
 
-@ | fav
+@ Jaun Elia | https://www.rekhta.org/ghazals/apnaa-khaaka-lagtaa-huun-jaun-eliya-ghazals | fav
 اپنا خاکہ لگتا ہوں
 ایک تماشا لگتا ہوں
 آئینوں کو زنگ لگا
@@ -1793,7 +1793,7 @@ jo beech mein tum ne daala tha us parde se kya hota tha
 tiri aashnaai se hi had hui
 bahut ki thin duniya mein ham yaariyaan
 
-@ | fav
+@ Hayat Amrohvi | https://www.rekhta.org/ghazals/chhediye-saaz-e-zindagii-nagma-navaaz-ho-na-ho-hayat-amrohvi-ghazals | fav
 دیکھیے قابل قبول اپنی نماز ہو نہ ہو
 سجدہ تو کر جبین شوق در گہہ ناز ہو نہ ہو
 چھیڑئیے ساز زندگی نغمہ نواز ہو نہ ہو
@@ -1823,7 +1823,7 @@ kuchh na kuchh dushman ki sohbat ka asar aa hi gaya
 ye to sach hai vasl ka din meri qismat mein kahaan
 farz kar lo bhoole dhoke se agar aa hi gaya
 
-@ | fav
+@ Munir Arzoo | https://www.rekhta.org/ghazals/zer-e-zamiin-rahe-na-tah-e-aasmaan-rahe-munir-arzoo-ghazals | fav
 زیر زمیں رہے نہ تہہ آسماں رہے
 عالم وہ کوئی اور ہی تھا ہم جہاں رہے
 وہ مہربان ہو کے جو پوچھیں بھی حال زار
@@ -1917,7 +1917,7 @@ ham apne sar tira ai dost har ehsaan lete hain
 'firaq' aksar badal kar bhes milta hai koi kaafir
 kabhi ham jaan lete hain kabhi pehchaan lete hain
 
-@ | fav
+@ Kaif Bhopali | https://www.rekhta.org/ghazals/kaun-aaegaa-yahaan-koii-na-aayaa-hogaa-kaif-bhopali-ghazals | fav
 دل ناداں نہ دھڑک اے دل ناداں نہ دھڑک
 کوئی خط لے کے پڑوسی کے گھر آیا ہوگا
 گل سے لپٹی ہوئی تتلی کو گرا کر دیکھو
@@ -1936,14 +1936,14 @@ chaand ab us ki gali mein utar aaya hoga
 'kaif' pardes mein mat yaad karo apna makaan
 ab ke baarish ne use tod giraaya hoga
 
-@ | fav
+@ Gulzar | https://www.rekhta.org/ghazals/khushbuu-jaise-log-mile-afsaane-men-gulzar-ghazals | fav
 خوشبو جیسے لوگ ملے افسانے میں
 ایک پرانا خط کھولا انجانے میں
 ~
 khushboo jaise log mile afsaane mein
 ek puraana khat khola anjaane mein
 
-@ | fav
+@ Jan Nisar Akhtar | https://www.rekhta.org/ghazals/aahat-sii-koii-aae-to-lagtaa-hai-ki-tum-ho-jaan-nisar-akhtar-ghazals | fav
 آہٹ سی کوئی آئے تو لگتا ہے کہ تم ہو
 سایہ کوئی لہرائے تو لگتا ہے کہ تم ہو
 جب شاخ کوئی ہاتھ لگاتے ہی چمن میں
@@ -1954,7 +1954,7 @@ saaya koi lehraaye to lagta hai ki tum ho
 jab shaakh koi haath lagaate hi chaman mein
 sharmaaye lachak jaaye to lagta hai ki tum ho
 
-@ | fav
+@ Bashir Badr | https://www.rekhta.org/ghazals/merii-aankhon-men-tire-pyaar-kaa-aansuu-aae-bashir-badr-ghazals | fav
 میری آنکھوں میں ترے پیار کا آنسو آئے
 کوئی خوشبو میں لگاؤں تری خوشبو آئے
 وقت رخصت کہیں تارے کہیں جگنو آئے
@@ -1973,7 +1973,7 @@ sab ko apnaane ka us shokh ko jaadu aaye
 us ne chhoo kar mujhe patthar se phir insaan kiya
 muddaton baad miri aankhon mein aansu aaye
 
-@ | fav
+@ Akhtar Hoshiyarpuri | https://www.rekhta.org/ghazals/tuufaan-e-abr-o-baad-se-har-suu-namii-bhii-hai-akhtar-hoshiyarpuri-ghazals | fav
 بیگانہ وار گزری چلی جا رہی ہے زیست
 مڑ مڑ کے دوستوں کی طرح دیکھتی بھی ہے
 ~
@@ -1998,7 +1998,7 @@ yaad itni ki tujhe dil se utarne na diya
 koi aavaaz na aahat na koi halchal hai
 aisi khaamoshi se guzre to guzar jaayenge
 
-@ | fav
+@ Saghar Siddiqui | https://www.rekhta.org/poets/saghar-siddiqui/ghazals | fav
 نظر نظر بیقرار سی ہے نفس نفس میں شرار سا ہے
 میں جانتا ہوں کہ تم نہ آؤ گے پھر بھی کچھ انتظار سا ہے
 کبھی تو آؤ کبھی تو بیٹھو کبھی تو دیکھو کبھی تو پوچھو
@@ -2016,7 +2016,7 @@ tumhaari basti mein ham faqeeron ka haal kyun sogvaar sa hai
 yaad-e-maazi ki pur-asraar haseen galiyon mein
 mere hamraah abhi ghoom raha hai koi
 
-@ | fav
+@ Mansoor Usmani | https://www.rekhta.org/couplets/pahle-to-us-kii-yaad-ne-sone-nahiin-diyaa-mansoor-usmani-couplets | fav
 پہلے تو اس کی یاد نے سونے نہیں دیا
 پھر اس کی آہٹوں نے کہا جاگتے رہو
 سجدوں میں ہے خلوص تو پھر چاندنی کے ساتھ
@@ -2056,7 +2056,7 @@ ye kaun aainon ke qabeele mein aa gaya
 kuchh der tak to us se miri guftugu rahi
 phir ye hua ki vo mire lehje mein aa gaya
 
-@ | fav
+@ Irfan Sattar | https://www.rekhta.org/poets/irfan-sattar/couplets | fav
 تمہیں فرصت ہو دنیا سے تو ہم سے آ کے ملنا
 ہمارے پاس فرصت کے سوا کیا رہ گیا ہے
 بہت ممکن ہے کچھ دن میں اسے ہم ترک کر دیں
